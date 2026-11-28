@@ -1,0 +1,82 @@
+{
+ "AAPL": {
+  "summary": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California, in Silicon Valley, and known for consumer electronics, software and online services. Founded in 1976 as Apple Computer Company by Steve Jobs, Steve Wozniak and Ronald Wayne, the company was incorporated by Jobs and Wozniak as Apple Computer, Inc. the following year. Its current name was adopted in 2007 as the company expanded its focus from computers to consumer electronics. Apple is one of the Big Tech companies.",
+  "desc": "American multinational technology company",
+  "url": "https://en.wikipedia.org/wiki/Apple_Inc."
+ },
+ "NVDA": {
+  "summary": "Nvidia Corporation is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications. Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem, Nvidia is among the largest companies by market capitalization.",
+  "desc": "American multinational technology company",
+  "url": "https://en.wikipedia.org/wiki/Nvidia"
+ },
+ "WMT": {
+  "summary": "Walmart Inc. is an American multinational omnichannel retail corporation that operates a chain of hypermarkets, discount department stores, grocery stores, pharmacies, gas stations, and e-commerce platforms in the United States and 19 other countries. It is headquartered in Bentonville, Arkansas. The company was founded in 1962 by brothers Sam Walton and James \"Bud\" Walton in nearby Rogers, Arkansas. It also owns and operates Sam's Club retail warehouses.",
+  "desc": "American multinational retail corporation",
+  "url": "https://en.wikipedia.org/wiki/Walmart"
+ },
+ "JPM": {
+  "summary": "JPMorgan Chase & Co. is an American multinational banking institution headquartered in New York City and incorporated in Delaware. It is the largest bank in the United States, and the world's largest bank by market capitalization as of 2026. As the largest of the Big Four banks in America, the firm is considered systemically important by the Financial Stability Board. Its size and scale have often led to enhanced regulatory oversight as well as the development of an internal \"Fortress Balance Sheet\".",
+  "desc": "American multinational banking institution",
+  "url": "https://en.wikipedia.org/wiki/JPMorgan_Chase"
+ },
+ "BAC": {
+  "summary": "The Bank of America Corporation is an American multinational bank and financial services holding company headquartered at the Bank of America Corporate Center in Charlotte, North Carolina, with investment banking and auxiliary headquarters in Manhattan. The bank was formed by the merger of NationsBank and the legacy corporation of Bank of America in 1998. It is the second-largest banking institution in the United States by consolidated assets, after JPMorgan Chase. It is also the second-largest bank in the world by market capitalization, after JPMorgan Chase.",
+  "desc": "American multinational banking and financial services corporation",
+  "url": "https://en.wikipedia.org/wiki/Bank_of_America"
+ },
+ "PGR": {
+  "summary": "The Progressive Corporation is an American insurance company headquartered in Mayfield, Ohio. It was co-founded in 1937 by Jack Green and Joseph M. Lewis. The company insures passenger vehicles, motorcycles, recreational vehicles (RVs), trailers, boats, personal water craft (PWC), and commercial vehicles. Progressive also provides home, life, pet, and other types of insurance through select companies.",
+  "desc": "American insurance company",
+  "url": "https://en.wikipedia.org/wiki/Progressive_Corporation"
+ },
+ "MET": {
+  "summary": "MetLife, Inc. is the holding corporation for the Metropolitan Life Insurance Company (MLIC), better known as MetLife, and its affiliates. MetLife is among the largest global providers of insurance, annuities, and employee benefit programs, with around 90 million customers in over 60 countries. The firm was founded on March 24, 1868. MetLife ranked No. 43 in the 2018 Fortune 500 list of the largest United States corporations by total revenue.",
+  "desc": "American insurance company",
+  "url": "https://en.wikipedia.org/wiki/MetLife"
+ },
+ "PLD": {
+  "summary": "Prologis, Inc. is a real estate investment trust headquartered in San Francisco, California that invests in logistics facilities. The company was formed through the merger of AMB Property Corporation and Prologis in June 2011, which made Prologis the largest industrial real estate company in the world. As of 2025, the company operates more than 15,000 land acres and over 6,000 buildings comprising about 1.3 billion square feet in 20 countries across North America, Latin America, Europe, and Asia. According to The Economist, its business strategy is focused on warehouses that are located close to huge urban areas where land is scarce. It serves about 6,600 tenants. Prologis began to expand its non-real estate business, Essentials, in 2018, offering customers solar power, racking systems, forklifts, generators, EV charging infrastructure, and other logistics tech equipment for purchase.",
+  "desc": "American real estate company",
+  "url": "https://en.wikipedia.org/wiki/Prologis"
+ },
+ "XOM": {
+  "summary": "ExxonMobil Holdings Corporation is an American multinational oil and gas corporation headquartered in Spring, Texas, a suburb of Houston. Founded as the largest direct successor of John D. Rockefeller's Standard Oil, the company was formed in 1999, with the merger of Exxon and Mobil. It is vertically integrated across the entire oil and gas industry, as well as within its chemicals division, which produces plastic, synthetic rubber, and other chemical products. As the largest U.S.-based oil and gas company, ExxonMobil is the eighth-largest company by revenue in the U.S. and 13th-largest in the world. It is also the largest investor-owned oil company in the world.",
+  "desc": "American multinational oil and gas company",
+  "url": "https://en.wikipedia.org/wiki/ExxonMobil"
+ },
+ "DUK": {
+  "summary": "Duke Energy Corporation is an American electric power and natural gas holding company headquartered in Charlotte, North Carolina. The company serves over 7 million customers in the eastern United States. In 2024, it ranked as the 141st largest company in the United States, its highest-ever placement on the Fortune 500 list.",
+  "desc": "American electrical power and natural gas company",
+  "url": "https://en.wikipedia.org/wiki/Duke_Energy"
+ },
+ "V": {
+  "summary": "Visa Inc. is an American multinational payment card services corporation headquartered in San Francisco, California, United States. It facilitates electronic funds transfers worldwide, most commonly through Visa-branded credit cards, debit cards and prepaid cards.",
+  "desc": "American payment card services corporation",
+  "url": "https://en.wikipedia.org/wiki/Visa_Inc."
+ },
+ "GOOGL": {
+  "summary": "Alphabet Inc. is an American multinational technology conglomerate holding company headquartered in Mountain View, California. It was created through a restructuring of Google on October 2, 2015, and became the parent holding company of Google and several former Google subsidiaries. Alphabet is listed on the large-cap section of the Nasdaq under the ticker symbols GOOGL and GOOG; both classes of stock are components of major stock market indices such as the S&P 500 and Nasdaq-100. Alphabet has been described as a Big Tech company. As of July 2026, it is the third largest publicly traded company in the world by market capitalization.",
+  "desc": "American international technology conglomerate",
+  "url": "https://en.wikipedia.org/wiki/Alphabet_Inc."
+ },
+ "MSFT": {
+  "summary": "Microsoft Corporation is an American multinational technology conglomerate headquartered in Redmond, Washington. The company became influential in the rise of personal computers through software like Windows and has since expanded into areas such as Internet services, cloud computing, artificial intelligence, and video gaming, among others. A Big Tech company, Microsoft is the largest software company by revenue, one of the most valuable public companies, and one of the most valuable brands globally.",
+  "desc": "American multinational technology conglomerate",
+  "url": "https://en.wikipedia.org/wiki/Microsoft"
+ },
+ "BRK.B": {
+  "summary": "Berkshire Hathaway Inc. is an American multinational conglomerate holding company headquartered in Omaha, Nebraska. Originally a textile manufacturer, the company transitioned into a conglomerate starting in 1965 under the management of chairman and CEO Warren Buffett and vice chairman Charlie Munger. Greg Abel succeeded Buffett as CEO at the beginning of 2026. Buffett personally owns 38.4% of the Class A voting shares of Berkshire Hathaway, representing a 15.1% overall economic interest in the company.",
+  "desc": "American multinational conglomerate holding company",
+  "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway"
+ },
+ "KO": {
+  "summary": "The Coca-Cola Company is an American multinational corporation founded in January 1892, headquartered in Atlanta, Georgia. It manufactures, sells and markets soft drinks including Coca-Cola, other non-alcoholic beverage concentrates and syrups, and alcoholic beverages. Its stock is listed on the New York Stock Exchange and is a component of the DJIA and the S&P 500 and S&P 100 indices.",
+  "desc": "American multinational beverage corporation",
+  "url": "https://en.wikipedia.org/wiki/The_Coca-Cola_Company"
+ },
+ "UNH": {
+  "summary": "UnitedHealth Group Incorporated is an American multinational company based in Eden Prairie, Minnesota, specializing in health insurance and health care services. Selling insurance products under UnitedHealthcare, and health care services under the Optum brand, it is the world's fourth-largest company by revenue and the largest health care company by revenue. The company is ranked fourth on the 2026 Fortune Global 500.",
+  "desc": "American health care company",
+  "url": "https://en.wikipedia.org/wiki/UnitedHealth_Group"
+ }
+}

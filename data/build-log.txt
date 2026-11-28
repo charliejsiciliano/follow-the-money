@@ -1,0 +1,17 @@
+[1/16] AAPL   years=18 new=18 tpl=std    lines= 86 flags=0 req=92 17s
+[2/16] NVDA   years=18 new=17 tpl=std    lines= 85 flags=0 req=86 16s
+[3/16] WMT    years=18 new=17 tpl=std    lines= 84 flags=1 req=88 37s
+[4/16] JPM    years=17 new=17 tpl=bank   lines= 61 flags=0 req=153 28s
+[5/16] BAC    years=17 new=17 tpl=bank   lines= 65 flags=5 req=105 20s
+[6/16] PGR    years=17 new=17 tpl=simple lines= 65 flags=15 req=72 16s
+[7/16] MET    years=17 new=17 tpl=simple lines= 64 flags=5 req=86 19s
+[8/16] PLD    years=17 new=16 tpl=simple lines= 46 flags=6 req=82 15s
+[9/16] XOM    years= 0 new= 0 tpl=std    lines=  0 flags=0 req=1 0s
+[10/16] DUK    years=17 new=17 tpl=simple lines= 70 flags=1 req=86 17s
+[11/16] V      years=18 new=18 tpl=simple lines= 83 flags=0 req=92 20s
+[12/16] GOOGL  years=13 new=11 tpl=std    lines= 63 flags=1 req=56 11s
+[13/16] MSFT   years=18 new=17 tpl=std    lines= 54 flags=0 req=87 23s
+[14/16] BRK.B  years=17 new=17 tpl=simple lines= 16 flags=6 req=87 16s
+[15/16] KO     years=17 new=17 tpl=std    lines= 83 flags=1 req=86 16s
+[16/16] UNH    years=17 new=17 tpl=std    lines= 83 flags=15 req=87 17s
+Done: 16 companies, 1346 SEC requests, 4.8 min

@@ -1,0 +1,349 @@
+{
+ "AAPL": {
+  "status": "ok",
+  "years": 18,
+  "fetched": 18,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 86,
+  "flagged": {},
+  "secs": 17.3
+ },
+ "NVDA": {
+  "status": "ok",
+  "years": 18,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 85,
+  "flagged": {},
+  "secs": 15.6
+ },
+ "WMT": {
+  "status": "ok",
+  "years": 18,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 84,
+  "flagged": {
+   "2011": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ]
+  },
+  "secs": 37.0
+ },
+ "JPM": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "bank",
+  "bs": "unclassified",
+  "lines": 61,
+  "flagged": {},
+  "secs": 28.3
+ },
+ "BAC": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "bank",
+  "bs": "unclassified",
+  "lines": 65,
+  "flagged": {
+   "2014": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2015": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2016": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2017": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2018": [
+    "Cash flow sections do not add up to the change in cash"
+   ]
+  },
+  "secs": 20.2
+ },
+ "PGR": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "unclassified",
+  "lines": 65,
+  "flagged": {
+   "2011": [
+    "Revenue not found"
+   ],
+   "2012": [
+    "Revenue not found"
+   ],
+   "2013": [
+    "Revenue not found"
+   ],
+   "2014": [
+    "Revenue not found"
+   ],
+   "2015": [
+    "Revenue not found"
+   ],
+   "2016": [
+    "Revenue not found"
+   ],
+   "2017": [
+    "Revenue not found"
+   ],
+   "2018": [
+    "Revenue not found"
+   ],
+   "2019": [
+    "Revenue not found"
+   ],
+   "2020": [
+    "Revenue not found"
+   ],
+   "2021": [
+    "Revenue not found"
+   ],
+   "2022": [
+    "Revenue not found"
+   ],
+   "2023": [
+    "Revenue not found"
+   ],
+   "2024": [
+    "Revenue not found"
+   ],
+   "2025": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 15.8
+ },
+ "MET": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "unclassified",
+  "lines": 64,
+  "flagged": {
+   "2020": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2021": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2022": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2024": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2025": [
+    "Cash flow sections do not add up to the change in cash"
+   ]
+  },
+  "secs": 19.3
+ },
+ "PLD": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "simple",
+  "bs": "unclassified",
+  "lines": 46,
+  "flagged": {
+   "2009": [
+    "Balance sheet not found"
+   ],
+   "2021": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2022": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2023": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2024": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2025": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ]
+  },
+  "secs": 15.1
+ },
+ "XOM": {
+  "status": "ok",
+  "years": 0,
+  "fetched": 0,
+  "tpl": "std",
+  "bs": null,
+  "lines": 0,
+  "flagged": {},
+  "secs": 0.1
+ },
+ "DUK": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 70,
+  "flagged": {
+   "2016": [
+    "Cash flow sections do not add up to the change in cash"
+   ]
+  },
+  "secs": 17.0
+ },
+ "V": {
+  "status": "ok",
+  "years": 18,
+  "fetched": 18,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 83,
+  "flagged": {},
+  "secs": 20.1
+ },
+ "GOOGL": {
+  "status": "ok",
+  "years": 13,
+  "fetched": 11,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 63,
+  "flagged": {
+   "2013": [
+    "Balance sheet not found"
+   ]
+  },
+  "secs": 10.9
+ },
+ "MSFT": {
+  "status": "ok",
+  "years": 18,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 54,
+  "flagged": {},
+  "secs": 23.2
+ },
+ "BRK.B": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "unclassified",
+  "lines": 16,
+  "flagged": {
+   "2009": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2016": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2017": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2018": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2022": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2025": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ]
+  },
+  "secs": 16.2
+ },
+ "KO": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 83,
+  "flagged": {
+   "2018": [
+    "Cash flow sections do not add up to the change in cash"
+   ]
+  },
+  "secs": 15.6
+ },
+ "UNH": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 83,
+  "flagged": {
+   "2009": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2011": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2013": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2014": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2015": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2016": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2017": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2018": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2019": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2020": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2021": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2022": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2023": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2024": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2025": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)",
+    "Cash flow sections do not add up to the change in cash"
+   ]
+  },
+  "secs": 16.8
+ },
+ "_last_run": {
+  "when": "2026-11-28 23:55 UTC",
+  "companies": 16,
+  "requests": 1346,
+  "minutes": 4.8,
+  "blocked": false,
+  "incomplete": false
+ }
+}

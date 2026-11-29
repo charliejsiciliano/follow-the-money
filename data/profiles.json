@@ -78,5 +78,155 @@
   "summary": "UnitedHealth Group Incorporated is an American multinational company based in Eden Prairie, Minnesota, specializing in health insurance and health care services. Selling insurance products under UnitedHealthcare, and health care services under the Optum brand, it is the world's fourth-largest company by revenue and the largest health care company by revenue. The company is ranked fourth on the 2026 Fortune Global 500.",
   "desc": "American health care company",
   "url": "https://en.wikipedia.org/wiki/UnitedHealth_Group"
+ },
+ "AMZN": {
+  "summary": "Amazon.com, Inc. is an American multinational conglomerate engaged in e-commerce, retail, cloud computing, online advertising, digital streaming, entertainment, supermarkets, and artificial intelligence. Founded in 1994 by Jeff Bezos in Bellevue, Washington, the company started as an online book marketplace that gradually expanded to include virtually all consumer products as well as many other categories, positioned as \"The Everything Store\".",
+  "desc": "American multinational technology conglomerate",
+  "url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+ },
+ "META": {
+  "summary": "Meta Platforms, Inc., headquartered in Menlo Park, California, is an American multinational technology company and is one of the Big Tech companies. Meta owns and operates several prominent social media platforms and communication services, including Facebook, Instagram, WhatsApp, Messenger, and Threads. The company also operates an advertising network for its own sites and third parties; as of 2023, advertising accounted for 97.8% of its total revenue.",
+  "desc": "American multinational technology conglomerate",
+  "url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+ },
+ "TSLA": {
+  "summary": "Tesla, Inc. is an American multinational automotive and clean energy company. Headquartered in Austin, Texas, it designs, manufactures, and sells battery electric vehicles (BEVs), stationary battery energy storage devices from home to grid-scale, solar panels, and related products and services.",
+  "desc": "American electric vehicle and clean energy company",
+  "url": "https://en.wikipedia.org/wiki/Tesla%2C_Inc."
+ },
+ "JNJ": {
+  "summary": "Johnson & Johnson (J&J) is an American multinational pharmaceutical, biotechnology, and medical technologies corporation headquartered in New Brunswick, New Jersey. The company is ranked No. 42 on the 2026 Fortune 500 list of the largest United States corporations. In 2026, the company was ranked 43rd in the Forbes Global 2000. Along with Microsoft, Johnson & Johnson is one of only two U.S.-based companies that has a prime credit rating of AAA from S&P Global.",
+  "desc": "American multinational pharmaceutical and medical device company",
+  "url": "https://en.wikipedia.org/wiki/Johnson_%26_Johnson"
+ },
+ "COST": {
+  "summary": "Costco Wholesale Corporation is an American multinational corporation that operates a chain of membership-only big-box warehouse club retail stores. As of 2026, Costco is the third-largest retailer in the world, and as of August 2024, the world's largest retailer of beef, poultry, organic produce, and wine, with just under a third of American consumers regularly shopping at Costco warehouses. As of 2026, Costco is ranked 13th on the Fortune 500 rankings of the largest United States corporations by total revenue.<",
+  "desc": "American multinational warehouse club chain",
+  "url": "https://en.wikipedia.org/wiki/Costco"
+ },
+ "NFLX": {
+  "summary": "Netflix, Inc. is an American media company founded on August 29, 1997, by Reed Hastings and Marc Randolph in Scotts Valley, California, and currently based in Los Gatos, California, with production offices and stages at the Los Angeles–based Hollywood studios and the Albuquerque Studios. It owns and operates an eponymous over-the-top subscription video on-demand service, which showcases acquired and original programming as well as third-party content licensed from other production companies and distributors. Netflix is also the first streaming media company to be a member of the Motion Picture Association.",
+  "desc": "American media company",
+  "url": "https://en.wikipedia.org/wiki/Netflix%2C_Inc."
+ },
+ "DIS": {
+  "summary": "The Walt Disney Company (TWDC), commonly known as Disney, is an American multinational mass media and entertainment conglomerate headquartered at the Walt Disney Studios complex in Burbank, California. Founded on October 16, 1923, by brothers Walt and Roy O. Disney as the Disney Brothers Cartoon Studio, the company later operated under the names Walt Disney Studio and Walt Disney Productions before adopting its current name in 1986. Disney established itself as a leader in animation with the release of Steamboat Willie in 1928. The short film's pioneering use of synchronized sound helped popularize Mickey Mouse, who became the company's mascot and corporate icon.",
+  "desc": "American media and entertainment conglomerate",
+  "url": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company"
+ },
+ "MCD": {
+  "summary": "McDonald's Corporation is an American multinational fast food restaurant chain. Founded in 1940 as a restaurant operated by brothers Richard and Maurice McDonald in San Bernardino, California, the company has grown into one of the world's largest restaurant chains. At the end of 2025, the McDonald's system comprised 45,356 restaurants in more than 100 countries, approximately 95% of which were operated by franchisees.",
+  "desc": "American multinational fast-food chain",
+  "url": "https://en.wikipedia.org/wiki/McDonald's"
+ },
+ "NKE": {
+  "summary": "Nike, Inc. is an American athletic footwear and apparel corporation headquartered near Beaverton, Oregon. It is the world's largest supplier of athletic shoes and apparel and a major manufacturer of sports equipment, with revenue in excess of US$46 billion in its fiscal year 2022.",
+  "desc": "American athletic equipment company",
+  "url": "https://en.wikipedia.org/wiki/Nike%2C_Inc."
+ },
+ "PG": {
+  "summary": "The Procter & Gamble Company (P&G) is an American multinational consumer goods corporation incorporated and headquartered in Cincinnati, Ohio. The company was founded in 1837 by William Procter and James Gamble.",
+  "desc": "American multinational consumer goods corporation",
+  "url": "https://en.wikipedia.org/wiki/Procter_%26_Gamble"
+ },
+ "A": {
+  "summary": "Agilent Technologies, Inc. is an American global company headquartered in Santa Clara, California, that provides instruments, software, services, and consumables for laboratories. Agilent was established in 1999 as a spin-off from Hewlett-Packard. The resulting initial public offering of Agilent stock was the largest in the history of Silicon Valley at the time.",
+  "desc": "American technology company",
+  "url": "https://en.wikipedia.org/wiki/Agilent_Technologies"
+ },
+ "ABBV": {
+  "summary": "AbbVie Inc., also known as AbbVie, is an American pharmaceutical company headquartered in North Chicago, Illinois. AbbVie produces drugs to treat a wide range of medical issues.",
+  "desc": "American pharmaceutical company",
+  "url": "https://en.wikipedia.org/wiki/AbbVie"
+ },
+ "ABNB": {
+  "summary": "Airbnb, Inc. is an American company operating an online marketplace for short-and-long-term homestays, experiences and services in various countries and regions. It acts as a broker and charges a commission from each booking. Airbnb was founded in 2008 by Brian Chesky, Nathan Blecharczyk, and Joe Gebbia.",
+  "desc": "Online platform for short-term housing rentals",
+  "url": "https://en.wikipedia.org/wiki/Airbnb"
+ },
+ "ABT": {
+  "summary": "Abbott Laboratories, commonly known as Abbott, is an American multinational medical devices and health care company founded in Chicago with headquarters in Abbott Park, Illinois. The company produces pharmaceuticals for sale outside the United States, diagnostic products, nutritional products, and medical devices.",
+  "desc": "American global medical devices and health care products company",
+  "url": "https://en.wikipedia.org/wiki/Abbott_Laboratories"
+ },
+ "ACGL": {
+  "summary": "Arch Capital Group Ltd. is a Bermuda exempted public company which writes insurance, reinsurance and mortgage insurance on a worldwide basis, with a focus on specialty lines, the segment of the insurance industry where the more difficult and unusual risks are written. The company is headquartered in Bermuda and operates globally in 60 offices in North America, Europe, Asia and Australia.",
+  "desc": "Bermuda based insurance company",
+  "url": "https://en.wikipedia.org/wiki/Arch_Capital_Group"
+ },
+ "ACN": {
+  "summary": "Accenture plc is a technology consulting company headquartered in Dublin, Ireland. Founded in 1989 in the United States, Accenture provides information technology and management consulting services across 120 countries globally.",
+  "desc": "Irish professional services company",
+  "url": "https://en.wikipedia.org/wiki/Accenture"
+ },
+ "ADBE": {
+  "summary": "Adobe Inc., formerly Adobe Systems Incorporated, is an American multinational computer software company based in San Jose, California. It offers a wide range of programs from web design tools, photo manipulation, and vector creation to video and audio editing, mobile app development, print layout and animation software.",
+  "desc": "American multinational software company",
+  "url": "https://en.wikipedia.org/wiki/Adobe_Inc."
+ },
+ "ADI": {
+  "summary": "Analog Devices, Inc. (ADI), also known simply as Analog, is an American multinational semiconductor company specializing in data conversion, signal processing, and power management technology, headquartered in Wilmington, Massachusetts.",
+  "desc": "American semiconductor manufacturer",
+  "url": "https://en.wikipedia.org/wiki/Analog_Devices"
+ },
+ "ADM": {
+  "summary": "The Archer-Daniels-Midland Company, commonly known as ADM, is an American multinational food processing and commodities trading corporation founded in 1902 and headquartered in Chicago, Illinois.",
+  "desc": "American food processing and commodities trading corporation",
+  "url": "https://en.wikipedia.org/wiki/Archer_Daniels_Midland"
+ },
+ "ADP": {
+  "summary": "Automatic Data Processing, Inc. (ADP) is an American multinational provider of cloud-based human resources management, payroll processing, and professional employer organization (PEO) services, headquartered in Roseland, New Jersey.",
+  "desc": "American software company",
+  "url": "https://en.wikipedia.org/wiki/ADP_(company)"
+ },
+ "ADSK": {
+  "summary": "Autodesk, Inc. is an American multinational software corporation that provides software products and services for the architecture, engineering, construction, manufacturing, media, education, and entertainment industries. Autodesk is headquartered in San Francisco, California, and has offices worldwide. Its U.S. offices are located in the states of California, Oregon, Colorado, Texas, Michigan, New Hampshire and Massachusetts. Its Canadian offices are located in the provinces of Ontario, Quebec, Alberta, and British Columbia.",
+  "desc": "American software company",
+  "url": "https://en.wikipedia.org/wiki/Autodesk"
+ },
+ "AEE": {
+  "summary": "Ameren Corporation is an American power company created December 31, 1997, by the merger of Union Electric Company of St. Louis, Missouri and the neighboring Central Illinois Public Service Company of Springfield, Illinois. It is now a holding company for several power companies and energy companies. The company is based in St. Louis, with 2.4 million electric, and 900,000 natural gas customers across 64,000 square miles in central and eastern Missouri and the southern four-fifths of Illinois by area.",
+  "desc": "American utilities provider",
+  "url": "https://en.wikipedia.org/wiki/Ameren"
+ },
+ "AEP": {
+  "summary": "American Electric Power Company, Inc. is an American domestic electric utility company in the United States. It is one of the largest electric utility companies in the country, with more than five million customers in 11 states.",
+  "desc": "United States utility company",
+  "url": "https://en.wikipedia.org/wiki/American_Electric_Power"
+ },
+ "AES": {
+  "summary": "The AES Corporation is an American utility and power generation company, headquartered in Arlington, Virginia. It is a global Fortune 500 power company.",
+  "desc": "American energy company",
+  "url": "https://en.wikipedia.org/wiki/AES_Corporation"
+ },
+ "AFL": {
+  "summary": "Aflac Incorporated is an American insurance company and is the largest provider of supplemental insurance in the United States. It was founded in 1955 and is based in Columbus, Georgia. In the U.S., it underwrites a wide range of insurance policies, but is perhaps more known for its payroll deduction insurance coverage, which pays cash benefits when a policyholder has a covered accident or illness. The company states it \"provides financial protection to more than 50 million people worldwide\".",
+  "desc": "American insurance company",
+  "url": "https://en.wikipedia.org/wiki/Aflac"
+ },
+ "AIG": {
+  "summary": "American International Group, Inc. (AIG) is a global insurer headquartered in New York City, with operations in more than 200 countries and jurisdictions. Founded in 1919, the company primarily provides commercial and personal insurance products, including property and casualty insurance, liability coverage, accident and health insurance, and specialty insurance products. The company also provides risk management, multinational, and related insurance services to businesses and individuals.",
+  "desc": "American multinational finance and insurance corporation",
+  "url": "https://en.wikipedia.org/wiki/American_International_Group"
+ },
+ "AIZ": {
+  "summary": "Assurant, Inc. is a global provider of risk management products and services with headquarters in Atlanta. Its businesses provide a diverse set of speciality, niche-market insurance products in the property, casualty, extended device protection, and insurance sectors. The company's main operating segments are Global Housing and Global Lifestyle.",
+  "desc": "American specialized insurance company",
+  "url": "https://en.wikipedia.org/wiki/Assurant"
+ },
+ "AJG": {
+  "summary": "Arthur J. Gallagher & Co. (Gallagher) is an American insurance brokerage and risk management services company based in Rolling Meadows, Illinois, a suburb of Chicago. The company was founded in 1927 and provides insurance brokerage services and risk management services, the latter of which primarily includes the processing of workers compensation and automobile insurance claims.",
+  "desc": "American insurance brokerage",
+  "url": "https://en.wikipedia.org/wiki/Arthur_J._Gallagher_%26_Co."
+ },
+ "AKAM": {
+  "summary": "Akamai Technologies, Inc. is an American company specializing in content delivery network (CDN), cybersecurity, DDoS mitigation, and cloud services. It is headquartered in Cambridge, Massachusetts.",
+  "desc": "American computer networking company",
+  "url": "https://en.wikipedia.org/wiki/Akamai_Technologies"
+ },
+ "ALB": {
+  "summary": "Albemarle Corporation is an American specialty chemicals and mining company headquartered in Charlotte, North Carolina. Its principal businesses produce lithium compounds used in electric-vehicle batteries and energy-storage systems, and bromine-based specialty chemicals, including flame retardants.",
+  "desc": "American chemical company",
+  "url": "https://en.wikipedia.org/wiki/Albemarle_Corporation"
  }
 }

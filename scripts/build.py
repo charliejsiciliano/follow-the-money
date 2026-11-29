@@ -1114,6 +1114,9 @@ def write_index(sp):
             ys = sorted(int(y) for y in c["years"])
             last = c["years"][str(ys[-1])]
             rec.update({"y0": ys[0], "y1": ys[-1], "rev": last.get("rev"), "ni": last.get("ni"), "tpl": c.get("tpl")})
+            prev = c["years"].get(str(ys[-1] - 1), {})
+            if last.get("rev") and prev.get("rev"):
+                rec["g"] = round(last["rev"] / prev["rev"] - 1, 4)
         elif primary.get(e["cik"]) and primary[e["cik"]] != e["t"]:
             rec["alias"] = primary[e["cik"]]
         else:

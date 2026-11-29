@@ -228,5 +228,210 @@
   "summary": "Albemarle Corporation is an American specialty chemicals and mining company headquartered in Charlotte, North Carolina. Its principal businesses produce lithium compounds used in electric-vehicle batteries and energy-storage systems, and bromine-based specialty chemicals, including flame retardants.",
   "desc": "American chemical company",
   "url": "https://en.wikipedia.org/wiki/Albemarle_Corporation"
+ },
+ "ALGN": {
+  "summary": "Align Technology, Inc. is an American manufacturer of 3D digital scanners and Invisalign clear aligners used in orthodontics and restorative workflow. It was founded in 1997 and is headquartered in Tempe, Arizona. The company manufactures the aligners in Juarez (Mexico), Wrocław (Poland), Ziyang (China) and its scanners in Israel and China. The company is best known for its Invisalign system, which is a clear aligner treatment used to straighten teeth.",
+  "desc": "American company that produces orthodontics devices",
+  "url": "https://en.wikipedia.org/wiki/Align_Technology"
+ },
+ "ALL": {
+  "summary": "The Allstate Corporation is an American insurance company, headquartered in Glenview, Illinois since 2022. Founded in 1931 as part of Sears, Roebuck and Co., it was spun off in 1993, but was still partially owned by Sears until it became an independent company completely in June 1995. The company also has personal line insurance operations in Canada.",
+  "desc": "American insurance company",
+  "url": "https://en.wikipedia.org/wiki/Allstate"
+ },
+ "ALLE": {
+  "summary": "Allegion plc is an American Irish-domiciled provider of security products for homes and businesses.",
+  "desc": "Irish-American security company",
+  "url": "https://en.wikipedia.org/wiki/Allegion"
+ },
+ "AMAT": {
+  "summary": "Applied Materials, Inc. is an American corporation that supplies equipment, services and software for the manufacture of semiconductor chips for electronics, flat panel displays for computers, smartphones, televisions, and solar products. The company also supplies equipment to produce coatings for flexible electronics, packaging and other applications. The company is headquartered in Santa Clara, California, and is the second largest supplier of semiconductor equipment in the world based on revenue behind Dutch company ASML.",
+  "desc": "American semiconductor equipment company",
+  "url": "https://en.wikipedia.org/wiki/Applied_Materials"
+ },
+ "AMCR": {
+  "summary": "Amcor plc is a multinational packaging company founded in Australia that develops and produces flexible packaging, rigid containers, specialty cartons, closures and services for food, beverage, pharmaceutical, medical-device, home and personal-care, and other products.",
+  "desc": "Packaging company",
+  "url": "https://en.wikipedia.org/wiki/Amcor"
+ },
+ "AMD": {
+  "summary": "Advanced Micro Devices, Inc. (AMD) is an American multinational semiconductor company headquartered in Santa Clara, California. It develops central processing units (CPUs), graphics processing units (GPUs), field-programmable gate arrays (FPGAs), system-on-chips (SoCs), and high-performance computer components. AMD serves a wide range of business and consumer markets, including personal computers (PCs), gaming, data centers, and embedded systems.",
+  "desc": "American multinational semiconductor company",
+  "url": "https://en.wikipedia.org/wiki/AMD"
+ },
+ "AME": {
+  "summary": "AMETEK, Inc. is an American multinational conglomerate and global designer and manufacturer of electronic instruments and electromechanical devices with headquarters in the United States and over 150 sites worldwide.",
+  "desc": "American manufacturing company",
+  "url": "https://en.wikipedia.org/wiki/Ametek"
+ },
+ "AMGN": {
+  "summary": "Amgen Inc. is an American multinational biopharmaceutical company headquartered in Thousand Oaks, California. The company is ranked 18th on the list of largest biomedical companies by revenue. The name \"AMGen\" is a portmanteau of the company's original name, Applied Molecular Genetics.",
+  "desc": "American multinational biopharmaceutical company",
+  "url": "https://en.wikipedia.org/wiki/Amgen"
+ },
+ "AMP": {
+  "summary": "Ameriprise Financial, Inc. is an American diversified financial services company and bank holding company based in Minneapolis, Minnesota. It provides financial planning products and services, including wealth management, asset management, insurance, annuities, and estate planning.",
+  "desc": "American financial services company",
+  "url": "https://en.wikipedia.org/wiki/Ameriprise_Financial"
+ },
+ "AMT": {
+  "summary": "American Tower Corporation is an American real estate investment trust which owns, develops and operates wireless and broadcast communications infrastructure in several countries. It is headquartered in Boston, Massachusetts.",
+  "desc": "American communications infrastructure company",
+  "url": "https://en.wikipedia.org/wiki/American_Tower"
+ },
+ "ANET": {
+  "summary": "Arista Networks, Inc. is an American provider of client to cloud networking services for large data center/AI, campus and routing environments.",
+  "desc": "American information technology company",
+  "url": "https://en.wikipedia.org/wiki/Arista_Networks"
+ },
+ "AON": {
+  "summary": "Aon plc is an international professional services firm. It has two divisions: Risk Capital, which provides brokerage and consulting services for risk management, insurance and reinsurance, and Human Capital, which provides services related to health insurance, retirement plans, pension plans, and talent advisory.",
+  "desc": "Professional services firm",
+  "url": "https://en.wikipedia.org/wiki/Aon_plc"
+ },
+ "AOS": {
+  "summary": "A. O. Smith Corporation is an American manufacturer of both residential and commercial water heaters and boilers, and the largest manufacturer and marketer of water heaters in North America. It also supplies water treatment and purification products in the Asian market. The company has 27 locations worldwide, including five manufacturing facilities in North America, as well as plants in Bengaluru in India, Nanjing in China and Veldhoven in The Netherlands.",
+  "desc": "American manufacturer",
+  "url": "https://en.wikipedia.org/wiki/A._O._Smith"
+ },
+ "APA": {
+  "summary": "APA Corporation, a holding company for Apache Corporation, is an American company engaged in hydrocarbon exploration. It is organized in Delaware and headquartered in Houston.",
+  "desc": "American energy company",
+  "url": "https://en.wikipedia.org/wiki/APA_Corporation"
+ },
+ "APD": {
+  "summary": "Air Products and Chemicals, Inc. is a U.S.-based international corporation whose principal business is selling gases and chemicals for industrial use. Air Products is headquartered in Trexlertown, Pennsylvania, in the Lehigh Valley region of eastern Pennsylvania.",
+  "desc": "American multinational company",
+  "url": "https://en.wikipedia.org/wiki/Air_Products"
+ },
+ "APH": {
+  "summary": "Amphenol Corporation, headquartered in Wallingford, Connecticut, is one of the largest designers, manufacturers and marketers of electrical, electronic and fiber optic connectors and interconnect systems, antennas, sensors and sensor-based products and coaxial, high-speed, fiber optic, and specialty cable.",
+  "desc": "American manufacturer of electrical connectors",
+  "url": "https://en.wikipedia.org/wiki/Amphenol"
+ },
+ "APO": {
+  "summary": "Apollo Global Management, Inc. is an American asset management firm that primarily invests in alternative assets. As of 2025, the company had $840 billion of assets under management, including $392 billion invested in credit, including mezzanine capital, hedge funds, non-performing loans, and collateralized loan obligations, $99 billion invested in private equity, and $46.2 billion invested in real assets, which includes real estate and infrastructure. The company invests money on behalf of pension funds, financial endowments, and sovereign wealth funds, as well as other institutional and individual investors.",
+  "desc": "American private equity company",
+  "url": "https://en.wikipedia.org/wiki/Apollo_Global_Management"
+ },
+ "APP": {
+  "summary": "AppLovin Corporation is an American mobile technology company headquartered in Palo Alto, California. Founded in 2012, the company helps developers market, monetize, analyze and publish their apps through its mobile advertising, marketing, and analytics platforms, SSP MAX; DSP AppDiscovery; and SparkLabs creative studio. The company also invests in various mobile game publishers.",
+  "desc": "American mobile technology company",
+  "url": "https://en.wikipedia.org/wiki/AppLovin"
+ },
+ "APTV": {
+  "summary": "Aptiv PLC is a supplier of automotive technology and components. It is organized in Jersey and is a resident of Schaffhausen, Switzerland, for tax purposes. The company operates 139 major manufacturing facilities and 11 major technical centers and has a presence in 50 countries.",
+  "desc": "Automotive parts company",
+  "url": "https://en.wikipedia.org/wiki/Aptiv"
+ },
+ "ARE": {
+  "summary": "Alexandria Real Estate Equities, Inc. is a real estate investment trust based in Pasadena, California that invests in office buildings and laboratories leased to tenants in the life science and technology industries. Properties are generally located near universities to attract tenants. The company owns several major technology/biotechnology office campuses including the 740,972 square foot Alexandria Center for Life Science in Manhattan, and the 2,365,487 square foot Alexandria Center at Kendall Square and the 1,181,635 square foot Technology Square in the Boston area.",
+  "desc": "American real estate company",
+  "url": "https://en.wikipedia.org/wiki/Alexandria_Real_Estate_Equities"
+ },
+ "ARES": {
+  "summary": "Ares Management Corporation is a global alternative investment manager operating in the credit, private equity and real estate markets. The company was founded in 1997, with additional offices across North America, Europe, and Asia.",
+  "desc": "American asset management company",
+  "url": "https://en.wikipedia.org/wiki/Ares_Management"
+ },
+ "ATO": {
+  "summary": "Atmos Energy Corporation, headquartered in Dallas, Texas, is one of the United States' largest natural-gas-only distributors, serving about three million natural gas distribution customers in over 1,400 communities in nine states from the Blue Ridge Mountains in the East to the Rocky Mountains in the West.",
+  "desc": "American energy company",
+  "url": "https://en.wikipedia.org/wiki/Atmos_Energy"
+ },
+ "AVGO": {
+  "summary": "Broadcom Inc. is an American multinational designer, developer, manufacturer, and global supplier of a wide range of semiconductor and infrastructure software products. Broadcom's product offerings serve the data center, networking, software, broadband, wireless, storage, and industrial markets. As of 2026, Broadcom is one of the largest companies globally.",
+  "desc": "American semiconductor company",
+  "url": "https://en.wikipedia.org/wiki/Broadcom"
+ },
+ "AVY": {
+  "summary": "Avery Dennison Corporation is an American multinational manufacturer and distributor of pressure-sensitive adhesive materials, apparel branding labels and tags, RFID inlays, and specialty medical products. The company is a member of the Fortune 500 and is headquartered in Mentor, Ohio.",
+  "desc": "American corporation",
+  "url": "https://en.wikipedia.org/wiki/Avery_Dennison"
+ },
+ "AWK": {
+  "summary": "American Water Works Company, Inc. is an American public utility company that, through its subsidiaries, provides water and wastewater services in the United States.",
+  "desc": "American water utility company",
+  "url": "https://en.wikipedia.org/wiki/American_Water_Works"
+ },
+ "AXON": {
+  "summary": "Axon Enterprise, Inc. is an American company based in Scottsdale, Arizona, that develops weapons and technology products for military, law enforcement, and civilians.",
+  "desc": "American munitions and defense contractor",
+  "url": "https://en.wikipedia.org/wiki/Axon_Enterprise"
+ },
+ "AXP": {
+  "summary": "American Express Company (Amex) is an American bank holding company and multinational financial services corporation that specializes in payment cards. It is headquartered at 200 Vesey Street, also known as American Express Tower, in the Battery Park City neighborhood of Lower Manhattan; in 2026, the company announced that it would develop and be the sole occupant of the new 2 World Trade Center skyscraper in the nearby World Trade Center complex.",
+  "desc": "American multinational financial services corporation",
+  "url": "https://en.wikipedia.org/wiki/American_Express"
+ },
+ "AZO": {
+  "summary": "AutoZone, Inc., doing business as AutoZone, is an American retailer of aftermarket automotive parts and accessories – the largest in the United States. Founded in 1979, AutoZone has 7,140 stores across the United States, Mexico, Puerto Rico, Brazil, and the US Virgin Islands. The company is based in Memphis, Tennessee.",
+  "desc": "American automotive parts company",
+  "url": "https://en.wikipedia.org/wiki/AutoZone"
+ },
+ "BA": {
+  "summary": "The Boeing Company is an American multinational corporation that designs and manufactures airplanes, rotorcraft, rockets, satellites, and missiles worldwide. The company also provides leasing and product support services. Boeing is among the largest global aerospace manufacturers; it is the fourth-largest defense contractor in the world based on 2022 revenue and is the largest exporter in the United States by dollar value. Boeing was founded in 1916 by William E. Boeing in Seattle, Washington. The present corporation is the result of the Boeing acquisition of McDonnell Douglas on August 1, 1997.",
+  "desc": "American aerospace and defense corporation",
+  "url": "https://en.wikipedia.org/wiki/Boeing"
+ },
+ "BALL": {
+  "summary": "Ball Corporation is an American aluminum manufacturing company headquartered in Westminster, Colorado, United States. It is best known for its early production of glass jars, lids, and related products used for home canning. Since its founding in Buffalo, New York, in 1880, when it was known as the Wooden Jacket Can Company, the Ball company has expanded and diversified into other business ventures, including aerospace technology. It eventually became the world's largest manufacturer of recyclable aluminum packaging for a variety of beverage, home and personal care applications.",
+  "desc": "American aerospace and metal food and beverage container manufacturer",
+  "url": "https://en.wikipedia.org/wiki/Ball_Corporation"
+ },
+ "BAX": {
+  "summary": "Baxter International Inc. is an American multinational healthcare company with headquarters in Deerfield, Illinois.",
+  "desc": "American multinational healthcare company",
+  "url": "https://en.wikipedia.org/wiki/Baxter_International"
+ },
+ "BBY": {
+  "summary": "Best Buy Co., Inc. is an American multinational consumer electronics retailer headquartered in Richfield, Minnesota. Originally founded by Richard M. Schulze and James Wheeler in 1966 as an audio specialty store called Sound of Music, it was rebranded under its current name with an emphasis on consumer electronics in 1983.",
+  "desc": "American multinational consumer electronics retailer",
+  "url": "https://en.wikipedia.org/wiki/Best_Buy"
+ },
+ "BDX": {
+  "summary": "Becton, Dickinson and Company is an American multinational medical technology company that manufactures and sells medical devices, instrument systems, and reagents. BD also provides consulting and analytics services in certain areas.",
+  "desc": "American biotechnology Company",
+  "url": "https://en.wikipedia.org/wiki/BD_(company)"
+ },
+ "BE": {
+  "summary": "Bloom Energy Corporation is an American public company that designs and manufactures solid oxide fuel cells (SOFCs) which produce electricity from natural gas onsite for data centers and commercial users. It was founded in 2001 and is headquartered in San Jose, California, United States. Its SOFCs generate electricity directly from natural gas, biogas, or hydrogen. Its SOFCs are modular 65kW units that sold for about $1.2 million each and generated electricity for 13.5 cents per kilowatt hour. Bloom also developed electrolyzers for hydrogen production, and holds more than 1000 patents globally.",
+  "desc": "American fuel cell company",
+  "url": "https://en.wikipedia.org/wiki/Bloom_Energy"
+ },
+ "BEN": {
+  "summary": "Franklin Templeton, Inc. is an American multinational investment management holding company that, together with its subsidiaries, is referred to as Franklin Templeton. It is a global investment firm with operations in over 150 countries. They were founded in New York City in 1947 as Franklin Distributors, Inc. In 1992 they merged with Templeton, Galbraith & Hansberger which had started in 1954 under John Templeton.",
+  "desc": "American investment firm",
+  "url": "https://en.wikipedia.org/wiki/Franklin_Templeton"
+ },
+ "BF.B": {
+  "summary": "Brown-Forman Corporation is an American family-controlled publicly traded company, one of the largest in the spirits and wine business. Based in Louisville, Kentucky, it manufactures several well-known brands throughout the world, including Jack Daniel's, Old Forester, Woodford Reserve, GlenDronach, BenRiach, Glenglassaugh, Herradura, Korbel, and Chambord. Brown-Forman also owned Southern Comfort and Tuaca before selling them off in 2016.",
+  "desc": "American spirit and wine producer and distributor",
+  "url": "https://en.wikipedia.org/wiki/Brown-Forman"
+ },
+ "BG": {
+  "summary": "Bunge Global SA (BUN-ghee) is a global agribusiness and food company, incorporated in Geneva, Switzerland, and headquartered in St. Louis, Missouri, United States.",
+  "desc": "Swiss-domiciled agribusiness company",
+  "url": "https://en.wikipedia.org/wiki/Bunge_Global"
+ },
+ "BIIB": {
+  "summary": "Biogen Inc. is an American multinational biotechnology company based in Cambridge, Massachusetts, United States specializing in the treatment of neurological diseases. The company's primary products are dimethyl fumarate (Tecfidera), diroximel fumarate (Vumerity), interferon beta-1a (AVONEX), peginterferon beta-1a (Plegridy), and natalizumab (Tysabri), all for the treatment of multiple sclerosis ; nusinersen (Spinraza) for the treatment of spinal muscular atrophy ; omaveloxolone (Skyclarys) for the treatment of Friedreich's ataxia ; tofersen (Qalsody) for the treatment of ALS; and dimethyl fumarate (Fumaderm) for the treatment of severe plaque psoriasis. The company also produces 5 biosimilars and has collaborations with Genentech for several drugs.",
+  "desc": "American multinational biotechnology company",
+  "url": "https://en.wikipedia.org/wiki/Biogen"
+ },
+ "BKNG": {
+  "summary": "Booking Holdings Inc. is an American travel technology company based in Norwalk, Connecticut, that owns and operates several travel fare aggregators and travel fare metasearch engines including namesake and flagship Booking.com, Priceline.com, Agoda, Kayak, Cheapflights, Rentalcars.com, Momondo, and OpenTable. It operates websites in about 40 languages and 200 countries.",
+  "desc": "American travel technology company",
+  "url": "https://en.wikipedia.org/wiki/Booking_Holdings"
+ },
+ "BKR": {
+  "summary": "Baker Hughes Company is an American global energy technology company co-headquartered in Houston, Texas and London, UK. As one of the world's largest oil field services, industrial and energy technology companies, it provides products and services to the oil and gas industry for exploration and production, as well as other energy and industrial applications. It operates in over 120 countries, with facilities in Australia, Brazil, Singapore, Malaysia, India, UAE, Saudi Arabia, Italy, Germany, Norway, the United Kingdom, Namibia, Nigeria and the United States.",
+  "desc": "American energy technology company",
+  "url": "https://en.wikipedia.org/wiki/Baker_Hughes"
+ },
+ "BLK": {
+  "summary": "BlackRock, Inc. is an American multinational investment company. Founded in 1988, initially as an enterprise risk management and fixed income institutional asset manager, BlackRock is the largest asset manager worldwide, with $15.3 trillion in assets under management as of 2026. Headquartered in New York City, BlackRock has 70 offices in 30 countries and clients in over 100 countries.",
+  "desc": "American investment company",
+  "url": "https://en.wikipedia.org/wiki/BlackRock"
  }
 }

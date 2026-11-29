@@ -1,40 +1,40 @@
-[1/500] NVDA   years=18 new=17 tpl=std    lines= 84 flags=1 req=87 15s
-[2/500] AAPL   years=18 new=18 tpl=std    lines= 86 flags=0 req=92 17s
-[3/500] WMT    years=18 new=17 tpl=std    lines= 83 flags=1 req=88 15s
-[4/500] MSFT   years=18 new=17 tpl=std    lines= 86 flags=0 req=87 17s
-[5/500] AMZN   years=17 new=17 tpl=std    lines= 73 flags=2 req=86 15s
-[6/500] GOOGL  years=17 new=17 tpl=std    lines= 81 flags=0 req=88 17s
-[7/500] META   years=16 new=14 tpl=std    lines= 78 flags=1 req=72 13s
-[8/500] TSLA   years=17 new=15 tpl=std    lines= 78 flags=1 req=77 13s
-[9/500] JPM    years=17 new=17 tpl=bank   lines= 61 flags=1 req=154 28s
-[10/500] BRK.B  years=17 new=17 tpl=simple lines= 16 flags=1 req=87 16s
-[11/500] KO     years=17 new=17 tpl=std    lines= 82 flags=1 req=87 16s
-[12/500] XOM    years=17 new=17 tpl=simple lines= 83 flags=0 req=88 17s
-[13/500] JNJ    years=17 new=17 tpl=std    lines= 85 flags=0 req=86 17s
-[14/500] V      years=18 new=18 tpl=simple lines= 83 flags=0 req=92 17s
-[15/500] COST   years=18 new=17 tpl=std    lines= 82 flags=1 req=87 15s
-[16/500] NFLX   years=17 new=17 tpl=std    lines= 82 flags=1 req=88 15s
-[17/500] DIS    years=18 new=18 tpl=simple lines= 77 flags=1 req=94 21s
-[18/500] MCD    years=17 new=17 tpl=simple lines= 80 flags=1 req=87 15s
-[19/500] NKE    years=18 new=17 tpl=std    lines= 84 flags=0 req=87 15s
-[20/500] PG     years=18 new=17 tpl=std    lines= 85 flags=0 req=88 15s
-[21/500] A      years=17 new=17 tpl=std    lines= 69 flags=0 req=87 18s
-[22/500] ABBV   years=15 new=13 tpl=std    lines= 72 flags=3 req=67 12s
-[23/500] ABNB   years= 7 new= 5 tpl=std    lines= 31 flags=2 req=26 4s
-[24/500] ABT    years=17 new=17 tpl=std    lines= 82 flags=1 req=87 19s
-[25/500] ACGL   years=17 new=16 tpl=simple lines= 78 flags=0 req=81 18s
-[26/500] ACN    years=18 new=17 tpl=std    lines= 75 flags=5 req=88 19s
-[27/500] ADBE   years=17 new=17 tpl=std    lines= 82 flags=0 req=87 16s
-[28/500] ADI    years=18 new=18 tpl=std    lines= 88 flags=0 req=92 18s
-[29/500] ADM    years=17 new=16 tpl=std    lines= 76 flags=0 req=82 17s
-[30/500] ADP    years=18 new=17 tpl=std    lines= 77 flags=0 req=87 16s
-[31/500] ADSK   years=18 new=17 tpl=std    lines= 83 flags=1 req=87 18s
-[32/500] AEE    years=17 new=17 tpl=simple lines= 80 flags=2 req=86 18s
-[33/500] AEP    years=17 new=17 tpl=simple lines= 61 flags=2 req=87 19s
-[34/500] AES    years=17 new=17 tpl=std    lines= 56 flags=8 req=86 18s
-[35/500] AFL    years=17 new=17 tpl=simple lines= 74 flags=0 req=87 19s
-[36/500] AIG    years=17 new=17 tpl=simple lines= 67 flags=2 req=89 17s
-[37/500] AIZ    years=17 new=17 tpl=simple lines= 81 flags=1 req=86 20s
-[38/500] AJG    years=17 new=16 tpl=simple lines= 81 flags=0 req=82 15s
-[39/500] AKAM   years=17 new=17 tpl=std    lines= 82 flags=0 req=86 20s
-[40/500] ALB    years=17 new=16 tpl=std    lines= 76 flags=4 req=82 14s
+[1/500] NVDA   years=18 new= 1 tpl=std    lines= 84 flags=1 req=7 2s
+[2/500] AAPL   years=18 new= 0 tpl=std    lines= 86 flags=0 req=2 0s
+[3/500] WMT    years=18 new= 1 tpl=std    lines= 83 flags=1 req=8 1s
+[4/500] MSFT   years=18 new= 0 tpl=std    lines= 86 flags=0 req=2 0s
+[5/500] AMZN   years=17 new= 1 tpl=std    lines= 73 flags=0 req=7 1s
+[6/500] GOOGL  years=17 new= 1 tpl=std    lines= 81 flags=0 req=9 2s
+[7/500] META   years=16 new= 1 tpl=std    lines= 78 flags=0 req=8 1s
+[8/500] TSLA   years=17 new= 0 tpl=std    lines= 78 flags=0 req=2 0s
+[9/500] JPM    years=17 new= 1 tpl=bank   lines= 61 flags=1 req=74 13s
+[10/500] BRK.B  years=17 new= 0 tpl=simple lines= 16 flags=0 req=2 0s
+[11/500] KO     years=17 new= 1 tpl=std    lines= 82 flags=1 req=7 1s
+[12/500] XOM    years=17 new= 0 tpl=simple lines= 83 flags=0 req=3 0s
+[13/500] JNJ    years=17 new= 1 tpl=std    lines= 85 flags=0 req=7 1s
+[14/500] V      years=18 new= 0 tpl=simple lines= 83 flags=0 req=2 0s
+[15/500] COST   years=18 new= 0 tpl=std    lines= 82 flags=1 req=2 0s
+[16/500] NFLX   years=17 new= 1 tpl=std    lines= 82 flags=1 req=8 2s
+[17/500] DIS    years=18 new= 0 tpl=simple lines= 77 flags=1 req=4 1s
+[18/500] MCD    years=17 new= 1 tpl=simple lines= 80 flags=1 req=7 1s
+[19/500] NKE    years=18 new= 0 tpl=std    lines= 84 flags=0 req=2 0s
+[20/500] PG     years=18 new= 0 tpl=std    lines= 85 flags=0 req=3 1s
+[21/500] A      years=17 new= 0 tpl=std    lines= 69 flags=0 req=2 0s
+[22/500] ABBV   years=15 new= 1 tpl=std    lines= 72 flags=1 req=7 1s
+[23/500] ABNB   years= 7 new= 1 tpl=std    lines= 31 flags=0 req=7 1s
+[24/500] ABT    years=17 new= 0 tpl=std    lines= 82 flags=0 req=2 0s
+[25/500] ACGL   years=17 new= 1 tpl=simple lines= 78 flags=0 req=7 1s
+[26/500] ACN    years=18 new= 0 tpl=std    lines= 75 flags=5 req=3 1s
+[27/500] ADBE   years=17 new= 0 tpl=std    lines= 82 flags=0 req=2 0s
+[28/500] ADI    years=18 new= 0 tpl=std    lines= 88 flags=0 req=2 0s
+[29/500] ADM    years=17 new= 0 tpl=std    lines= 76 flags=0 req=2 0s
+[30/500] ADP    years=18 new= 0 tpl=std    lines= 77 flags=0 req=2 0s
+[31/500] ADSK   years=18 new= 1 tpl=std    lines= 83 flags=1 req=7 1s
+[32/500] AEE    years=17 new= 1 tpl=simple lines= 80 flags=0 req=8 2s
+[33/500] AEP    years=17 new= 0 tpl=simple lines= 61 flags=0 req=2 0s
+[34/500] AES    years=17 new= 1 tpl=std    lines= 56 flags=0 req=7 1s
+[35/500] AFL    years=17 new= 0 tpl=simple lines= 74 flags=0 req=2 0s
+[36/500] AIG    years=17 new= 0 tpl=simple lines= 67 flags=1 req=4 1s
+[37/500] AIZ    years=17 new= 1 tpl=simple lines= 81 flags=0 req=7 2s
+[38/500] AJG    years=17 new= 0 tpl=simple lines= 81 flags=0 req=2 0s
+[39/500] AKAM   years=17 new= 1 tpl=std    lines= 82 flags=0 req=7 1s
+[40/500] ALB    years=17 new= 0 tpl=std    lines= 76 flags=1 req=2 0s

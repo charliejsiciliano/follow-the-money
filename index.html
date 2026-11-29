@@ -397,8 +397,8 @@ function val(y,id){
     case 'ncl': return y.tl!=null&&y.cl!=null?y.tl-y.cl:null;
     case 'hub': return null;
     case 'deficit': return y.eqTot!=null&&y.eqTot<0?y.eqTot:null;
-    case 'debtTot': return y.ta!=null?(y.debtST||0)+(y.ltd||0):null;
-    case 'cashInv': return y.ta!=null?(y.cash||0)+(y.sti||0)+(y.lti||0):null;
+    case 'debtTot': return y.debtST||y.ltd?(y.debtST||0)+(y.ltd||0):null;
+    case 'cashInv': return y.cash!=null||y.sti!=null||y.lti!=null?(y.cash||0)+(y.sti||0)+(y.lti||0):null;
     case 'cfRecon': return y.chg!=null&&y.cfi!=null&&y.cff!=null?y.chg-(y.cfo+y.cfi+y.cff+(y.fx||0)):null;
     case 'returned': return y.cfo==null?null:(y.buyback||0)+(y.div||0);
     default: return y[id]!=null?y[id]:null;
@@ -829,7 +829,7 @@ function ratios(fy){
   const avgEq=y.eq!=null?(prev&&prev.eq!=null?(y.eq+prev.eq)/2:y.eq):null;
   const div=(a,b)=>a!=null&&b?a/b:null;
   return {rev:y.rev,ni:y.ni,gm:div(y.gp,y.rev),om:div(y.opInc,y.rev),pm:div(y.pretax,y.rev),nm:div(y.ni,y.rev),fcf:y.fcf,
-    roe:avgEq>0?y.ni/avgEq:null,de:y.eq>0?((y.debtST||0)+(y.ltd||0))/y.eq:null,cr:div(y.ca,y.cl),ea:div(y.eq,y.ta),eps:y.epsAdj!=null?y.epsAdj:y.epsD,nii:y.nii!=null?y.nii:(y.intInc!=null&&y.intExp!=null?y.intInc-y.intExp:null),eff:div(y.nonIntExp,y.rev),growth:prev&&prev.rev?y.rev/prev.rev-1:null};
+    roe:avgEq>0?y.ni/avgEq:null,de:y.eq>0&&(y.debtST||y.ltd)?((y.debtST||0)+(y.ltd||0))/y.eq:null,cr:div(y.ca,y.cl),ea:div(y.eq,y.ta),eps:y.epsAdj!=null?y.epsAdj:y.epsD,nii:y.nii!=null?y.nii:(y.intInc!=null&&y.intExp!=null?y.intInc-y.intExp:null),eff:div(y.nonIntExp,y.rev),growth:prev&&prev.rev?y.rev/prev.rev-1:null};
 }
 function renderKPIs(){
   const a=ratios(S.fy), b=S.cmp?ratios(S.cmp):{};
@@ -938,7 +938,8 @@ function renderProfile(){
   const ys=YRS();
   const facts=[['Founded',c.founded],['Headquarters',c.hq],['In the S&P 500 since',c.added?c.added.slice(0,4):null],['Fiscal year ends',fyeText(sec.fye)],['Data in this site',`FY${ys[0]}–FY${ys[ys.length-1]}`]].filter(r=>r[1]);
   const former=(sec.formerNames||[]).filter(n=>n&&n.toUpperCase()!==(sec.secName||'').toUpperCase());
-  const edgar=`https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${c.cik}&type=10-K&dateb=&owner=include&count=40`;
+  const lastF=Object.values(c.filings||{}).sort((a,b)=>(a[1]||'').localeCompare(b[1]||'')).pop();
+  const edgar=`https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${(lastF&&lastF[5])||c.cik}&type=10-K&dateb=&owner=include&count=40`;
   $('profile').innerHTML=`<div><div class="pname">${esc(c.name)}</div><div class="ptick">${esc(c.t)}${sec.exchanges&&sec.exchanges.length?' · '+esc(sec.exchanges[0]):''} · <a href="${edgar}" target="_blank" rel="noopener">All 10-K filings on SEC.gov ↗</a></div><div class="tags">${[c.sector,c.sub].filter(Boolean).map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>
    <div class="psum" id="psum"><div class="clamp">${p.summary?esc(p.summary):'Company background is not available yet.'}${former.length?` <span style="color:var(--ink2)">Formerly filed with the SEC as ${former.map(n=>esc(titleCase(n))).join(', ')}.</span>`:''}</div>${p.summary?`<div class="src"><button id="more">Read more</button> · From <a href="${p.url}" target="_blank" rel="noopener">Wikipedia</a> (CC BY-SA 4.0)</div>`:''}</div>
    <div><table class="facts">${facts.map(([k,v])=>`<tr><td>${k}</td><td>${esc(v)}</td></tr>`).join('')}</table></div>`;

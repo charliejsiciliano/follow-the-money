@@ -3,7 +3,7 @@ name: Publish site
 on:
   push:
     branches: [main]
-    paths: ["index.html", ".github/workflows/site.yml"]
+    paths: ["index.html", "data/**", ".github/workflows/site.yml"]
   workflow_dispatch:
 
 permissions:

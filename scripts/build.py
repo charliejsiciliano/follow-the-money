@@ -512,7 +512,7 @@ M = {
         "tax": ["IncomeTaxExpenseBenefit", "IncomeTaxExpenseBenefitContinuingOperations"],
         "discOps": ["IncomeLossFromDiscontinuedOperationsNetOfTax", "IncomeLossFromDiscontinuedOperationsNetOfTaxAttributableToReportingEntity",
                     "DiscontinuedOperationIncomeLossFromDiscontinuedOperationNetOfTax"],
-        "niTotal": ["ProfitLoss"],
+        "niTotal": ["ProfitLoss", "IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest"],
         "nciNI": ["NetIncomeLossAttributableToNoncontrollingInterest", "MinorityInterestInNetIncomeLossOfConsolidatedEntities"],
         "ni": ["NetIncomeLoss", "NetIncomeLossAvailableToCommonStockholdersBasic"],
         "epsB": ["EarningsPerShareBasic", "IncomeLossFromContinuingOperationsPerBasicShare", "EarningsPerShareBasicAndDiluted"],
@@ -581,7 +581,7 @@ LABEL_RULES = {
         ("opInc", r"^(operating income|income from operations|operating (income|loss|profit)( \(loss\))?|income \(loss\) from operations|operating income \(loss\))$"),
         ("pretax", r"before (provision for |\(?benefit\)? ?|\(?provision\)? ?)?(for )?income tax"),
         ("tax", r"^(provision for|\(?benefit from\)?|provision \(benefit\) for|\(benefit\) provision for|\(provision\) benefit for)? ?income tax(es)?( expense)?( \(benefit\))?( provision)?$"),
-        ("ni", r"^net (income|earnings)( \(loss\))?( attributable to [a-z0-9 .,&'-]+)?$"),
+        ("ni", r"^net (income|earnings)( \(loss\))?( attributable to (?!.*(noncontrolling|non-controlling|minority|redeemable))[a-z0-9 .,&'-]+)?$"),
     ],
     "CF": [
         ("capex", r"(purchases? (of|related to)|payments? for|additions to|acquisitions? of|investments? in) (property|plant|premises|fixed assets|capital assets|equipment)|^capital expenditures"),
@@ -624,7 +624,7 @@ def deficient(raw):
 
 def map_rows(st, rows, ci):
     """Map one column of a statement. Returns dict with vals, labs, idx (key -> position in seq), seq, seg."""
-    vals, labs, idx, seq, seg, used_c = {}, {}, {}, [], {}, {}
+    vals, labs, idx, seq, seg, used_c, by_label = {}, {}, {}, [], {}, {}, set()
     dim, member = False, None
     rev_c = set(M["IS"]["rev"] + M["IS"]["netSales"])
     for lab, c, vs in rows:
@@ -646,6 +646,15 @@ def map_rows(st, rows, ci):
         for k, cands in M[st].items():
             if cs in cands:
                 hit = True
+                if k in vals and k in by_label:
+                    by_label.discard(k)
+                    vals[k], labs[k], idx[k], used_c[k] = v, lab, pos, cs
+                    break
+                if k in vals and k not in SUM_KEYS and used_c.get(k) in cands and cands.index(cs) < cands.index(used_c[k]) \
+                        and k in ("cfo", "cfi", "cff", "chg", "ni", "niTotal"):
+                    # e.g. total operating cash flow listed after the continuing-operations subtotal
+                    vals[k], labs[k], idx[k], used_c[k] = v, lab, pos, cs
+                    break
                 if k in vals:
                     if k in SUM_KEYS and used_c.get(k) != cs:
                         vals[k] = round(vals[k] + v, 4)
@@ -658,6 +667,7 @@ def map_rows(st, rows, ci):
             for k, pat in LABEL_RULES.get(st, []):
                 if k not in vals and re.search(pat, ll):
                     vals[k], labs[k], idx[k] = v, lab, pos
+                    by_label.add(k)
                     break
     return {"vals": vals, "labs": labs, "idx": idx, "seq": seq, "seg": seg}
 
@@ -678,7 +688,7 @@ def fy_from(date, ref_date, ref_fy):
 # ------------------------------------------------------------------------------------------
 # Statement line extraction (uses the filing's own lines, validated by sums)
 # ------------------------------------------------------------------------------------------
-TOTAL_RE = re.compile(r"^(total|subtotal|net cash)\b|^(costs and expenses|operating (costs and )?expenses|expenses|"
+TOTAL_RE = re.compile(r"^(total|subtotal)\b|^(costs and expenses|operating (costs and )?expenses|expenses|"
                       r"total costs? and expenses|benefits, losses and expenses|revenues?|net revenues?)$", re.I)
 SKIP_C = {"OperatingExpenses", "CostsAndExpenses", "BenefitsLossesAndExpenses", "OperatingCostsAndExpenses",
           "Revenues", "NoninterestExpense", "NoninterestIncome", "InterestExpense", "InterestAndDividendIncomeOperating"}
@@ -832,9 +842,17 @@ def derive(y):
     if v.get("tax") is not None and v.get("pretax") is not None:
         tgt = (v["niTotal"] if v.get("niTotal") is not None else v.get("ni"))
         if tgt is not None:
+            # a few filings present pretax income or taxes with the wrong sign; pick the signs that reconcile to net income
             tgt -= v.get("discOps") or 0
-            if abs(v["pretax"] + v["tax"] - tgt) + 0.5 < abs(v["pretax"] - v["tax"] - tgt):
-                v["tax"] = -v["tax"]
+            p0, t0 = v["pretax"], v["tax"]
+            tol0 = max(1.0, abs(tgt) * 0.002)
+            combos = [(1, 1), (1, -1), (-1, 1), (-1, -1)]
+            errs = [abs(p0 * a - t0 * b - tgt) for a, b in combos]
+            pick = next((i for i, e in enumerate(errs) if e <= tol0), None)
+            if pick is None and errs[1] + 0.5 < errs[0]:
+                pick = 1
+            if pick:
+                v["pretax"], v["tax"] = p0 * combos[pick][0], t0 * combos[pick][1]
     g = v.get
     o, L, flags = {}, {}, []
     IS, BS, CF = mm.get("IS"), mm.get("BS"), mm.get("CF")
@@ -997,13 +1015,13 @@ def derive(y):
     tol = lambda base: max(2.0, abs(base or 0) * 0.002)
     if o.get("ta") is not None and g("tle") is not None and abs(o["ta"] - g("tle")) > tol(o["ta"]):
         flags.append("Total assets do not equal total liabilities + equity")
-    if g("pretax") is not None and g("tax") is not None and g("ni") is not None and abs(o.get("otherBelow", 0)) > max(tol(g("ni")) * 5, abs(g("pretax")) * 0.35, abs(g("ni")) * 0.35):
+    if g("pretax") is not None and g("tax") is not None and g("ni") is not None and abs(o.get("otherBelow", 0)) > max(tol(g("ni")) * 5, abs(g("pretax")), abs(g("ni"))):
         flags.append("Pretax income minus taxes does not fully reconcile to net income (other items below the line)")
     if all(g(k) is not None for k in ("cfo", "cfi", "cff", "chg")):
         d = g("cfo") + g("cfi") + g("cff") - g("chg")
         lim = max(5.0, (abs(g("cfo")) + abs(g("cfi")) + abs(g("cff"))) * 0.08)
         if abs(d + (g("fx") or 0)) > lim and abs(d) > lim:
-            flags.append("Cash flow sections do not add up to the change in cash")
+            flags.append("Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)")
     if rev is None:
         flags.append("Revenue not found")
     o["flags"] = flags

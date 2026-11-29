@@ -2978,51 +2978,47 @@
  "HPQ": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 16.3
+  "secs": 0.3
  },
  "HRL": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 18.2
+  "secs": 0.4
  },
  "HSIC": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 80,
-  "flagged": {
-   "2019": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ]
-  },
-  "secs": 16.7
+  "flagged": {},
+  "secs": 0.3
  },
  "HST": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 0,
   "tpl": "simple",
   "bs": "unclassified",
   "lines": 70,
   "flagged": {},
-  "secs": 20.7
+  "secs": 0.4
  },
  "HSY": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 75,
@@ -3031,39 +3027,36 @@
     "Revenue not found"
    ]
   },
-  "secs": 14.9
+  "secs": 1.1
  },
  "HUBB": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 80,
   "flagged": {
    "2021": [
     "Revenue not found"
-   ],
-   "2022": [
-    "Cash flow sections do not add up to the change in cash"
    ]
   },
-  "secs": 15.9
+  "secs": 1.1
  },
  "HUM": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 20.2
+  "secs": 1.2
  },
  "HWM": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 75,
@@ -3075,108 +3068,92 @@
     "Revenue not found"
    ]
   },
-  "secs": 16.5
+  "secs": 1.1
  },
  "IBKR": {
-  "status": "error",
-  "msg": "TypeError: can only concatenate str (not \"NoneType\") to str"
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "bank",
+  "bs": "unclassified",
+  "lines": 64,
+  "flagged": {},
+  "secs": 13.9
  },
  "IBM": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 18.8
+  "secs": 0.6
  },
  "ICE": {
   "status": "ok",
   "years": 16,
-  "fetched": 13,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 63,
-  "flagged": {
-   "2010": [
-    "Balance sheet not found"
-   ],
-   "2013": [
-    "Balance sheet not found"
-   ],
-   "2014": [
-    "Cash flow sections do not add up to the change in cash"
-   ]
-  },
-  "secs": 13.2
+  "flagged": {},
+  "secs": 1.1
  },
  "IDXX": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 14.7
+  "secs": 1.2
  },
  "IEX": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 56.0
+  "secs": 1.2
  },
  "IFF": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
-  "tpl": "simple",
+  "fetched": 2,
+  "tpl": "std",
   "bs": "classified",
-  "lines": 67,
-  "flagged": {
-   "2025": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 13.8
+  "lines": 68,
+  "flagged": {},
+  "secs": 2.0
  },
  "ILMN": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 66,
-  "flagged": {
-   "2009": [
-    "Balance sheet not found"
-   ]
-  },
-  "secs": 14.1
+  "flagged": {},
+  "secs": 1.2
  },
  "INCY": {
   "status": "ok",
   "years": 17,
-  "fetched": 15,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 83,
-  "flagged": {
-   "2009": [
-    "Balance sheet not found"
-   ]
-  },
-  "secs": 13.1
+  "flagged": {},
+  "secs": 0.4
  },
  "INTC": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 76,
@@ -3185,152 +3162,112 @@
     "Revenue not found"
    ]
   },
-  "secs": 15.1
+  "secs": 1.1
  },
  "INTU": {
   "status": "ok",
   "years": 18,
-  "fetched": 17,
+  "fetched": 0,
   "tpl": "simple",
   "bs": "classified",
   "lines": 68,
   "flagged": {},
-  "secs": 14.7
+  "secs": 0.4
  },
  "INVH": {
   "status": "ok",
   "years": 11,
-  "fetched": 9,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "unclassified",
   "lines": 45,
-  "flagged": {
-   "2015": [
-    "Balance sheet not found"
-   ],
-   "2019": [
-    "Revenue not found"
-   ],
-   "2020": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 7.6
+  "flagged": {},
+  "secs": 1.2
  },
  "IP": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 73,
   "flagged": {
-   "2014": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
-   "2016": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
-   "2017": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
-   "2018": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
-   "2019": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
    "2021": [
     "Revenue not found"
    ]
   },
-  "secs": 17.3
+  "secs": 1.1
  },
  "IQV": {
   "status": "ok",
   "years": 15,
-  "fetched": 13,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 67,
   "flagged": {
-   "2011": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)",
-    "Balance sheet not found"
-   ],
    "2021": [
     "Revenue not found"
    ]
   },
-  "secs": 11.6
+  "secs": 1.2
  },
  "IR": {
   "status": "ok",
   "years": 11,
-  "fetched": 9,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 41,
   "flagged": {
-   "2015": [
-    "Balance sheet not found"
-   ],
    "2021": [
     "Cash flow sections do not add up to the change in cash",
     "Revenue not found"
    ]
   },
-  "secs": 8.2
+  "secs": 1.0
  },
  "IRM": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 56,
   "flagged": {
    "2011": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)",
     "Cash flow sections do not add up to the change in cash"
    ],
    "2014": [
     "Revenue not found"
-   ],
-   "2016": [
-    "Cash flow sections do not add up to the change in cash"
    ]
   },
-  "secs": 16.2
+  "secs": 4.0
  },
  "ISRG": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 2,
   "tpl": "std",
   "bs": "classified",
   "lines": 75,
-  "flagged": {
-   "2019": [
-    "Balance sheet not found"
-   ]
-  },
-  "secs": 14.8
+  "flagged": {},
+  "secs": 1.9
  },
  "IT": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 16.5
+  "secs": 1.6
  },
  "ITW": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 82,
@@ -3339,74 +3276,60 @@
     "Revenue not found"
    ]
   },
-  "secs": 15.7
+  "secs": 1.2
  },
  "IVZ": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "unclassified",
   "lines": 77,
   "flagged": {},
-  "secs": 19.8
+  "secs": 1.3
  },
  "J": {
   "status": "ok",
   "years": 18,
-  "fetched": 18,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 89,
   "flagged": {},
-  "secs": 16.2
+  "secs": 0.7
  },
  "JBHT": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "simple",
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 14.0
+  "secs": 0.3
  },
  "JBL": {
   "status": "ok",
   "years": 18,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 87,
-  "flagged": {
-   "2009": [
-    "Balance sheet not found"
-   ]
-  },
-  "secs": 13.8
+  "flagged": {},
+  "secs": 0.3
  },
  "JCI": {
   "status": "ok",
   "years": 18,
-  "fetched": 18,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 85,
   "flagged": {
    "2012": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)",
-    "Cash flow sections do not add up to the change in cash"
-   ],
-   "2014": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
-   "2017": [
     "Cash flow sections do not add up to the change in cash"
    ],
    "2019": [
-    "Cash flow sections do not add up to the change in cash"
-   ],
-   "2020": [
     "Cash flow sections do not add up to the change in cash"
    ],
    "2024": [
@@ -3416,60 +3339,52 @@
     "Cash flow sections do not add up to the change in cash"
    ]
   },
-  "secs": 15.8
+  "secs": 0.3
  },
  "JKHY": {
   "status": "ok",
   "years": 17,
-  "fetched": 15,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 76,
-  "flagged": {
-   "2010": [
-    "Balance sheet not found"
-   ]
-  },
-  "secs": 14.1
+  "flagged": {},
+  "secs": 0.1
  },
  "KDP": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 72,
   "flagged": {},
-  "secs": 14.8
+  "secs": 0.4
  },
  "KEY": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "bank",
   "bs": "unclassified",
   "lines": 59,
   "flagged": {},
-  "secs": 18.1
+  "secs": 1.3
  },
  "KEYS": {
   "status": "ok",
   "years": 13,
-  "fetched": 11,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 55,
-  "flagged": {
-   "2013": [
-    "Balance sheet not found"
-   ]
-  },
-  "secs": 9.6
+  "flagged": {},
+  "secs": 0.3
  },
  "KHC": {
   "status": "ok",
   "years": 12,
-  "fetched": 11,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 53,
@@ -3478,22 +3393,16 @@
     "Revenue not found"
    ]
   },
-  "secs": 9.4
+  "secs": 1.3
  },
  "KIM": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 0,
   "tpl": "simple",
   "bs": "unclassified",
   "lines": 59,
   "flagged": {
-   "2009": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
-   "2010": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
    "2011": [
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ],
@@ -3514,26 +3423,14 @@
    ],
    "2017": [
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
-   "2018": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
-   "2019": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
-   "2022": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
-   "2025": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 14.9
+  "secs": 0.6
  },
  "KKR": {
   "status": "ok",
   "years": 17,
-  "fetched": 15,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "unclassified",
   "lines": 43,
@@ -3564,24 +3461,24 @@
    ],
    "2017": [
     "Revenue not found"
-   ],
-   "2021": [
-    "Balance sheet not found"
-   ],
-   "2022": [
-    "Balance sheet not found"
    ]
   },
-  "secs": 13.2
+  "secs": 1.0
  },
  "KLAC": {
-  "status": "error",
-  "msg": "TypeError: can only concatenate str (not \"NoneType\") to str"
+  "status": "ok",
+  "years": 18,
+  "fetched": 16,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 78,
+  "flagged": {},
+  "secs": 13.9
  },
  "KMB": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 77,
@@ -3590,7 +3487,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 16.3
+  "secs": 1.3
  },
  "KMI": {
   "status": "ok",

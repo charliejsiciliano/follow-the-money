@@ -198,3 +198,43 @@
 [198/500] FE     years=17 new= 1 tpl=simple lines= 72 flags=0 req=8 2s
 [199/500] FERG   years= 4 new= 0 tpl=std    lines= 18 flags=0 req=1 0s
 [200/500] FFIV   years=18 new= 0 tpl=std    lines= 85 flags=0 req=2 0s
+[201/500] FICO   years=18 new= 1 tpl=std    lines= 83 flags=0 req=8 1s
+[202/500] FIS    years=17 new= 1 tpl=std    lines= 78 flags=1 req=8 1s
+[203/500] FISV   years=17 new= 1 tpl=simple lines= 75 flags=0 req=8 1s
+[204/500] FITB   years=17 new= 1 tpl=bank   lines= 46 flags=0 req=9 2s
+[205/500] FIX    years=17 new= 0 tpl=std    lines= 83 flags=0 req=2 0s
+[206/500] FLEX   years=18 new= 1 tpl=std    lines= 84 flags=0 req=8 1s
+[207/500] FOXA   years=10 new= 0 tpl=simple lines= 37 flags=0 req=1 0s
+[208/500] FRT    years=16 new= 1 tpl=simple lines= 72 flags=0 req=6 1s
+[209/500] FSLR   years=17 new= 1 tpl=std    lines= 81 flags=0 req=9 1s
+[210/500] FTNT   years=16 new= 1 tpl=std    lines= 78 flags=0 req=9 3s
+[211/500] FTV    years=12 new= 1 tpl=std    lines= 57 flags=2 req=8 1s
+[212/500] GD     years=17 new= 1 tpl=simple lines= 61 flags=0 req=8 1s
+[213/500] GDDY   years=13 new= 1 tpl=simple lines= 63 flags=0 req=8 2s
+[214/500] GE     years=17 new= 1 tpl=simple lines= 45 flags=4 req=8 1s
+[215/500] GEHC   years= 5 new= 1 tpl=std    lines= 17 flags=0 req=3 0s
+[216/500] GEN    years=18 new= 1 tpl=std    lines= 83 flags=1 req=8 1s
+[217/500] GEV    years= 4 new= 0 tpl=std    lines= 14 flags=0 req=1 0s
+[218/500] GILD   years=17 new= 1 tpl=std    lines= 78 flags=0 req=8 1s
+[219/500] GIS    years=18 new= 0 tpl=std    lines= 86 flags=4 req=2 1s
+[220/500] GL     years=17 new= 1 tpl=simple lines= 71 flags=0 req=8 1s
+[221/500] GLW    years=17 new= 0 tpl=std    lines= 82 flags=0 req=2 0s
+[222/500] GM     years=16 new= 1 tpl=simple lines= 36 flags=0 req=8 2s
+[223/500] GNRC   years=17 new= 0 tpl=std    lines= 83 flags=0 req=2 0s
+[224/500] GPC    years=17 new= 1 tpl=std    lines= 81 flags=0 req=8 1s
+[225/500] GPN    years=17 new= 1 tpl=std    lines= 80 flags=1 req=8 2s
+[226/500] GRMN   years=17 new= 0 tpl=std    lines= 83 flags=0 req=2 1s
+[227/500] GS     years=17 new= 0 tpl=bank   lines= 59 flags=0 req=39 7s
+[228/500] GWW    years=17 new= 1 tpl=std    lines= 82 flags=0 req=8 1s
+[229/500] HAL    years=17 new= 1 tpl=simple lines= 53 flags=0 req=9 1s
+[230/500] HAS    years=17 new= 1 tpl=std    lines= 81 flags=0 req=8 2s
+[231/500] HBAN   years=17 new= 1 tpl=bank   lines= 53 flags=0 req=9 2s
+[232/500] HCA    years=17 new= 0 tpl=simple lines= 83 flags=0 req=2 0s
+[233/500] HD     years=17 new= 1 tpl=std    lines= 81 flags=0 req=8 1s
+[234/500] HIG    years=17 new= 1 tpl=simple lines= 75 flags=1 req=8 1s
+[235/500] HII    years=17 new= 1 tpl=simple lines= 66 flags=0 req=8 1s
+[236/500] HLT    years=13 new= 1 tpl=simple lines= 45 flags=1 req=8 1s
+[237/500] HON    years=17 new= 1 tpl=std    lines= 64 flags=0 req=10 2s
+[238/500] HONA   years= 0 new= 0 tpl=std    lines=  0 flags=0 req=1 0s
+[239/500] HOOD   years= 7 new= 1 tpl=simple lines= 32 flags=0 req=8 1s
+[240/500] HPE    years=13 new= 0 tpl=simple lines= 54 flags=1 req=2 1s

@@ -1076,41 +1076,31 @@
  "BKR": {
   "status": "ok",
   "years": 11,
-  "fetched": 9,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 33,
   "flagged": {
-   "2015": [
-    "Balance sheet not found"
-   ],
-   "2018": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
    "2021": [
     "Revenue not found"
    ]
   },
-  "secs": 9.2
+  "secs": 1.3
  },
  "BLK": {
   "status": "ok",
-  "years": 4,
-  "fetched": 2,
+  "years": 17,
+  "fetched": 15,
   "tpl": "simple",
   "bs": "unclassified",
-  "lines": 18,
-  "flagged": {
-   "2022": [
-    "Balance sheet not found"
-   ]
-  },
-  "secs": 2.4
+  "lines": 66,
+  "flagged": {},
+  "secs": 29.1
  },
  "BMY": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 75,
@@ -1119,56 +1109,52 @@
     "Revenue not found"
    ]
   },
-  "secs": 16.2
+  "secs": 3.4
  },
  "BNY": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "bank",
   "bs": "unclassified",
   "lines": 44,
   "flagged": {},
-  "secs": 18.3
+  "secs": 1.4
  },
  "BR": {
   "status": "ok",
   "years": 18,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 83,
   "flagged": {
    "2009": [
-    "Cash flow sections do not add up to the change in cash",
-    "Balance sheet not found"
-   ],
-   "2010": [
     "Cash flow sections do not add up to the change in cash"
    ],
-   "2011": [
+   "2010": [
     "Cash flow sections do not add up to the change in cash"
    ],
    "2020": [
     "Revenue not found"
    ]
   },
-  "secs": 14.7
+  "secs": 1.2
  },
  "BRO": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "simple",
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 15.5
+  "secs": 0.3
  },
  "BSX": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 79,
@@ -1177,32 +1163,32 @@
     "Revenue not found"
    ]
   },
-  "secs": 16.8
+  "secs": 1.7
  },
  "BX": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "simple",
   "bs": "unclassified",
   "lines": 67,
   "flagged": {},
-  "secs": 14.5
+  "secs": 0.3
  },
  "BXP": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "unclassified",
   "lines": 68,
   "flagged": {},
-  "secs": 18.0
+  "secs": 1.3
  },
  "C": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "bank",
   "bs": "unclassified",
   "lines": 65,
@@ -1211,111 +1197,96 @@
     "Revenue not found"
    ]
   },
-  "secs": 22.7
+  "secs": 8.3
  },
  "CAH": {
   "status": "ok",
   "years": 18,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 85,
   "flagged": {
    "2009": [
-    "Cash flow sections do not add up to the change in cash",
-    "Balance sheet not found"
+    "Cash flow sections do not add up to the change in cash"
    ],
    "2010": [
     "Cash flow sections do not add up to the change in cash"
    ]
   },
-  "secs": 14.7
+  "secs": 0.4
  },
  "CARR": {
   "status": "ok",
   "years": 8,
-  "fetched": 6,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 31,
   "flagged": {
-   "2018": [
-    "Balance sheet not found"
-   ],
    "2021": [
     "Revenue not found"
    ],
    "2024": [
     "Cash flow sections do not add up to the change in cash"
-   ],
-   "2025": [
-    "Cash flow sections do not add up to the change in cash"
    ]
   },
-  "secs": 5.3
+  "secs": 1.0
  },
  "CASY": {
   "status": "ok",
   "years": 18,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 69,
-  "flagged": {
-   "2009": [
-    "Balance sheet not found"
-   ]
-  },
-  "secs": 13.9
+  "flagged": {},
+  "secs": 1.0
  },
  "CAT": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 66,
   "flagged": {},
-  "secs": 16.8
+  "secs": 1.7
  },
  "CB": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "unclassified",
   "lines": 74,
   "flagged": {},
-  "secs": 16.3
+  "secs": 1.0
  },
  "CBOE": {
   "status": "ok",
   "years": 17,
-  "fetched": 15,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 79,
-  "flagged": {
-   "2009": [
-    "Balance sheet not found"
-   ]
-  },
-  "secs": 16.6
+  "flagged": {},
+  "secs": 0.4
  },
  "CBRE": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 16.5
+  "secs": 1.2
  },
  "CCI": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 67,
@@ -1327,83 +1298,60 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 15.4
+  "secs": 1.0
  },
  "CCL": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
-  "lines": 70,
+  "lines": 72,
   "flagged": {
-   "2010": [
-    "Revenue not found"
-   ],
-   "2011": [
-    "Revenue not found"
-   ],
-   "2012": [
-    "Revenue not found"
-   ],
-   "2013": [
-    "Revenue not found"
-   ],
-   "2014": [
-    "Revenue not found"
-   ],
-   "2015": [
-    "Revenue not found"
-   ],
    "2021": [
     "Revenue not found"
    ]
   },
-  "secs": 19.7
+  "secs": 1.2
  },
  "CDNS": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 69,
   "flagged": {},
-  "secs": 15.3
+  "secs": 1.4
  },
  "CDW": {
   "status": "ok",
   "years": 17,
-  "fetched": 15,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 83,
-  "flagged": {
-   "2009": [
-    "Balance sheet not found"
-   ]
-  },
-  "secs": 17.7
+  "flagged": {},
+  "secs": 1.2
  },
  "CEG": {
   "status": "ok",
   "years": 7,
-  "fetched": 5,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 29,
   "flagged": {
    "2019": [
-    "Revenue not found",
-    "Balance sheet not found"
+    "Revenue not found"
    ]
   },
-  "secs": 4.9
+  "secs": 0.9
  },
  "CF": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 72,
@@ -1412,56 +1360,52 @@
     "Revenue not found"
    ]
   },
-  "secs": 16.2
+  "secs": 1.1
  },
  "CFG": {
   "status": "ok",
   "years": 13,
-  "fetched": 12,
+  "fetched": 1,
   "tpl": "bank",
   "bs": "unclassified",
   "lines": 47,
-  "flagged": {
-   "2013": [
-    "Balance sheet not found"
-   ]
-  },
-  "secs": 10.5
+  "flagged": {},
+  "secs": 1.2
  },
  "CHD": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 15.1
+  "secs": 0.7
  },
  "CHRW": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 14.8
+  "secs": 0.9
  },
  "CHTR": {
   "status": "ok",
   "years": 16,
-  "fetched": 15,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 13.2
+  "secs": 1.5
  },
  "CI": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 83,
@@ -1470,32 +1414,32 @@
     "Revenue not found"
    ]
   },
-  "secs": 19.5
+  "secs": 1.8
  },
  "CIEN": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 14.3
+  "secs": 0.4
  },
  "CINF": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "unclassified",
   "lines": 80,
   "flagged": {},
-  "secs": 18.8
+  "secs": 1.1
  },
  "CL": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 81,
@@ -1504,12 +1448,12 @@
     "Revenue not found"
    ]
   },
-  "secs": 15.2
+  "secs": 1.4
  },
  "CLX": {
   "status": "ok",
   "years": 18,
-  "fetched": 17,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 86,
@@ -1518,12 +1462,12 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 15.7
+  "secs": 0.9
  },
  "CMCSA": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 81,
@@ -1532,54 +1476,32 @@
     "Revenue not found"
    ]
   },
-  "secs": 16.3
+  "secs": 1.1
  },
  "CME": {
-  "status": "error",
-  "msg": "TypeError: can only concatenate str (not \"NoneType\") to str"
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 77,
+  "flagged": {},
+  "secs": 17.9
  },
  "CMG": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "simple",
   "bs": "classified",
-  "lines": 70,
-  "flagged": {
-   "2009": [
-    "Revenue not found"
-   ],
-   "2010": [
-    "Revenue not found"
-   ],
-   "2011": [
-    "Revenue not found"
-   ],
-   "2012": [
-    "Revenue not found"
-   ],
-   "2013": [
-    "Revenue not found"
-   ],
-   "2014": [
-    "Revenue not found"
-   ],
-   "2015": [
-    "Revenue not found"
-   ],
-   "2016": [
-    "Revenue not found"
-   ],
-   "2017": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 16.1
+  "lines": 77,
+  "flagged": {},
+  "secs": 0.5
  },
  "CMI": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 64,
@@ -1588,53 +1510,46 @@
     "Revenue not found"
    ]
   },
-  "secs": 19.4
+  "secs": 1.1
  },
  "CMS": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "simple",
   "bs": "classified",
   "lines": 58,
-  "flagged": {
-   "2021": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ]
-  },
-  "secs": 14.9
+  "flagged": {},
+  "secs": 0.5
  },
  "CNC": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 15.5
+  "secs": 1.2
  },
  "CNP": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 82,
   "flagged": {
-   "2011": [
-    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
    "2021": [
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 14.5
+  "secs": 0.4
  },
  "COF": {
   "status": "ok",
   "years": 17,
-  "fetched": 16,
+  "fetched": 1,
   "tpl": "bank",
   "bs": "unclassified",
   "lines": 40,
@@ -1643,7 +1558,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 18.2
+  "secs": 1.1
  },
  "COHR": {
   "status": "ok",

@@ -478,3 +478,24 @@
 [478/500] VZ     years=17 new= 1 tpl=simple lines= 69 flags=0 req=10 2s
 [479/500] WAB    years=17 new= 1 tpl=std    lines= 81 flags=0 req=8 2s
 [480/500] WAT    years=17 new= 0 tpl=std    lines= 81 flags=0 req=2 0s
+[481/500] WDAY   years=16 new= 1 tpl=simple lines= 70 flags=0 req=9 3s
+[482/500] WDC    years=18 new= 0 tpl=std    lines= 83 flags=0 req=2 1s
+[483/500] WEC    years=17 new= 1 tpl=std    lines= 65 flags=0 req=8 2s
+[484/500] WELL   years=17 new= 1 tpl=std    lines= 80 flags=7 req=7 1s
+[485/500] WFC    years=17 new= 1 tpl=bank   lines= 53 flags=0 req=14 3s
+[486/500] WM     years=17 new= 0 tpl=std    lines= 83 flags=0 req=2 0s
+[487/500] WMB    years=17 new= 1 tpl=simple lines= 73 flags=0 req=9 2s
+[488/500] WRB    years=17 new= 1 tpl=simple lines= 76 flags=0 req=8 1s
+[489/500] WSM    years=17 new= 1 tpl=std    lines= 81 flags=0 req=8 1s
+[490/500] WST    years=17 new= 1 tpl=std    lines= 78 flags=0 req=8 1s
+[491/500] WTW    years=17 new= 0 tpl=simple lines= 78 flags=0 req=2 0s
+[492/500] WY     years=17 new= 0 tpl=std    lines= 75 flags=0 req=2 0s
+[493/500] WYNN   years=17 new= 1 tpl=simple lines= 74 flags=0 req=8 1s
+[494/500] XEL    years=17 new= 1 tpl=simple lines= 83 flags=0 req=9 2s
+[495/500] XYL    years=17 new= 1 tpl=std    lines= 81 flags=0 req=8 2s
+[496/500] XYZ    years=12 new= 1 tpl=std    lines= 52 flags=0 req=8 1s
+[497/500] YUM    years=17 new= 0 tpl=std    lines= 55 flags=0 req=2 0s
+[498/500] ZBH    years=17 new= 0 tpl=std    lines= 77 flags=0 req=2 0s
+[499/500] ZBRA   years=17 new= 1 tpl=std    lines= 80 flags=0 req=8 1s
+[500/500] ZTS    years=15 new= 1 tpl=std    lines= 65 flags=0 req=8 1s
+Done: 500 companies, 3169 SEC requests, 10.6 min

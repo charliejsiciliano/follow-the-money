@@ -4531,7 +4531,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "SCHW": {
   "status": "ok",
@@ -4540,26 +4540,18 @@
   "tpl": "bank",
   "bs": "unclassified",
   "lines": 66,
-  "flagged": {
-   "2021": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 2.6
+  "flagged": {},
+  "secs": 1.4
  },
  "SHW": {
   "status": "ok",
   "years": 17,
-  "fetched": 2,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
-  "lines": 82,
-  "flagged": {
-   "2021": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 5.2
+  "lines": 83,
+  "flagged": {},
+  "secs": 1.7
  },
  "SJM": {
   "status": "ok",
@@ -4567,13 +4559,9 @@
   "fetched": 1,
   "tpl": "std",
   "bs": "classified",
-  "lines": 86,
-  "flagged": {
-   "2022": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 3.0
+  "lines": 87,
+  "flagged": {},
+  "secs": 1.4
  },
  "SKYD": {
   "status": "ok",
@@ -4600,7 +4588,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.8
  },
  "SMCI": {
   "status": "ok",
@@ -4610,7 +4598,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.6
  },
  "SNA": {
   "status": "ok",
@@ -4619,12 +4607,8 @@
   "tpl": "simple",
   "bs": "classified",
   "lines": 65,
-  "flagged": {
-   "2021": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 2.7
+  "flagged": {},
+  "secs": 1.3
  },
  "SNDK": {
   "status": "ok",
@@ -4634,7 +4618,7 @@
   "bs": "classified",
   "lines": 14,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "SNPS": {
   "status": "ok",
@@ -4644,7 +4628,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "SO": {
   "status": "ok",
@@ -4654,7 +4638,7 @@
   "bs": "classified",
   "lines": 69,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "SOLV": {
   "status": "ok",
@@ -4682,7 +4666,7 @@
   "fetched": 1,
   "tpl": "std",
   "bs": "classified",
-  "lines": 78,
+  "lines": 79,
   "flagged": {
    "2012": [
     "Cash flow sections do not add up to the change in cash"
@@ -4692,12 +4676,9 @@
    ],
    "2014": [
     "Cash flow sections do not add up to the change in cash"
-   ],
-   "2021": [
-    "Revenue not found"
    ]
   },
-  "secs": 2.1
+  "secs": 1.3
  },
  "SRE": {
   "status": "ok",
@@ -4717,7 +4698,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 0.2
+  "secs": 0.4
  },
  "STE": {
   "status": "ok",
@@ -4727,7 +4708,7 @@
   "bs": "classified",
   "lines": 45,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.0
  },
  "STLD": {
   "status": "ok",
@@ -4749,12 +4730,9 @@
   "flagged": {
    "2009": [
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
-   ],
-   "2021": [
-    "Revenue not found"
    ]
   },
-  "secs": 3.0
+  "secs": 1.9
  },
  "STX": {
   "status": "ok",
@@ -4764,7 +4742,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 8.3
+  "secs": 3.2
  },
  "STZ": {
   "status": "ok",
@@ -4784,7 +4762,7 @@
   "bs": "classified",
   "lines": 18,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.1
  },
  "SWK": {
   "status": "ok",
@@ -4794,14 +4772,11 @@
   "bs": "classified",
   "lines": 56,
   "flagged": {
-   "2021": [
-    "Revenue not found"
-   ],
    "2022": [
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 2.5
+  "secs": 1.5
  },
  "SWKS": {
   "status": "ok",
@@ -4811,7 +4786,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "SYF": {
   "status": "ok",
@@ -4821,7 +4796,7 @@
   "bs": "unclassified",
   "lines": 28,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "SYK": {
   "status": "ok",
@@ -4829,13 +4804,9 @@
   "fetched": 1,
   "tpl": "std",
   "bs": "classified",
-  "lines": 81,
-  "flagged": {
-   "2021": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 4.3
+  "lines": 82,
+  "flagged": {},
+  "secs": 1.5
  },
  "SYY": {
   "status": "ok",
@@ -4845,24 +4816,21 @@
   "bs": "classified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "T": {
   "status": "ok",
   "years": 17,
-  "fetched": 17,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 74,
   "flagged": {
-   "2021": [
-    "Revenue not found"
-   ],
    "2022": [
     "Cash flow sections do not add up to the change in cash"
    ]
   },
-  "secs": 35.8
+  "secs": 2.0
  },
  "TDG": {
   "status": "ok",
@@ -4872,7 +4840,7 @@
   "bs": "classified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "TDY": {
   "status": "ok",
@@ -4880,13 +4848,9 @@
   "fetched": 1,
   "tpl": "std",
   "bs": "classified",
-  "lines": 81,
-  "flagged": {
-   "2021": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 3.4
+  "lines": 82,
+  "flagged": {},
+  "secs": 2.0
  },
  "TECH": {
   "status": "ok",
@@ -4896,7 +4860,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "TEL": {
   "status": "ok",
@@ -4920,7 +4884,7 @@
     "Cash flow sections do not add up to the change in cash"
    ]
   },
-  "secs": 0.3
+  "secs": 0.4
  },
  "TFC": {
   "status": "ok",
@@ -4928,9 +4892,9 @@
   "fetched": 1,
   "tpl": "bank",
   "bs": "unclassified",
-  "lines": 40,
+  "lines": 41,
   "flagged": {},
-  "secs": 3.2
+  "secs": 1.4
  },
  "TGT": {
   "status": "ok",
@@ -4938,16 +4902,13 @@
   "fetched": 1,
   "tpl": "std",
   "bs": "classified",
-  "lines": 59,
+  "lines": 60,
   "flagged": {
    "2014": [
     "Cash flow sections do not add up to the change in cash"
-   ],
-   "2021": [
-    "Revenue not found"
    ]
   },
-  "secs": 1.7
+  "secs": 1.3
  },
  "TJX": {
   "status": "ok",
@@ -4955,13 +4916,9 @@
   "fetched": 1,
   "tpl": "std",
   "bs": "classified",
-  "lines": 81,
-  "flagged": {
-   "2022": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 2.9
+  "lines": 82,
+  "flagged": {},
+  "secs": 1.5
  },
  "TKO": {
   "status": "ok",
@@ -4971,7 +4928,7 @@
   "bs": "classified",
   "lines": 23,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "TMO": {
   "status": "ok",
@@ -4991,17 +4948,17 @@
   "bs": "classified",
   "lines": 66,
   "flagged": {},
-  "secs": 2.6
+  "secs": 1.1
  },
  "TPL": {
   "status": "ok",
   "years": 17,
-  "fetched": 15,
+  "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 27.2
+  "secs": 1.7
  },
  "TPR": {
   "status": "ok",

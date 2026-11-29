@@ -398,3 +398,43 @@
 [398/500] RSG    years=17 new= 1 tpl=std    lines= 82 flags=0 req=8 1s
 [399/500] RTX    years=17 new= 0 tpl=simple lines= 54 flags=2 req=2 0s
 [400/500] RVTY   years=17 new= 2 tpl=simple lines= 65 flags=4 req=17 4s
+[401/500] SBAC   years=17 new= 0 tpl=std    lines= 78 flags=0 req=2 0s
+[402/500] SBUX   years=18 new= 0 tpl=simple lines= 80 flags=0 req=2 0s
+[403/500] SCHW   years=17 new= 1 tpl=bank   lines= 66 flags=0 req=8 1s
+[404/500] SHW    years=17 new= 1 tpl=std    lines= 83 flags=0 req=9 2s
+[405/500] SJM    years=18 new= 1 tpl=std    lines= 87 flags=0 req=8 1s
+[406/500] SKYD   years= 3 new= 0 tpl=simple lines= 10 flags=2 req=1 0s
+[407/500] SLB    years=17 new= 0 tpl=simple lines= 73 flags=0 req=2 1s
+[408/500] SMCI   years=17 new= 0 tpl=std    lines= 82 flags=0 req=2 1s
+[409/500] SNA    years=17 new= 1 tpl=simple lines= 65 flags=0 req=8 1s
+[410/500] SNDK   years= 4 new= 0 tpl=std    lines= 14 flags=0 req=1 0s
+[411/500] SNPS   years=17 new= 0 tpl=std    lines= 81 flags=0 req=2 0s
+[412/500] SO     years=17 new= 0 tpl=simple lines= 69 flags=0 req=3 0s
+[413/500] SOLV   years= 4 new= 0 tpl=std    lines= 18 flags=0 req=1 0s
+[414/500] SPG    years=17 new= 0 tpl=simple lines= 66 flags=0 req=2 0s
+[415/500] SPGI   years=17 new= 1 tpl=std    lines= 79 flags=3 req=8 1s
+[416/500] SRE    years=17 new= 0 tpl=simple lines= 57 flags=3 req=2 0s
+[417/500] STE    years=10 new= 0 tpl=std    lines= 45 flags=0 req=1 0s
+[418/500] STLD   years=17 new= 0 tpl=std    lines= 77 flags=0 req=2 0s
+[419/500] STT    years=17 new= 1 tpl=bank   lines= 65 flags=1 req=11 2s
+[420/500] STX    years=18 new= 2 tpl=std    lines= 85 flags=0 req=18 3s
+[421/500] STZ    years=18 new= 1 tpl=std    lines= 81 flags=0 req=8 1s
+[422/500] SW     years= 4 new= 0 tpl=std    lines= 18 flags=0 req=1 0s
+[423/500] SWK    years=17 new= 1 tpl=std    lines= 56 flags=1 req=9 2s
+[424/500] SWKS   years=18 new= 0 tpl=std    lines= 83 flags=0 req=2 0s
+[425/500] SYF    years=13 new= 0 tpl=bank   lines= 28 flags=0 req=2 0s
+[426/500] SYK    years=17 new= 1 tpl=std    lines= 82 flags=0 req=8 2s
+[427/500] SYY    years=18 new= 0 tpl=std    lines= 68 flags=0 req=2 0s
+[428/500] T      years=17 new= 1 tpl=simple lines= 74 flags=1 req=11 2s
+[429/500] TDG    years=18 new= 0 tpl=std    lines= 74 flags=0 req=2 0s
+[430/500] TDY    years=17 new= 1 tpl=std    lines= 82 flags=0 req=8 2s
+[431/500] TECH   years=18 new= 0 tpl=std    lines= 87 flags=0 req=1 0s
+[432/500] TEL    years=18 new= 0 tpl=std    lines= 88 flags=0 req=2 0s
+[433/500] TER    years=17 new= 0 tpl=std    lines= 80 flags=1 req=2 0s
+[434/500] TFC    years=17 new= 1 tpl=bank   lines= 41 flags=0 req=8 1s
+[435/500] TGT    years=17 new= 1 tpl=std    lines= 60 flags=1 req=8 1s
+[436/500] TJX    years=18 new= 1 tpl=std    lines= 82 flags=0 req=8 1s
+[437/500] TKO    years= 5 new= 0 tpl=simple lines= 23 flags=0 req=1 0s
+[438/500] TMO    years=17 new= 0 tpl=simple lines= 75 flags=0 req=2 0s
+[439/500] TMUS   years=17 new= 1 tpl=simple lines= 66 flags=0 req=7 1s
+[440/500] TPL    years=17 new= 1 tpl=simple lines= 78 flags=0 req=8 2s

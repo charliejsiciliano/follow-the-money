@@ -368,7 +368,7 @@ function fmtEps(v){ if(v==null||!isFinite(v)) return '—'; const a=Math.abs(v);
 function fmtPct(v,d=1){ return v==null||!isFinite(v)?'—':(v*100).toFixed(d)+'%'; }
 function chg(a,b){ if(a==null||b==null||b===0) return null; return (a-b)/Math.abs(b); }
 function dHtml(a,b,pp){ if(pp){ if(a==null||b==null||!isFinite(a)||!isFinite(b)) return '<span class="flat">—</span>'; const d=(a-b)*100; const c=d>0.05?'up':d<-0.05?'down':'flat'; return `<span class="${c}">${d>0?'▲':d<0?'▼':''} ${Math.abs(d).toFixed(1)} pts</span>`; }
-  const c=chg(a,b); if(c==null) return '<span class="flat">—</span>'; const cl=c>0.0005?'up':c<-0.0005?'down':'flat'; return `<span class="${cl}">${c>0?'▲':c<0?'▼':''} ${Math.abs(c*100).toFixed(Math.abs(c)<0.1?1:0)}%</span>`; }
+  const c=chg(a,b); if(c==null) return '<span class="flat">—</span>'; const cl=c>0.0005?'up':c<-0.0005?'down':'flat'; return `<span class="${cl}">${c>0?'▲':c<0?'▼':''} ${c>9.99?'>999':Math.abs(c*100).toFixed(Math.abs(c)<0.1?1:0)}%</span>`; }
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function titleCase(s){ if(!s) return s; if(s!==s.toUpperCase()) return s; return s.toLowerCase().replace(/\b([a-z])/g,(m,c)=>c.toUpperCase()).replace(/\b(Of|And|In|The|For|To|On|At|By)\b/g,w=>w.toLowerCase()); }
 function shortLab(l){
@@ -647,7 +647,7 @@ const _cv=document.createElement('canvas').getContext('2d');
 function tw(t,f){ _cv.font=f; return _cv.measureText(t).width; }
 function labW(n){ return Math.max(tw(n.label,'650 12px -apple-system,BlinkMacSystemFont,Segoe UI,Inter,Roboto,Helvetica,Arial,sans-serif'), tw(fmtM(n.neg?n.value:n.sv)+' ▲100%','600 11.5px -apple-system,Segoe UI,Roboto,Arial'))+18; }
 function linkPath(l){ const xa=l.s.x+l.s.w, xb=l.t.x, w=l.w, ya=l.sy, yb=l.ty, xm=(xa+xb)/2; return `M${xa},${ya} C${xm},${ya} ${xm},${yb} ${xb},${yb} L${xb},${yb+w} C${xm},${yb+w} ${xm},${ya+w} ${xa},${ya+w} Z`; }
-function deltaTxt(a,b){ const c=chg(a,b); if(c==null) return ''; const cl=c>0.0005?'pu':c<-0.0005?'pd':''; return `<tspan class="${cl}" font-size="11"> ${c>0?'▲':c<0?'▼':''}${Math.abs(c*100).toFixed(Math.abs(c)<0.1?1:0)}%</tspan>`; }
+function deltaTxt(a,b){ const c=chg(a,b); if(c==null) return ''; const cl=c>0.0005?'pu':c<-0.0005?'pd':''; return `<tspan class="${cl}" font-size="11"> ${c>0?'▲':c<0?'▼':''}${c>9.99?'>999':Math.abs(c*100).toFixed(Math.abs(c)<0.1?1:0)}%</tspan>`; }
 const MIX_TGT=new Set(['hub','rev','ta','ca','nca','grossRev']);
 function renderFlow(){
   const area=$('viewArea');
@@ -747,7 +747,7 @@ function selInfo(id){
   const group=isL&&lab==='*';
   let st=isL?SEC_ST[sec]:(ST_OF[id]||'C');
   const y=Y(S.fy);
-  if((id==='gp'&&y.gpCalc)||(id==='tl'&&y.tlCalc)||(id==='cogs'&&y.cogsCalc)||group) st='C';
+  if((id==='gp'&&y.gpCalc)||(id==='tl'&&y.tlCalc)||(id==='cogs'&&y.cogsCalc)||(id==='eq'&&y.eqCalc)||group) st='C';
   const def=isL?(group?{n:SEC_OTHER[sec],d:'Several smaller lines from the statement combined so the chart stays readable.'}:lineDef(sec,lab)):(DEFS[id]||{});
   return {isL,sec,lab,group,gn,st,def,name:isL?(group?SEC_OTHER[sec]:lab):(def.n||nodeName(id))};
 }

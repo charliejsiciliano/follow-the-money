@@ -954,6 +954,9 @@ def derive(y):
         if g(k) is not None:
             o[k] = g(k)
     if g("ta") is not None:
+        if g("eq") is None and g("eqTot") is not None:
+            o["eq"] = round(g("eqTot") - (g("nci") or 0), 4)
+            o["eqCalc"] = True
         eq_tot = g("eqTot") if g("eqTot") is not None else (g("eq") or 0) + (g("nci") or 0)
         o["eqTot"] = round(eq_tot, 4)
         tl = g("tl")

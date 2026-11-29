@@ -97,7 +97,7 @@
   "bs": "classified",
   "lines": 70,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "V": {
   "status": "ok",
@@ -160,7 +160,7 @@
   "secs": 0.0
  },
  "_last_run": {
-  "when": "2026-11-29 03:21 UTC",
+  "when": "2026-11-29 03:22 UTC",
   "companies": 500,
   "requests": 0,
   "minutes": 0.2,
@@ -403,7 +403,7 @@
   "bs": "classified",
   "lines": 61,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.0
  },
  "AES": {
   "status": "ok",

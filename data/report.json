@@ -195,10 +195,10 @@
   "secs": 19.1
  },
  "_last_run": {
-  "when": "2026-11-28 23:55 UTC",
-  "companies": 16,
-  "requests": 1346,
-  "minutes": 4.8,
+  "when": "2026-11-29 02:35 UTC",
+  "companies": 493,
+  "requests": 38449,
+  "minutes": 152.4,
   "blocked": false,
   "incomplete": false
  },
@@ -7450,5 +7450,181 @@
    ]
   },
   "secs": 332.9
+ },
+ "WRB": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "simple",
+  "bs": "unclassified",
+  "lines": 76,
+  "flagged": {},
+  "secs": 17.9
+ },
+ "WSM": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 80,
+  "flagged": {
+   "2021": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 14.7
+ },
+ "WST": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 15,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 77,
+  "flagged": {
+   "2021": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 13.6
+ },
+ "WTW": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 78,
+  "flagged": {},
+  "secs": 17.8
+ },
+ "WY": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 75,
+  "flagged": {},
+  "secs": 19.4
+ },
+ "WYNN": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 74,
+  "flagged": {},
+  "secs": 16.0
+ },
+ "XEL": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 82,
+  "flagged": {
+   "2020": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 16.5
+ },
+ "XYL": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 15,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 80,
+  "flagged": {
+   "2009": [
+    "Balance sheet not found"
+   ],
+   "2021": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 13.4
+ },
+ "XYZ": {
+  "status": "ok",
+  "years": 12,
+  "fetched": 10,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 52,
+  "flagged": {
+   "2014": [
+    "Balance sheet not found"
+   ]
+  },
+  "secs": 9.3
+ },
+ "YUM": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 55,
+  "flagged": {
+   "2016": [
+    "Revenue not found",
+    "Cash flow statement not found"
+   ],
+   "2017": [
+    "Revenue not found",
+    "Cash flow statement not found"
+   ],
+   "2018": [
+    "Cash flow statement not found"
+   ]
+  },
+  "secs": 19.5
+ },
+ "ZBH": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 77,
+  "flagged": {
+   "2022": [
+    "Cash flow sections do not add up to the change in cash"
+   ]
+  },
+  "secs": 67.6
+ },
+ "ZBRA": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 80,
+  "flagged": {},
+  "secs": 17.6
+ },
+ "ZTS": {
+  "status": "ok",
+  "years": 15,
+  "fetched": 13,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 65,
+  "flagged": {
+   "2011": [
+    "Balance sheet not found"
+   ],
+   "2021": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 14.8
  }
 }

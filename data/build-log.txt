@@ -438,3 +438,43 @@
 [438/500] TMO    years=17 new= 0 tpl=simple lines= 75 flags=0 req=2 0s
 [439/500] TMUS   years=17 new= 1 tpl=simple lines= 66 flags=0 req=7 1s
 [440/500] TPL    years=17 new= 1 tpl=simple lines= 78 flags=0 req=8 2s
+[441/500] TPR    years=18 new= 0 tpl=std    lines= 85 flags=0 req=2 0s
+[442/500] TRGP   years=16 new= 0 tpl=std    lines= 59 flags=0 req=2 0s
+[443/500] TRMB   years=17 new= 1 tpl=std    lines= 82 flags=0 req=8 2s
+[444/500] TROW   years=17 new= 1 tpl=simple lines= 73 flags=0 req=8 1s
+[445/500] TRV    years=17 new= 1 tpl=simple lines= 83 flags=0 req=8 1s
+[446/500] TSCO   years=17 new= 1 tpl=std    lines= 75 flags=0 req=10 2s
+[447/500] TSN    years=18 new= 0 tpl=std    lines= 77 flags=0 req=2 0s
+[448/500] TT     years=17 new= 1 tpl=simple lines= 71 flags=2 req=8 4s
+[449/500] TTWO   years=18 new= 1 tpl=std    lines= 85 flags=0 req=8 2s
+[450/500] TWLO   years=12 new= 1 tpl=std    lines= 58 flags=0 req=8 1s
+[451/500] TXN    years=17 new= 1 tpl=std    lines= 83 flags=0 req=8 1s
+[452/500] TXT    years=17 new= 1 tpl=simple lines= 30 flags=0 req=9 1s
+[453/500] TYL    years=17 new= 1 tpl=std    lines= 78 flags=0 req=7 1s
+[454/500] UAL    years=17 new= 0 tpl=simple lines= 81 flags=0 req=2 0s
+[455/500] UBER   years= 9 new= 1 tpl=simple lines= 43 flags=0 req=8 1s
+[456/500] UDR    years=17 new= 0 tpl=simple lines= 65 flags=3 req=2 0s
+[457/500] UHS    years=17 new= 0 tpl=simple lines= 80 flags=0 req=2 0s
+[458/500] ULTA   years=16 new= 0 tpl=std    lines= 77 flags=0 req=1 0s
+[459/500] UNH    years=17 new= 1 tpl=std    lines= 83 flags=0 req=9 2s
+[460/500] UNP    years=17 new= 0 tpl=simple lines= 83 flags=0 req=2 0s
+[461/500] UPS    years=17 new= 1 tpl=simple lines= 78 flags=0 req=8 1s
+[462/500] URI    years=16 new= 1 tpl=std    lines= 75 flags=3 req=8 2s
+[463/500] USB    years=17 new= 0 tpl=bank   lines= 55 flags=0 req=3 1s
+[464/500] VEEV   years=15 new= 1 tpl=std    lines= 73 flags=0 req=7 2s
+[465/500] VICI   years=10 new= 1 tpl=std    lines= 25 flags=2 req=6 1s
+[466/500] VLO    years=17 new= 1 tpl=std    lines= 61 flags=0 req=9 2s
+[467/500] VLTO   years= 5 new= 0 tpl=std    lines= 23 flags=0 req=1 0s
+[468/500] VMC    years=17 new= 0 tpl=std    lines= 69 flags=0 req=2 1s
+[469/500] VMRK   years=17 new= 0 tpl=simple lines= 67 flags=8 req=2 0s
+[470/500] VRSK   years=17 new= 0 tpl=std    lines= 78 flags=0 req=2 0s
+[471/500] VRSN   years=17 new= 1 tpl=std    lines= 82 flags=0 req=8 1s
+[472/500] VRT    years=10 new= 1 tpl=std    lines= 42 flags=1 req=7 1s
+[473/500] VRTX   years=17 new= 1 tpl=std    lines= 83 flags=0 req=8 2s
+[474/500] VST    years=10 new= 1 tpl=simple lines= 41 flags=1 req=8 2s
+[475/500] VTR    years=17 new= 1 tpl=simple lines= 80 flags=6 req=9 2s
+[476/500] VTRS   years=17 new= 0 tpl=std    lines= 79 flags=0 req=3 0s
+[477/500] VYLR   years= 0 new= 0 tpl=std    lines=  0 flags=0 req=1 0s
+[478/500] VZ     years=17 new= 1 tpl=simple lines= 69 flags=0 req=10 2s
+[479/500] WAB    years=17 new= 1 tpl=std    lines= 81 flags=0 req=8 2s
+[480/500] WAT    years=17 new= 0 tpl=std    lines= 81 flags=0 req=2 0s

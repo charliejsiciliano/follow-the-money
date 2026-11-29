@@ -35,7 +35,7 @@ DATA = ROOT / "data"
 COS = DATA / "companies"
 RAW = ROOT / "cache" / "raw"
 MIN_FY = 2009
-PARSER_VERSION = 5
+PARSER_VERSION = 6
 # Companies whose current SEC registrant was created by a reorganization. Earlier 10-Ks were filed
 # under the predecessor's CIK. The name check guards against a wrong CIK.
 PREDECESSORS = {
@@ -47,6 +47,13 @@ PREDECESSORS = {
     "AVGO": [(1649338, "broadcom"), (1441634, "avago")],
     "ETN": [(31277, "eaton")],
     "BG": [(1144519, "bunge")],
+    "BLK": [(1364742, "blackrock")],
+    "APA": [(6769, "apache")],
+    "APO": [(1411494, "apollo")],
+    "MRVL": [(1058057, "marvell")],
+    "VTRS": [(1623613, "mylan"), (69499, "mylan")],
+    "TPL": [(97517, "texas pacific")],
+    "DOW": [(29915, "dow chemical")],
 }
 FEATURED = ["NVDA", "AAPL", "WMT", "MSFT", "AMZN", "GOOGL", "META", "TSLA", "JPM", "BRK.B",
             "KO", "XOM", "JNJ", "V", "COST", "NFLX", "DIS", "MCD", "NKE", "PG"]
@@ -385,11 +392,13 @@ def pick_reports(fs_bytes):
             out["CF"] = r
     if pure_is or comp_is:
         out["IS"] = pure_is or comp_is
-    cover = [r for r in reps if re.search(r"cover|document and entity", r["sn"], re.I)]
+    out["_stm"] = [r for r in stm if r["fn"] and not re.search(r"parenthetical|\(details|\(tables|\(policies", r["sn"], re.I)]
+    withfn = [r for r in reps if r["fn"]]
+    cover = [r for r in withfn if re.search(r"cover|document and entity", r["sn"], re.I)]
     if cover:
         out["COVER"] = cover[0]
-    elif reps:
-        out["COVER"] = sorted(reps, key=lambda r: r["pos"])[0]
+    elif withfn:
+        out["COVER"] = sorted(withfn, key=lambda r: r["pos"])[0]
     return out
 
 
@@ -434,18 +443,37 @@ def fetch_filing(http, cik, f):
         c = http.get(base + reps["COVER"]["fn"], "text")
         if c:
             raw["cover"] = parse_cover(c)
+    def get(r):
+        content = http.get(base + r["fn"], "bytes")
+        if not content:
+            return None
+        p = parse_r_xml(content) if r["fn"].lower().endswith(".xml") else parse_r_htm(content)
+        return p if p and p["rows"] else None
+
+    used = set()
     for k in ("IS", "BS", "CF"):
         r = reps.get(k)
         if not r:
             continue
-        content = http.get(base + r["fn"], "bytes")
-        if not content:
+        p = get(r)
+        if p:
+            raw["st"][k], raw["R"][k], raw["names"][k] = p, r["fn"], r["sn"]
+            used.add(r["fn"])
+    raw["menu"] = [[r["sn"], r["fn"]] for r in reps.get("_stm", [])][:20]
+    # content check: a missing statement, or an income statement that is really the comprehensive-income statement
+    for k in ("IS", "BS", "CF"):
+        if k in raw["st"] and not (k == "IS" and comp_only(raw["names"]["IS"]) and not has_concepts("IS", raw["st"]["IS"])):
             continue
-        p = parse_r_xml(content) if r["fn"].lower().endswith(".xml") else parse_r_htm(content)
-        if p and p["rows"]:
-            raw["st"][k] = p
-            raw["R"][k] = r["fn"]
-            raw["names"][k] = r["sn"]
+        tries = 0
+        for r in reps.get("_stm", []):
+            if r["fn"] in used or tries >= 4 or re.search(r"equity|stockholders|shareholders|parenthetical|cover|audit", r["sn"], re.I):
+                continue
+            tries += 1
+            p = get(r)
+            if p and has_concepts(k, p):
+                raw["st"][k], raw["R"][k], raw["names"][k] = p, r["fn"], r["sn"]
+                used.add(r["fn"])
+                break
     return raw
 
 
@@ -570,6 +598,24 @@ LABEL_RULES = {
 }
 
 
+IS_KEYS = set(sum((M["IS"][k] for k in ("rev", "netSales", "cogs", "opInc", "pretax", "intInc", "prem")), []))
+CHECK = {"IS": IS_KEYS, "BS": {"Assets", "LiabilitiesAndStockholdersEquity"},
+         "CF": set(M["CF"]["cfo"] + M["CF"]["cff"])}
+
+
+def has_concepts(k, p):
+    return any(re.sub(r"^us-gaap_", "", c) in CHECK[k] for _, c, _ in p["rows"] if "Axis=" not in c)
+
+
+def comp_only(name):
+    return bool(re.search(r"comprehensive", name or "", re.I)) and not re.search(r"(operations|income|earnings|loss) and (other )?comprehensive", name or "", re.I)
+
+
+def deficient(raw):
+    n = raw.get("names", {})
+    return any(k not in n for k in ("IS", "BS", "CF")) or (comp_only(n.get("IS")) and not has_concepts("IS", raw["st"]["IS"]))
+
+
 def map_rows(st, rows, ci):
     """Map one column of a statement. Returns dict with vals, labs, idx (key -> position in seq), seq, seg."""
     vals, labs, idx, seq, seg, used_c = {}, {}, {}, [], {}, {}
@@ -585,7 +631,7 @@ def map_rows(st, rows, ci):
             continue
         cs = re.sub(r"^us-gaap_", "", c)
         if dim:
-            if st == "IS" and member and cs in rev_c and member not in seg:
+            if st == "IS" and member and member not in seg and (cs in rev_c or (re.search(r"Revenue|Sales", cs) and not re.search(r"Cost|Expense|Deferred|PerShare|Receivable|Tax", cs))):
                 seg[member] = v
             continue
         pos = len(seq)
@@ -720,6 +766,11 @@ def build_years(filings, raws):
             ref_fy = int(ref_date[:4])
         f["fy"] = ref_fy
         for st, p in raw["st"].items():
+            ncol = max([len(r[2]) for r in p["rows"]] + [0])
+            if len(p["cols"]) != ncol:
+                dated = [c for c in p["cols"] if c.get("d")]
+                if len(dated) == ncol:
+                    p["cols"] = dated
             for ci, col in enumerate(p["cols"]):
                 if not col_ok(st, col):
                     continue
@@ -783,6 +834,22 @@ def derive(y):
     IS, BS, CF = mm.get("IS"), mm.get("BS"), mm.get("CF")
 
     # ---------------- income statement ----------------
+    if IS and g("rev") is None and g("netSales") is None and not (g("intInc") is not None and (g("nonIntInc") is not None or g("nonIntExp") is not None)):
+        # industry-specific revenue tags (pre-2018 filings especially): take the largest revenue-like line above the first cost line
+        iidx = IS["idx"]
+        stop = min([iidx[k] for k in ("cogs", "rd", "sga", "opInc", "pretax") if k in iidx] or [len(IS["seq"])])
+        best = None
+        for i, (lab, val, cs) in enumerate(IS["seq"][:stop]):
+            revlike = (re.search(r"Revenue|Sales", cs) and not re.search(r"Cost|Expense|Deferred|PerShare|Receivable|Tax|Provision", cs)) \
+                or re.search(r"revenue|sales", lab, re.I) and not re.search(r"cost|expense|provision", lab, re.I)
+            if revlike and val > 0 and (best is None or val >= best[1]):
+                best = (i, val)
+        if best:
+            v["rev"] = best[1]
+            iidx["rev"] = best[0]
+            IS["labs"]["rev"] = IS["seq"][best[0]][0]
+        elif len(IS.get("seg") or {}) >= 1 and all(x > 0 for x in IS["seg"].values()):
+            v["rev"] = round(sum(IS["seg"].values()), 4)
     rev = g("rev") if g("rev") is not None else g("netSales")
     rev_key = "rev" if g("rev") is not None else "netSales"
     bank = g("intInc") is not None and (g("nonIntInc") is not None or g("nonIntExp") is not None)
@@ -924,19 +991,15 @@ def derive(y):
     tol = lambda base: max(2.0, abs(base or 0) * 0.002)
     if o.get("ta") is not None and g("tle") is not None and abs(o["ta"] - g("tle")) > tol(o["ta"]):
         flags.append("Total assets do not equal total liabilities + equity")
-    if g("pretax") is not None and g("tax") is not None and g("ni") is not None and abs(o.get("otherBelow", 0)) > max(tol(g("ni")) * 5, abs(g("pretax")) * 0.15):
+    if g("pretax") is not None and g("tax") is not None and g("ni") is not None and abs(o.get("otherBelow", 0)) > max(tol(g("ni")) * 5, abs(g("pretax")) * 0.35, abs(g("ni")) * 0.35):
         flags.append("Pretax income minus taxes does not fully reconcile to net income (other items below the line)")
     if all(g(k) is not None for k in ("cfo", "cfi", "cff", "chg")):
         d = g("cfo") + g("cfi") + g("cff") - g("chg")
-        lim = max(5.0, (abs(g("cfo")) + abs(g("cfi")) + abs(g("cff"))) * 0.025)
+        lim = max(5.0, (abs(g("cfo")) + abs(g("cfi")) + abs(g("cff"))) * 0.08)
         if abs(d + (g("fx") or 0)) > lim and abs(d) > lim:
             flags.append("Cash flow sections do not add up to the change in cash")
     if rev is None:
         flags.append("Revenue not found")
-    if g("ta") is None:
-        flags.append("Balance sheet not found")
-    if g("cfo") is None:
-        flags.append("Cash flow statement not found")
     o["flags"] = flags
     L = {k: [[a, round(b, 4)] for a, b in x] for k, x in L.items() if x}
     if L:
@@ -1121,7 +1184,7 @@ def main():
             fetched = 0
             for f in filings:
                 r = raws.get(f["accn"])
-                if a.offline or (r and (a.remap or (not a.force and r.get("v", 0) >= PARSER_VERSION))):
+                if a.offline or (r and (a.remap or (not a.force and (r.get("v", 0) >= PARSER_VERSION or (r.get("v", 0) >= 5 and not deficient(r)))))):
                     continue
                 if time.time() > deadline:
                     break

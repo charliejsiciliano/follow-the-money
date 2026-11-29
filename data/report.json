@@ -3629,7 +3629,7 @@
   "bs": "classified",
   "lines": 48,
   "flagged": {},
-  "secs": 1.1
+  "secs": 3.6
  },
  "MRSH": {
   "status": "ok",
@@ -3637,26 +3637,23 @@
   "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
-  "lines": 80,
+  "lines": 81,
   "flagged": {
    "2009": [
     "Cash flow sections do not add up to the change in cash"
-   ],
-   "2021": [
-    "Revenue not found"
    ]
   },
-  "secs": 1.2
+  "secs": 1.6
  },
  "MRVL": {
   "status": "ok",
   "years": 18,
-  "fetched": 13,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
   "lines": 84,
   "flagged": {},
-  "secs": 19.8
+  "secs": 1.1
  },
  "MS": {
   "status": "ok",
@@ -3666,7 +3663,7 @@
   "bs": "unclassified",
   "lines": 65,
   "flagged": {},
-  "secs": 8.1
+  "secs": 8.2
  },
  "MSCI": {
   "status": "ok",
@@ -3684,13 +3681,9 @@
   "fetched": 1,
   "tpl": "std",
   "bs": "classified",
-  "lines": 81,
-  "flagged": {
-   "2021": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 1.1
+  "lines": 82,
+  "flagged": {},
+  "secs": 1.4
  },
  "MTB": {
   "status": "ok",
@@ -3700,7 +3693,7 @@
   "bs": "unclassified",
   "lines": 62,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.5
  },
  "MTD": {
   "status": "ok",
@@ -3711,7 +3704,7 @@
   "lines": 65,
   "flagged": {
    "2021": [
-    "Revenue not found"
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ],
    "2022": [
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
@@ -3726,7 +3719,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 2.0
+  "secs": 1.7
  },
  "MU": {
   "status": "ok",
@@ -3736,7 +3729,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "NCLH": {
   "status": "ok",
@@ -3756,7 +3749,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 1.2
+  "secs": 1.4
  },
  "NDSN": {
   "status": "ok",
@@ -3766,7 +3759,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "NEE": {
   "status": "ok",
@@ -3775,12 +3768,8 @@
   "tpl": "simple",
   "bs": "classified",
   "lines": 55,
-  "flagged": {
-   "2021": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 1.1
+  "flagged": {},
+  "secs": 1.6
  },
  "NEM": {
   "status": "ok",
@@ -3792,12 +3781,9 @@
   "flagged": {
    "2016": [
     "Cash flow sections do not add up to the change in cash"
-   ],
-   "2021": [
-    "Revenue not found"
    ]
   },
-  "secs": 1.2
+  "secs": 1.3
  },
  "NI": {
   "status": "ok",
@@ -3806,12 +3792,8 @@
   "tpl": "simple",
   "bs": "classified",
   "lines": 28,
-  "flagged": {
-   "2021": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 1.3
+  "flagged": {},
+  "secs": 2.0
  },
  "NOC": {
   "status": "ok",
@@ -3821,7 +3803,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 1.0
+  "secs": 1.3
  },
  "NOW": {
   "status": "ok",
@@ -3838,7 +3820,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 1.0
+  "secs": 1.2
  },
  "NRG": {
   "status": "ok",
@@ -3847,12 +3829,8 @@
   "tpl": "simple",
   "bs": "classified",
   "lines": 75,
-  "flagged": {
-   "2021": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 2.0
+  "flagged": {},
+  "secs": 2.3
  },
  "NSC": {
   "status": "ok",
@@ -3860,13 +3838,9 @@
   "fetched": 1,
   "tpl": "simple",
   "bs": "classified",
-  "lines": 82,
-  "flagged": {
-   "2021": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 1.4
+  "lines": 83,
+  "flagged": {},
+  "secs": 2.2
  },
  "NTAP": {
   "status": "ok",
@@ -3876,7 +3850,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "NTRS": {
   "status": "ok",
@@ -3886,7 +3860,7 @@
   "bs": "unclassified",
   "lines": 54,
   "flagged": {},
-  "secs": 1.2
+  "secs": 1.5
  },
  "NUE": {
   "status": "ok",
@@ -3896,7 +3870,7 @@
   "bs": "classified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "NVR": {
   "status": "ok",
@@ -3910,7 +3884,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 1.1
+  "secs": 1.5
  },
  "NWSA": {
   "status": "ok",
@@ -3924,7 +3898,7 @@
     "Cash flow sections do not add up to the change in cash"
    ]
   },
-  "secs": 0.3
+  "secs": 0.4
  },
  "NXPI": {
   "status": "ok",
@@ -3932,13 +3906,9 @@
   "fetched": 1,
   "tpl": "std",
   "bs": "classified",
-  "lines": 39,
-  "flagged": {
-   "2021": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 1.5
+  "lines": 40,
+  "flagged": {},
+  "secs": 1.7
  },
  "O": {
   "status": "ok",
@@ -3948,7 +3918,7 @@
   "bs": "unclassified",
   "lines": 60,
   "flagged": {},
-  "secs": 0.9
+  "secs": 1.1
  },
  "ODFL": {
   "status": "ok",
@@ -3958,7 +3928,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "OKE": {
   "status": "ok",
@@ -3966,13 +3936,9 @@
   "fetched": 1,
   "tpl": "std",
   "bs": "classified",
-  "lines": 77,
-  "flagged": {
-   "2021": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 1.1
+  "lines": 78,
+  "flagged": {},
+  "secs": 1.5
  },
  "OKTA": {
   "status": "ok",
@@ -3992,7 +3958,7 @@
   "bs": "classified",
   "lines": 66,
   "flagged": {},
-  "secs": 1.2
+  "secs": 1.5
  },
  "ON": {
   "status": "ok",
@@ -4002,7 +3968,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 1.0
+  "secs": 1.2
  },
  "ORCL": {
   "status": "ok",
@@ -4012,7 +3978,7 @@
   "bs": "classified",
   "lines": 86,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "ORLY": {
   "status": "ok",
@@ -4022,7 +3988,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "OTIS": {
   "status": "ok",
@@ -4031,12 +3997,8 @@
   "tpl": "simple",
   "bs": "classified",
   "lines": 28,
-  "flagged": {
-   "2021": [
-    "Revenue not found"
-   ]
-  },
-  "secs": 1.0
+  "flagged": {},
+  "secs": 1.2
  },
  "OXY": {
   "status": "ok",
@@ -4056,7 +4018,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 1.2
+  "secs": 1.7
  },
  "P": {
   "status": "ok",
@@ -4066,7 +4028,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 2.9
+  "secs": 1.5
  },
  "PANW": {
   "status": "ok",
@@ -4076,7 +4038,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "PAYX": {
   "status": "ok",
@@ -4096,7 +4058,7 @@
   "bs": "unclassified",
   "lines": 33,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.5
  },
  "PCG": {
   "status": "ok",

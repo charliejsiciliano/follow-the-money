@@ -833,5 +833,205 @@
   "summary": "Devon Energy Corporation is an American company engaged in hydrocarbon exploration. It is organized in Delaware with headquarters in Houston, Texas. Its operations are in the Delaware Basin, Eagle Ford Group, and the Rocky Mountains.",
   "desc": "American energy company",
   "url": "https://en.wikipedia.org/wiki/Devon_Energy"
+ },
+ "DXCM": {
+  "summary": "Dexcom, Inc. is an American multinational healthcare company that develops, manufactures, produces and distributes a line of continuous glucose monitoring (CGM) systems for diabetes management. It operates internationally with global headquarters and R&D center in San Diego, California, U.S., and manufacturing facilities in Mesa, Arizona, U.S.; Batu Kawan, Malaysia; and Athenry, County Galway, Ireland.",
+  "desc": "American healthcare company",
+  "url": "https://en.wikipedia.org/wiki/Dexcom"
+ },
+ "EBAY": {
+  "summary": "eBay Inc. is an American multinational e-commerce company based in San Jose, California, that allows users to buy or view items via retail sales through online marketplaces and websites in 190 markets worldwide. Sales occur either via online auctions or \"Buy It Now\" instant sales, and the company charges commissions to sellers upon sale. eBay was founded by Pierre Omidyar in September 1995. In 2021, eBay had approximately 17 million global sellers; in 2023, it reported 132 million annual active buyers worldwide and handled $73 billion in transactions, 48% of which were in the United States. In 2023, the company had a take rate of 13.81%.",
+  "desc": "American multinational e-commerce corporation",
+  "url": "https://en.wikipedia.org/wiki/EBay"
+ },
+ "ECHO": {
+  "summary": "EchoStar Corporation is an American telecommunications company, specializing in satellite communication, wireless telecommunications, and internet services. Echostar also provides multichannel video programming and mobile services through its subsidiaries: Dish Network, Boost Mobile, Sling TV, EchoStar Mobile, and Hughes Network Systems.",
+  "desc": "Global satellite services provider",
+  "url": "https://en.wikipedia.org/wiki/EchoStar"
+ },
+ "ECL": {
+  "summary": "Ecolab Inc., headquartered in Saint Paul, Minnesota, provides products related to water treatment, sanitation, and hygiene, primarily to commercial and industrial customers. The company is ranked 274th on the Fortune 500 and 569th on the Forbes Global 2000.",
+  "desc": "American corporation",
+  "url": "https://en.wikipedia.org/wiki/Ecolab"
+ },
+ "ED": {
+  "summary": "Consolidated Edison, Inc., commonly known as Con Edison or ConEd, is an energy company based in New York City. It is one of the largest investor-owned energy companies in the United States, with approximately $15.26 billion in annual revenues as of 2024, and over $70 billion in assets. The company provides a wide range of energy-related products and services to its customers through its subsidiaries:Consolidated Edison Company of New York, Inc. (CECONY), a regulated utility providing electric and gas service in New York City and Westchester County, New York, and steam service in the borough of Manhattan;\nOrange and Rockland Utilities, Inc., a regulated utility serving customers in a 1,300-square-mile (3,400 km2) area in southeastern New York and northern New Jersey; and,\nCon Edison Transmission, Inc., which invests in electric and natural gas transmission projects.",
+  "desc": "American energy company",
+  "url": "https://en.wikipedia.org/wiki/Consolidated_Edison"
+ },
+ "EFX": {
+  "summary": "Equifax Inc. is an American multinational consumer credit reporting agency headquartered in Atlanta, Georgia, and is one of the three largest consumer credit reporting agencies, along with Experian and TransUnion. Equifax collects and aggregates information on more than 800 million individual consumers and more than 88 million businesses worldwide. In addition to credit and demographic data and services to business, Equifax sells credit monitoring and fraud prevention services directly to consumers.",
+  "desc": "American consumer credit reporting agency",
+  "url": "https://en.wikipedia.org/wiki/Equifax"
+ },
+ "EG": {
+  "summary": "Everest Group, Ltd. is a Delaware-based provider of reinsurance and insurance, operating for close to 50 years through subsidiaries in the U.S., Europe, Singapore, Canada, Bermuda and other territories. Everest offers property, casualty, and specialty insurance and reinsurance through its various operating affiliates located in key markets around the world.",
+  "desc": "American financial services company",
+  "url": "https://en.wikipedia.org/wiki/Everest_Group"
+ },
+ "EIX": {
+  "summary": "Edison International is a public utility holding company based in Rosemead, California. Its subsidiaries include Southern California Edison, and unregulated non-utility business assets Edison Energy. Edison's roots trace back to Holt & Knupps, a company founded in 1886 as a provider of street lights in Visalia, California.",
+  "desc": "American public utility holding company",
+  "url": "https://en.wikipedia.org/wiki/Edison_International"
+ },
+ "EL": {
+  "summary": "The Estée Lauder Companies Inc. is an American multinational cosmetics company, a manufacturer and marketer of makeup, skincare, perfume, and hair care products, based in Midtown Manhattan, New York City. It is the second largest cosmetics company in the world after L'Oréal. The company owns a diverse portfolio of brands, including La Mer, Jo Malone London, Clinique and Tom Ford Beauty, among many more, distributed internationally through both digital commerce and retail channels.",
+  "desc": "American multinational cosmetics company",
+  "url": "https://en.wikipedia.org/wiki/Est%C3%A9e_Lauder_Companies"
+ },
+ "ELV": {
+  "summary": "Elevance Health, Inc. is an American health insurance company. Prior to June 2022, Elevance Health was named Anthem, Inc. The company is the world's seventh largest healthcare company based on revenue. Its services include medical, pharmaceutical, dental, behavioral health, long-term care, and disability plans through affiliated companies such as Anthem Blue Cross and Blue Shield, Anthem Blue Cross in California, Wellpoint, and Carelon. It is the largest for-profit managed health care company in the Blue Cross Blue Shield Association. As of 2022, the company had 46.8 million members within its affiliated companies' health plans.",
+  "desc": "American healthcare company",
+  "url": "https://en.wikipedia.org/wiki/Elevance_Health"
+ },
+ "EME": {
+  "summary": "EMCOR Group, Inc., is an engineering, construction, and property management company headquartered in Norwalk, Connecticut.",
+  "desc": "American construction company",
+  "url": "https://en.wikipedia.org/wiki/Emcor"
+ },
+ "EMR": {
+  "summary": "Emerson Electric Co., commonly known as Emerson, is an American multinational corporation headquartered in St. Louis, Missouri. The Fortune 500 company manufactures and delivers a range of industrial automation and control systems, climate control solutions, measurement and analytical instrumentation, and provides engineering services for industrial, commercial, and consumer markets.",
+  "desc": "American multinational corporation",
+  "url": "https://en.wikipedia.org/wiki/Emerson_Electric"
+ },
+ "EOG": {
+  "summary": "EOG Resources, Inc. is an American energy company engaged in hydrocarbon exploration. It is organized in Delaware and headquartered in the Heritage Plaza building in Houston, Texas.",
+  "desc": "American energy company engaged in hydrocarbon exploration",
+  "url": "https://en.wikipedia.org/wiki/EOG_Resources"
+ },
+ "EQIX": {
+  "summary": "Equinix Inc., is an American multinational internet and data center company headquartered in Redwood City, California. It specialized in internet connectivity and data center colocation centers, commonly known as carrier hotels, until the company converted to a real estate investment trust (REIT) in January 2015. It is listed on the Nasdaq stock exchange under the ticker symbol EQIX. As of 2025, the company operates 260 data centers in 33 countries, across five continents and employed more than 13,000 people worldwide.",
+  "desc": "American internet and data center company",
+  "url": "https://en.wikipedia.org/wiki/Equinix"
+ },
+ "EQT": {
+  "summary": "EQT Corporation is an American energy company engaged in hydrocarbon exploration and pipeline transport. It is headquartered in EQT Plaza in Pittsburgh, Pennsylvania.",
+  "desc": "American energy company",
+  "url": "https://en.wikipedia.org/wiki/EQT_Corporation"
+ },
+ "ERIE": {
+  "summary": "Erie Insurance Group, based in Erie, Pennsylvania, is a property and casualty insurance company offering auto, home, business and life insurance through a network of independent insurance agents. As of 2021, Erie Insurance Group is ranked 347th on the 2021 Fortune 500 list of largest American corporations, based on total revenue for the 2020 fiscal year.",
+  "desc": "American insurance company",
+  "url": "https://en.wikipedia.org/wiki/Erie_Insurance_Group"
+ },
+ "ES": {
+  "summary": "Eversource Energy is a publicly traded, Fortune 500 energy company headquartered in Springfield, Massachusetts with additional corporate offices in Hartford, Connecticut, and Boston, Massachusetts, with several regulated subsidiaries offering retail electricity, natural gas service and water service to approximately 4 million customers in Connecticut, Massachusetts, and New Hampshire.",
+  "desc": "American Energy Corporation",
+  "url": "https://en.wikipedia.org/wiki/Eversource_Energy"
+ },
+ "ESS": {
+  "summary": "Essex Property Trust is a publicly traded real estate investment trust that invests in apartments in California and in the Seattle metropolitan area.",
+  "desc": "American Real Estate Investment Trust",
+  "url": "https://en.wikipedia.org/wiki/Essex_Property_Trust"
+ },
+ "ETN": {
+  "summary": "Eaton Corporation plc is an American-Irish multinational power management company, with global headquarters at the Eaton House in Dublin and a primary administrative center in Beachwood, Ohio. Eaton has more than 85,000 employees and sells products to customers in more than 175 countries.",
+  "desc": "Multinational power management company",
+  "url": "https://en.wikipedia.org/wiki/Eaton_Corporation"
+ },
+ "ETR": {
+  "summary": "Entergy Corporation is an American energy company engaged in electric power production and retail distribution operations in the Deep South of the United States. Entergy is headquartered in New Orleans, Louisiana, and generates and distributes electric power to three million customers in Arkansas, Louisiana, Mississippi and Texas. Entergy has approximately 24,000 megawatts of electric generating capacity, annual revenues of $11 billion and employs more than 12,000 people.",
+  "desc": "American energy company",
+  "url": "https://en.wikipedia.org/wiki/Entergy"
+ },
+ "EVRG": {
+  "summary": "Evergy, Inc. is an American investor-owned utility (IOU) with publicly traded stock with headquarters in Topeka, Kansas, and in Kansas City, Missouri. The company was formed from a merger of Westar Energy of Topeka and Great Plains Energy of Kansas City, parent company of Kansas City Power & Light. Evergy is the largest electric company in Kansas, serving more than 1.7 million residential, commercial and industrial customers in Kansas and Missouri. Its more than 40 power plants have generating capacity of 16,000 megawatt electricity in Kansas and Missouri. Service territory covers 28,130 square miles (72,900 km2) in east Kansas and west Missouri. It owns more than 10,100 miles (16,300 km) of transmission lines and about 52,000 miles (84,000 km) of distribution lines.",
+  "desc": "United States utility company",
+  "url": "https://en.wikipedia.org/wiki/Evergy"
+ },
+ "EW": {
+  "summary": "Edwards Lifesciences Corporation is an American medical technology company headquartered in Irvine, California, specializing in tissue heart valves and transcatheter technologies for the treatment of structural heart disease. The company has manufacturing facilities at the Irvine headquarters, as well as in Draper, Utah; Costa Rica; Singapore; and Limerick, Ireland. The company is also constructing a manufacturing plant in Moncada, near Valencia, Spain, with a €150 million investment. Production is scheduled to begin in 2027.",
+  "desc": "American biotechnology company",
+  "url": "https://en.wikipedia.org/wiki/Edwards_Lifesciences"
+ },
+ "EXC": {
+  "summary": "Exelon Corporation is an American public utility headquartered in Chicago, and incorporated in Pennsylvania. Exelon is the largest electric parent company in the United States by revenue and is the largest regulated electric utility in the United States with approximately 10 million customers. The company is ranked 187th on the Fortune 500.",
+  "desc": "American utility company",
+  "url": "https://en.wikipedia.org/wiki/Exelon"
+ },
+ "EXE": {
+  "summary": "Expand Energy Corporation is the largest independent natural gas producer in the U.S., based on net daily production. Headquartered in Spring, Texas, the company operates in the Appalachian Basin of the Marcellus Formation in Pennsylvania and West Virginia, as well as the Haynesville Shale in Northwestern Louisiana.",
+  "desc": "American energy company",
+  "url": "https://en.wikipedia.org/wiki/Expand_Energy"
+ },
+ "EXPD": {
+  "summary": "Expeditors International of Washington, Inc. is an American Fortune 500 service-based logistics company with headquarters in Bellevue, Washington. Expeditors generates highly optimized and customized supply chain solutions for clients with unified technology systems integrated through a global network of over 340+ locations in 100+ countries on six continents.",
+  "desc": "Logistics company in Washington, US",
+  "url": "https://en.wikipedia.org/wiki/Expeditors_International"
+ },
+ "EXPE": {
+  "summary": "Expedia Group, Inc. is an American travel technology company that owns and operates travel fare aggregators and travel metasearch engines, including Expedia, Hotels.com, Vrbo, Travelocity, Hotwire.com, Orbitz, Ebookers, CheapTickets, CarRentals.com, Expedia Cruises, Wotif, and Trivago. Over 3.5 million lodging facilities and flights on over 500 airlines are bookable on the company's websites. It has 16,500 employees, and its headquarters are located in Seattle, Washington.",
+  "desc": "American travel technology company",
+  "url": "https://en.wikipedia.org/wiki/Expedia_Group"
+ },
+ "EXR": {
+  "summary": "Extra Space Storage Inc. is an American real estate investment trust headquartered in Cottonwood Heights, Utah that invests in self storage facilities. The company rents storage units, including climate controlled units, drive-up units, lockers, boat storage, RV storage and business storage under the brands Extra Space Storage, Life Storage, and Storage Express. As of April 29, 2025 the company owned and/or operated 3,714 locations in 43 states, and Washington, D.C. comprising approximately 2.6 million units 283.4 million square feet of net rentable space. It is the largest owner of self storage units in the United States and the largest self storage property manager.",
+  "desc": "American self-storage company",
+  "url": "https://en.wikipedia.org/wiki/Extra_Space_Storage"
+ },
+ "F": {
+  "summary": "The Ford Motor Company is an American multinational automobile manufacturer headquartered in Dearborn, Michigan, United States. It was founded by Henry Ford and incorporated on June 16, 1903. The company sells automobiles and commercial vehicles under the Ford brand, and luxury cars under its Lincoln brand. The company is listed on the New York Stock Exchange under the single-letter ticker symbol F and is controlled by the Ford family. They have minority ownership but a plurality of the voting power.",
+  "desc": "American multinational automobile manufacturer",
+  "url": "https://en.wikipedia.org/wiki/Ford_Motor_Company"
+ },
+ "FANG": {
+  "summary": "Diamondback Energy, headquartered in Midland, Texas, is an American company engaged in hydrocarbon exploration in the Permian Basin.",
+  "desc": "U.S. energy company",
+  "url": "https://en.wikipedia.org/wiki/Diamondback_Energy"
+ },
+ "FAST": {
+  "summary": "Fastenal Company is an American publicly traded company based in Winona, Minnesota, founded in 1967. Fastenal is a major distributor of industrial and construction supplies, and the largest fastener distributor in North America. Fastenal provides supply chain solutions including bin stock, vending machines, inventory management, and logistics services. Fastenal placed 479 in the 2021 Fortune 500 based on its 2020 revenues, and its stock is a component of the Nasdaq 100 and S&P 500 stock market indices. Fastenal had 3,334 in-market locations as of March 2023.",
+  "desc": "American industrial supply company",
+  "url": "https://en.wikipedia.org/wiki/Fastenal"
+ },
+ "FCX": {
+  "summary": "Freeport-McMoRan Inc., often called Freeport, is an American mining company based in the Freeport-McMoRan Center, in Phoenix, Arizona. The company is the world's largest producer of molybdenum, a major copper producer and operates the world's largest gold mine, the Grasberg mine in Papua, Indonesia.",
+  "desc": "American mining company",
+  "url": "https://en.wikipedia.org/wiki/Freeport-McMoRan"
+ },
+ "FDS": {
+  "summary": "FactSet Research Systems Inc., trading as FactSet, is an American financial data and software company headquartered in Norwalk, Connecticut, United States. The company provides integrated data and software. For fiscal year 2024, FactSet's total ASV and professional services revenues were $2.2 billion. FactSet's total market value is approximately $17 billion.",
+  "desc": "American financial data company",
+  "url": "https://en.wikipedia.org/wiki/FactSet"
+ },
+ "FDX": {
+  "summary": "FedEx Corporation is an American multinational transportation, e-commerce, and business-services company headquartered in Memphis, Tennessee. Founded in 1971 by Frederick W. Smith as Federal Express Corporation, it began operations in 1973 as an express delivery company centered on an air-and-ground network based at Memphis International Airport. FedEx now provides parcel delivery, express transportation, freight forwarding, logistics, customs brokerage, supply-chain services, and retail printing and shipping services worldwide. In fiscal 2026, the company reported revenue of $94.7 billion and employed about 452,000 people.",
+  "desc": "American multinational conglomerate",
+  "url": "https://en.wikipedia.org/wiki/FedEx"
+ },
+ "FDXF": {
+  "summary": "FedEx Corporation is an American multinational transportation, e-commerce, and business-services company headquartered in Memphis, Tennessee. Founded in 1971 by Frederick W. Smith as Federal Express Corporation, it began operations in 1973 as an express delivery company centered on an air-and-ground network based at Memphis International Airport. FedEx now provides parcel delivery, express transportation, freight forwarding, logistics, customs brokerage, supply-chain services, and retail printing and shipping services worldwide. In fiscal 2026, the company reported revenue of $94.7 billion and employed about 452,000 people.",
+  "desc": "American multinational conglomerate",
+  "url": "https://en.wikipedia.org/wiki/FedEx"
+ },
+ "FE": {
+  "summary": "FirstEnergy Corp. is an American electric utility headquartered in Akron, Ohio. It was established when Ohio Edison merged with Centerior Energy in 1997.",
+  "desc": "American electric utility",
+  "url": "https://en.wikipedia.org/wiki/FirstEnergy"
+ },
+ "FERG": {
+  "summary": "Ferguson Enterprises Inc., headquartered in Newport News, Virginia and organized in Delaware, is the largest U.S. distributor of plumbing, heating, ventilation and air conditioning (HVAC), appliances, and lighting to pipes, valves and fittings (PVF), and water and wastewater products. The company receives 95% of its revenue in the United States and 5% of its revenue in Canada. The company has 37,000 suppliers and operates from 11 regional distribution centers, four MDCs, approximately 5,900 fleet vehicles, and 1,746 branches.",
+  "desc": "American plumbing and heating company",
+  "url": "https://en.wikipedia.org/wiki/Ferguson_Enterprises"
+ },
+ "FFIV": {
+  "summary": "F5, Inc. is an American technology company specializing in multicloud application delivery, API security, online fraud prevention, zero trust access, and enterprise AI workload security.",
+  "desc": "U.S. information technology company",
+  "url": "https://en.wikipedia.org/wiki/F5%2C_Inc."
+ },
+ "FICO": {
+  "summary": "FICO, originally Fair, Isaac and Company, is an American data analytics company based in Bozeman, Montana, focused on credit scoring services. It was founded by Bill Fair and Earl Isaac in 1956. Its FICO score, a measure of consumer credit risk, has become a fixture of consumer lending in the United States.",
+  "desc": "American credit score services company",
+  "url": "https://en.wikipedia.org/wiki/FICO"
+ },
+ "FIS": {
+  "summary": "Fidelity National Information Services, Inc. (FIS) is an American financial technology company headquarterd in Jacksonville, Florida, which focuses on core banking, payments and capital markets. Annually, FIS facilitates the movement of roughly US$9 trillion through the processing of approximately 75 billion transactions in service to more than 20,000 clients around the globe.",
+  "desc": "American information technology company",
+  "url": "https://en.wikipedia.org/wiki/FIS_(company)"
+ },
+ "FISV": {
+  "summary": "Fiserv, Inc. is an American multinational financial technology company headquartered in Milwaukee, Wisconsin. The company processes debit and credit card transactions, loyalty programs, loans, electronic bill pay, wires and ACH transfers, check deposits, and ATM transactions on behalf of banking institutions. The company also produces debit and credit cards and point of sale terminals.",
+  "desc": "Provider of financial services technology to banks",
+  "url": "https://en.wikipedia.org/wiki/Fiserv"
  }
 }

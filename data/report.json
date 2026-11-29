@@ -2639,5 +2639,575 @@
    ]
   },
   "secs": 14.0
+ },
+ "DXCM": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 15,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 83,
+  "flagged": {
+   "2009": [
+    "Balance sheet not found"
+   ]
+  },
+  "secs": 16.8
+ },
+ "EBAY": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 76,
+  "flagged": {
+   "2014": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2015": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2020": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2021": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2022": [
+    "Cash flow sections do not add up to the change in cash"
+   ]
+  },
+  "secs": 16.3
+ },
+ "ECHO": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 68,
+  "flagged": {},
+  "secs": 14.2
+ },
+ "ECL": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 77,
+  "flagged": {
+   "2020": [
+    "Cash flow sections do not add up to the change in cash"
+   ]
+  },
+  "secs": 15.6
+ },
+ "ED": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 63,
+  "flagged": {
+   "2009": [
+    "Balance sheet not found"
+   ],
+   "2021": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 18.3
+ },
+ "EFX": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 79,
+  "flagged": {
+   "2019": [
+    "Revenue not found"
+   ],
+   "2021": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 14.0
+ },
+ "EG": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "simple",
+  "bs": "unclassified",
+  "lines": 79,
+  "flagged": {},
+  "secs": 18.4
+ },
+ "EIX": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 77,
+  "flagged": {
+   "2012": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2013": [
+    "Balance sheet not found"
+   ]
+  },
+  "secs": 19.1
+ },
+ "EL": {
+  "status": "ok",
+  "years": 18,
+  "fetched": 16,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 86,
+  "flagged": {
+   "2009": [
+    "Balance sheet not found"
+   ],
+   "2025": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 14.2
+ },
+ "ELV": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 78,
+  "flagged": {},
+  "secs": 15.1
+ },
+ "EME": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 81,
+  "flagged": {},
+  "secs": 21.9
+ },
+ "EMR": {
+  "status": "ok",
+  "years": 18,
+  "fetched": 18,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 69,
+  "flagged": {
+   "2016": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2017": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2023": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2024": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2025": [
+    "Cash flow sections do not add up to the change in cash"
+   ]
+  },
+  "secs": 20.6
+ },
+ "EOG": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 80,
+  "flagged": {},
+  "secs": 15.1
+ },
+ "EQIX": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 78,
+  "flagged": {},
+  "secs": 14.3
+ },
+ "EQT": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 80,
+  "flagged": {
+   "2021": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 16.0
+ },
+ "ERIE": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 65,
+  "flagged": {
+   "2021": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 15.3
+ },
+ "ES": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 80,
+  "flagged": {
+   "2009": [
+    "Balance sheet not found"
+   ]
+  },
+  "secs": 16.8
+ },
+ "ESS": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "simple",
+  "bs": "unclassified",
+  "lines": 75,
+  "flagged": {
+   "2014": [
+    "Cash flow sections do not add up to the change in cash"
+   ]
+  },
+  "secs": 14.7
+ },
+ "ETN": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 80,
+  "flagged": {
+   "2021": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 16.5
+ },
+ "ETR": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 52,
+  "flagged": {},
+  "secs": 15.6
+ },
+ "EVRG": {
+  "status": "ok",
+  "years": 10,
+  "fetched": 8,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 42,
+  "flagged": {
+   "2016": [
+    "Balance sheet not found"
+   ]
+  },
+  "secs": 7.0
+ },
+ "EW": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 79,
+  "flagged": {},
+  "secs": 14.2
+ },
+ "EXC": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 53,
+  "flagged": {},
+  "secs": 15.2
+ },
+ "EXE": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 70,
+  "flagged": {
+   "2021": [
+    "Revenue not found",
+    "Cash flow statement not found"
+   ]
+  },
+  "secs": 16.0
+ },
+ "EXPD": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 82,
+  "flagged": {},
+  "secs": 19.0
+ },
+ "EXPE": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 80,
+  "flagged": {
+   "2011": [
+    "Cash flow sections do not add up to the change in cash"
+   ],
+   "2021": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 15.3
+ },
+ "EXR": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 16,
+  "tpl": "std",
+  "bs": "unclassified",
+  "lines": 74,
+  "flagged": {
+   "2012": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2013": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2016": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ]
+  },
+  "secs": 17.7
+ },
+ "F": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 43,
+  "flagged": {},
+  "secs": 16.2
+ },
+ "FANG": {
+  "status": "ok",
+  "years": 16,
+  "fetched": 14,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 69,
+  "flagged": {
+   "2010": [
+    "Revenue not found",
+    "Balance sheet not found"
+   ]
+  },
+  "secs": 13.0
+ },
+ "FAST": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 83,
+  "flagged": {},
+  "secs": 14.6
+ },
+ "FCX": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 62,
+  "flagged": {
+   "2010": [
+    "Revenue not found"
+   ],
+   "2011": [
+    "Revenue not found"
+   ],
+   "2012": [
+    "Revenue not found"
+   ],
+   "2019": [
+    "Revenue not found"
+   ],
+   "2021": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 16.5
+ },
+ "FDS": {
+  "status": "ok",
+  "years": 18,
+  "fetched": 16,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 88,
+  "flagged": {
+   "2009": [
+    "Balance sheet not found"
+   ]
+  },
+  "secs": 14.2
+ },
+ "FDX": {
+  "status": "ok",
+  "years": 18,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 86,
+  "flagged": {},
+  "secs": 14.8
+ },
+ "FDXF": {
+  "status": "ok",
+  "years": 3,
+  "fetched": 1,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 13,
+  "flagged": {
+   "2024": [
+    "Balance sheet not found"
+   ]
+  },
+  "secs": 1.0
+ },
+ "FE": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 71,
+  "flagged": {
+   "2018": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ],
+   "2021": [
+    "Revenue not found"
+   ]
+  },
+  "secs": 14.9
+ },
+ "FERG": {
+  "status": "ok",
+  "years": 4,
+  "fetched": 2,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 18,
+  "flagged": {
+   "2022": [
+    "Balance sheet not found"
+   ]
+  },
+  "secs": 2.0
+ },
+ "FFIV": {
+  "status": "ok",
+  "years": 18,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 85,
+  "flagged": {},
+  "secs": 17.8
+ },
+ "FICO": {
+  "status": "ok",
+  "years": 18,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 81,
+  "flagged": {
+   "2020": [
+    "Balance sheet not found"
+   ]
+  },
+  "secs": 14.8
+ },
+ "FIS": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 78,
+  "flagged": {
+   "2025": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)",
+    "Cash flow sections do not add up to the change in cash"
+   ]
+  },
+  "secs": 18.8
+ },
+ "FISV": {
+  "status": "ok",
+  "years": 17,
+  "fetched": 17,
+  "tpl": "simple",
+  "bs": "classified",
+  "lines": 75,
+  "flagged": {
+   "2021": [
+    "Revenue not found"
+   ],
+   "2024": [
+    "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
+   ]
+  },
+  "secs": 20.5
  }
 }

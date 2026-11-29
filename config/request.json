@@ -1,1 +1,1 @@
-{"args": "--tickers AAPL,NVDA,WMT,JPM,BAC,PGR,MET,PLD,XOM,DUK,V,GOOGL,MSFT,BRK.B,KO,UNH --budget-min 60"}
+{"args": "--all --budget-min 320"}

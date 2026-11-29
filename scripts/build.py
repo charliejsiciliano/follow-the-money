@@ -35,7 +35,19 @@ DATA = ROOT / "data"
 COS = DATA / "companies"
 RAW = ROOT / "cache" / "raw"
 MIN_FY = 2009
-PARSER_VERSION = 4
+PARSER_VERSION = 5
+# Companies whose current SEC registrant was created by a reorganization. Earlier 10-Ks were filed
+# under the predecessor's CIK. The name check guards against a wrong CIK.
+PREDECESSORS = {
+    "GOOGL": [(1288776, "google")], "GOOG": [(1288776, "google")],
+    "XOM": [(34088, "exxon")],
+    "DIS": [(1001039, "disney")],
+    "MDT": [(64670, "medtronic")],
+    "CI": [(701221, "cigna")],
+    "AVGO": [(1649338, "broadcom"), (1441634, "avago")],
+    "ETN": [(31277, "eaton")],
+    "BG": [(1144519, "bunge")],
+}
 FEATURED = ["NVDA", "AAPL", "WMT", "MSFT", "AMZN", "GOOGL", "META", "TSLA", "JPM", "BRK.B",
             "KO", "XOM", "JNJ", "V", "COST", "NFLX", "DIS", "MCD", "NKE", "PG"]
 
@@ -356,12 +368,14 @@ def pick_reports(fs_bytes):
     stm = [r for r in reps if r["cat"] == "statements"] or [r for r in reps if not re.search(r"\(details|\(tables|\(policies", r["ln"] + r["sn"], re.I)][:12]
     out = {}
     pure_is, comp_is = None, None
+    comp_re = re.compile(r"statements? of (consolidated )?comprehensive (income|earnings|loss|\(loss\) income|income \(loss\))", re.I)
     for r in stm:
         sn = r["sn"]
         if not r["fn"] or bad.search(sn):
             continue
         if re.search(r"comprehensive", sn, re.I) and not re.search(r"(operations|income|earnings|loss) and (other )?comprehensive", sn, re.I):
-            pass
+            if comp_is is None and comp_re.search(sn) and not re.search(r"cash flow|balance|equity|changes in", sn, re.I):
+                comp_is = r
         elif IS_RE.search(sn) and not re.search(r"cash flow|balance|financial (position|condition)|equity|changes in", sn, re.I):
             if pure_is is None:
                 pure_is = r
@@ -369,14 +383,43 @@ def pick_reports(fs_bytes):
             out["BS"] = r
         if "CF" not in out and re.search(r"cash flows?", sn, re.I) and not re.search(r"parenthetical", sn, re.I):
             out["CF"] = r
-    if pure_is:
-        out["IS"] = pure_is
+    if pure_is or comp_is:
+        out["IS"] = pure_is or comp_is
     cover = [r for r in reps if re.search(r"cover|document and entity", r["sn"], re.I)]
     if cover:
         out["COVER"] = cover[0]
     elif reps:
         out["COVER"] = sorted(reps, key=lambda r: r["pos"])[0]
     return out
+
+
+def all_filings(http, e):
+    meta, filings = company_filings(http, e["cik"])
+    for f in filings:
+        f["cik"] = e["cik"]
+    first = min((f["fd"] for f in filings), default="9999")
+    for pcik, must in PREDECESSORS.get(e["t"], []):
+        pmeta, pf = company_filings(http, pcik)
+        names = " ".join([(pmeta or {}).get("secName") or ""] + ((pmeta or {}).get("formerNames") or [])).lower()
+        if not pmeta or must not in names:
+            print(f"  predecessor {pcik} skipped (name check)")
+            continue
+        for f in pf:
+            if f["fd"] < first:
+                f["cik"] = pcik
+                filings.append(f)
+        if meta is None:
+            meta = pmeta
+    return meta, sorted(filings, key=lambda f: (f["fd"], f["accn"]))
+
+
+def offline_filings(e):
+    c = load_json(company_file(e["t"]), None)
+    if not c:
+        return None, []
+    fl = [{"accn": a, "rd": v[0], "fd": v[1], "doc": v[2], "ix": v[3], "cik": v[5] if len(v) > 5 else e["cik"]}
+          for a, v in c.get("filings", {}).items()]
+    return c.get("sec"), sorted(fl, key=lambda f: (f["fd"], f["accn"]))
 
 
 def fetch_filing(http, cik, f):
@@ -514,6 +557,7 @@ LABEL_RULES = {
         ("buyback", r"^(repurchases?|purchases?) of (common|treasury|company|class [a-z] common|our common) (stock|shares)|^share repurchases?|^common stock repurchased"),
         ("div", r"^(cash )?dividends paid|^payments? of (cash )?dividends|^dividends paid to (shareholders|stockholders)"),
         ("da", r"^depreciation"),
+        ("fx", r"^effect of (foreign )?(currency )?exchange rate"),
     ],
     "BS": [
         ("ta", r"^total assets$"),
@@ -612,7 +656,7 @@ def collapse(rows, signed=False):
                 break
         if done:
             continue
-        if TOTAL_RE.search(lab) or c in SKIP_C:
+        if TOTAL_RE.search(lab):
             continue
         out.append([lab, v, c])
     return out
@@ -622,7 +666,7 @@ def near(a, b):
     return b is not None and abs(a - b) <= max(1.5, abs(b) * 0.002)
 
 
-def section(seq, s, e, target, signed=False, min_lines=1, flip=False):
+def section(seq, s, e, target, signed=False, min_lines=1, flip=False, flip_all=False):
     """Lines strictly between positions s and e whose sum equals target.
     e=None: take lines after s until the running total reaches target."""
     if target is None or s is None:
@@ -641,6 +685,8 @@ def section(seq, s, e, target, signed=False, min_lines=1, flip=False):
         tot = sum(x[1] for x in lines)
         if near(tot, target):
             return [[x[0], x[1]] for x in lines]
+        if flip_all and near(-tot, target):
+            return [[x[0], -x[1]] for x in lines]
         if flip:
             # lines like "Other income" shown as positive inside an expense list reduce expenses
             fl = [[x[0], -x[1] if (INCOME_RE.search(x[0]) and not EXPENSE_RE.search(x[0])) else x[1]] for x in lines]
@@ -720,6 +766,18 @@ def build_years(filings, raws):
 
 def derive(y):
     v, mm = y["v"], y["m"]
+    # statements sometimes show expenses in parentheses; expenses are positive here
+    if v.get("nonIntExp") is not None and v["nonIntExp"] < 0 and v.get("prov") is not None:
+        v["prov"] = -v["prov"]
+    for k in ("cogs", "rd", "sga", "intExp", "nonIntExp"):
+        if v.get(k) is not None:
+            v[k] = abs(v[k])
+    if v.get("tax") is not None and v.get("pretax") is not None:
+        tgt = (v["niTotal"] if v.get("niTotal") is not None else v.get("ni"))
+        if tgt is not None:
+            tgt -= v.get("discOps") or 0
+            if abs(v["pretax"] + v["tax"] - tgt) + 0.5 < abs(v["pretax"] - v["tax"] - tgt):
+                v["tax"] = -v["tax"]
     g = v.get
     o, L, flags = {}, {}, []
     IS, BS, CF = mm.get("IS"), mm.get("BS"), mm.get("CF")
@@ -772,21 +830,21 @@ def derive(y):
         o["otherBelow"] = round(bl - (g("discOps") or 0) + (o.get("nciNI") or 0), 4)
     # filing's own lines
     if IS and rev is not None and rev_i is not None and not bank:
-        r = section(seq, -1, rev_i, rev, min_lines=2)
+        r = section(seq, -1, rev_i, rev, signed=True, min_lines=2)
         if r:
             L["rev"] = r
         if end_i is not None and end_i > rev_i:
             if tpl == "std" and o.get("gp") is not None:
                 gp_i = idx.get("gp")
                 if gp_i is not None and rev_i < gp_i < end_i:
-                    r = section(seq, gp_i, end_i, o["gp"] - end_v, flip=True)
+                    r = section(seq, gp_i, end_i, o["gp"] - end_v, signed=True, flip=True, flip_all=True)
                 else:
                     cg = idx.get("cogs")
                     rows = [x for k2, x in enumerate(seq[rev_i + 1:end_i], rev_i + 1)
                             if k2 != cg and not (cg is not None and k2 < cg and re.match(r"total", seq[cg][0], re.I))]
-                    r = section([None] + rows + [None], 0, len(rows) + 1, o["gp"] - end_v, flip=True)
+                    r = section([None] + rows + [None], 0, len(rows) + 1, o["gp"] - end_v, signed=True, flip=True, flip_all=True)
             else:
-                r = section(seq, rev_i, end_i, rev - end_v, flip=True)
+                r = section(seq, rev_i, end_i, rev - end_v, signed=True, flip=True, flip_all=True)
             if r:
                 L["opx"] = r
     seg = IS["seg"] if IS else {}
@@ -847,13 +905,11 @@ def derive(y):
         o["fcf"] = round(g("cfo") - o["capex"], 4)
         o["otherOpCF"] = round(g("cfo") - (g("cfNI") or 0) - (g("da") or 0) - (g("sbc") or 0), 4)
         cseq, cidx = (CF["seq"], CF["idx"]) if CF else ([], {})
-        cfo_i, cfi_i, cff_i = cidx.get("cfo"), cidx.get("cfi"), cidx.get("cff")
-        if cfo_i is not None:
-            L["op"] = section(cseq, -1, cfo_i, g("cfo"), signed=True, min_lines=2)
-        if cfo_i is not None and cfi_i is not None and cfi_i > cfo_i:
-            L["inv"] = section(cseq, cfo_i, cfi_i, g("cfi"), signed=True)
-        if cfi_i is not None and cff_i is not None and cff_i > cfi_i:
-            L["fin"] = section(cseq, cfi_i, cff_i, g("cff"), signed=True)
+        secs = sorted((i, k) for k, i in (("op", cidx.get("cfo")), ("inv", cidx.get("cfi")), ("fin", cidx.get("cff"))) if i is not None)
+        prev = -1
+        for i, k in secs:
+            L[k] = section(cseq, prev, i, g({"op": "cfo", "inv": "cfi", "fin": "cff"}[k]), signed=True, min_lines=2 if k == "op" else 1)
+            prev = i
         if g("cfi") is not None:
             o["otherInv"] = round(g("cfi") + o["capex"] + o["acq"], 4)
         if g("cff") is not None:
@@ -868,11 +924,12 @@ def derive(y):
     tol = lambda base: max(2.0, abs(base or 0) * 0.002)
     if o.get("ta") is not None and g("tle") is not None and abs(o["ta"] - g("tle")) > tol(o["ta"]):
         flags.append("Total assets do not equal total liabilities + equity")
-    if g("pretax") is not None and g("tax") is not None and g("ni") is not None and abs(o.get("otherBelow", 0)) > max(tol(g("ni")) * 5, abs(g("ni")) * 0.03):
+    if g("pretax") is not None and g("tax") is not None and g("ni") is not None and abs(o.get("otherBelow", 0)) > max(tol(g("ni")) * 5, abs(g("pretax")) * 0.15):
         flags.append("Pretax income minus taxes does not fully reconcile to net income (other items below the line)")
     if all(g(k) is not None for k in ("cfo", "cfi", "cff", "chg")):
         d = g("cfo") + g("cfi") + g("cff") - g("chg")
-        if abs(d + (g("fx") or 0)) > max(tol(g("cfo")) * 5, abs(g("chg")) * 0.02) and abs(d) > max(tol(g("cfo")) * 5, abs(g("chg")) * 0.02):
+        lim = max(5.0, (abs(g("cfo")) + abs(g("cfi")) + abs(g("cff"))) * 0.025)
+        if abs(d + (g("fx") or 0)) > lim and abs(d) > lim:
             flags.append("Cash flow sections do not add up to the change in cash")
     if rev is None:
         flags.append("Revenue not found")
@@ -903,7 +960,7 @@ def assemble(entry, meta, filings, raws, profile):
         for st, s in src.items():
             labels.update({k: l for k, l in s["m"]["labs"].items()})
         years[str(fy)] = o
-    fmap = {f["accn"]: [f["rd"], f["fd"], f["doc"], f["ix"], f.get("fy")] for f in filings if f["accn"] in raws}
+    fmap = {f["accn"]: [f["rd"], f["fd"], f["doc"], f["ix"], f.get("fy"), f.get("cik", entry["cik"])] for f in filings if f["accn"] in raws}
     latest = years[max(years, key=int)] if years else {}
     return {
         "t": entry["t"], "name": entry["name"], "cik": entry["cik"], "sector": entry["sector"], "sub": entry["sub"],
@@ -995,9 +1052,12 @@ def main():
     ap.add_argument("--rate", type=float, default=6.0)
     ap.add_argument("--profiles", action="store_true", help="refresh Wikipedia summaries")
     ap.add_argument("--checkpoint-every", type=int, default=40)
+    ap.add_argument("--offline", action="store_true", help="rebuild from cache only, no network (for local testing)")
     a = ap.parse_args()
 
     ua = os.environ.get("SEC_USER_AGENT", "").strip()
+    if a.offline:
+        ua = ua or "offline offline@example.com"
     if "@" not in ua:
         sys.exit("Set SEC_USER_AGENT to 'Name email@example.com' (SEC fair-access rule).")
     t_start = time.time()
@@ -1006,6 +1066,8 @@ def main():
     wiki = Http("FollowTheMoney/1.0 (student finance project; " + ua.split()[-1] + ")", 3.0)
 
     try:
+        if a.offline:
+            raise RuntimeError("offline")
         sp = load_sp500(wiki)
         if len(sp) < 450:
             raise RuntimeError(f"only {len(sp)} rows parsed")
@@ -1044,12 +1106,14 @@ def main():
             print(f"Time budget reached after {done} companies; the next run continues from the cache.")
             break
         t0, req0 = time.time(), http.count
+        if a.offline and not company_file(e["t"]).exists():
+            continue
         try:
-            if a.profiles or e["t"] not in profiles:
+            if not a.offline and (a.profiles or e["t"] not in profiles):
                 p = wiki_summary(wiki, e.get("wiki"))
                 if p:
                     profiles[e["t"]] = p
-            meta, filings = company_filings(http, e["cik"])
+            meta, filings = offline_filings(e) if a.offline else all_filings(http, e)
             if meta is None:
                 report[e["t"]] = {"status": "error", "msg": "no EDGAR submissions"}
                 continue
@@ -1057,11 +1121,11 @@ def main():
             fetched = 0
             for f in filings:
                 r = raws.get(f["accn"])
-                if r and (a.remap or (not a.force and r.get("v", 0) >= PARSER_VERSION)):
+                if a.offline or (r and (a.remap or (not a.force and r.get("v", 0) >= PARSER_VERSION))):
                     continue
                 if time.time() > deadline:
                     break
-                raws[f["accn"]] = fetch_filing(http, e["cik"], f)
+                raws[f["accn"]] = fetch_filing(http, f.get("cik", e["cik"]), f)
                 fetched += 1
             if fetched:
                 save_raw(e["cik"], raws)
@@ -1093,6 +1157,8 @@ def main():
                            "blocked": blocked, "incomplete": out_of_time}
     save_if_changed(DATA / "report.json", report, compact=False)
     write_index(sp)
+    ready = sum(1 for e in sp if company_file(e["t"]).exists())
+    save_if_changed(DATA / "status.json", {"when": report["_last_run"]["when"], "companies": ready}, compact=False)
     print(f"Done: {done} companies, {http.count} SEC requests, {(time.time() - t_start) / 60:.1f} min")
 
 

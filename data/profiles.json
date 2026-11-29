@@ -1838,5 +1838,195 @@
   "summary": "Parker-Hannifin Corporation, originally Parker Appliance Company, is an American multinational industrial manufacturing company specializing in motion and control technologies. Its corporate headquarters are in Mayfield Heights, Ohio, in Greater Cleveland. The company was founded in 1917 and has been publicly traded on the New York Stock Exchange since 1964. The firm is one of the largest companies in the world in motion control technologies, including aerospace, climate control, electromechanical, filtration, fluid and gas handling, hydraulics, pneumatics, process control, and sealing and shielding. Parker employs about 61,000 people globally. In 2024, Parker-Hannifin ranked #216 in the Fortune 500.",
   "desc": "American industrial manufacturing company",
   "url": "https://en.wikipedia.org/wiki/Parker_Hannifin"
+ },
+ "PHM": {
+  "summary": "PulteGroup, Inc. is an American residential home-construction company based in Atlanta, Georgia, United States. As of 2023, the company is the third-largest home-construction company in the United States based on the number of homes closed. In total, the company has built over 775,000 homes.",
+  "desc": "American home building company",
+  "url": "https://en.wikipedia.org/wiki/PulteGroup"
+ },
+ "PKG": {
+  "summary": "Packaging Corporation of America is an American manufacturing company based in Lake Forest, Illinois. The company has about 15,500 employees, with operations primarily in the United States. The CEO is Mark W. Kowlzan.",
+  "desc": "Packaging and Logistics Firm",
+  "url": "https://en.wikipedia.org/wiki/Packaging_Corporation_of_America"
+ },
+ "PLTR": {
+  "summary": "Palantir Technologies Inc. is an American publicly traded company that develops data integration and analytics software. Palantir is currently headquartered in Miami, Florida. It was founded in Palo Alto, California in 2003 by Peter Thiel, Alex Karp, Stephen Cohen, Joe Lonsdale, and Nathan Gettings.",
+  "desc": "US-based software and services company",
+  "url": "https://en.wikipedia.org/wiki/Palantir"
+ },
+ "PM": {
+  "summary": "Philip Morris International Inc. (PMI) is a American publicly traded tobacco company, with products sold in over 180 countries. Marlboro is PMI’s most recognized brand, but in the last quarter of 2023, Iqos generated the greatest revenue. Philip Morris International is often referred to as one of the companies comprising Big Tobacco. The company ranked No. 117 in the 2025 Fortune 500 list of the largest US corporations by total revenue.",
+  "desc": "Multinational tobacco company",
+  "url": "https://en.wikipedia.org/wiki/Philip_Morris_International"
+ },
+ "PNC": {
+  "summary": "The PNC Financial Services Group, Inc. is an American bank holding company and financial services corporation based in Pittsburgh, Pennsylvania. Its banking subsidiary, PNC Bank, operates in 27 states and the District of Columbia, with approximately 2,400 branches and access to 58,000 PNC and partner ATMs. PNC Bank is one of the largest banks in the US by assets and by number of branches, deposits, and ATMs.",
+  "desc": "Major bank based in Pittsburgh",
+  "url": "https://en.wikipedia.org/wiki/PNC_Financial_Services"
+ },
+ "PNR": {
+  "summary": "Pentair plc (PNR) is an American water treatment company incorporated in Ireland with tax residency in UK, with its main U.S. office in Golden Valley, Minnesota. Pentair was founded in the US, with 65% of company's revenue coming from the US and Canada as of 2017. PNR was reorganized in 2014, shifting the corporate domicile from Switzerland to Ireland.",
+  "desc": "Irish tax-resident US water treatment company",
+  "url": "https://en.wikipedia.org/wiki/Pentair"
+ },
+ "PNW": {
+  "summary": "Pinnacle West Capital Corporation is an American utility holding company that owns Arizona Public Service (APS). It is publicly traded on the New York Stock exchange and a component of the S&P 500 stock market index. APS is the largest utility company in Arizona and is regulated by the Arizona Corporation Commission (ACC).",
+  "desc": "Utility holding company in Arizona, US",
+  "url": "https://en.wikipedia.org/wiki/Pinnacle_West_Capital"
+ },
+ "PPG": {
+  "summary": "PPG Industries, Inc. is an American supplier of paints, coatings, and specialty materials based in Pittsburgh, Pennsylvania. It operates in more than 70 countries globally. A member of the Fortune 500, PPG is the second largest coatings company in the world by revenue, behind Sherwin-Williams. It is headquartered in PPG Place, an office and retail complex in downtown Pittsburgh, and is known for its glass facade designed by Postmodern architect Philip Johnson.",
+  "desc": "Global supplier of glass and chemical products",
+  "url": "https://en.wikipedia.org/wiki/PPG_Industries"
+ },
+ "PPL": {
+  "summary": "PPL Corporation is an energy company headquartered in Allentown, Pennsylvania in the Lehigh Valley region of eastern Pennsylvania. The company is publicly traded on the New York Stock Exchange as NYSE: PPL and is part of the S&P 500. As of 2022, the company had $7.9 billion in revenue, 6,500 employees, over $37 billion in assets, and serves 3.6 million customers.",
+  "desc": "American energy company",
+  "url": "https://en.wikipedia.org/wiki/PPL_Corporation"
+ },
+ "PRU": {
+  "summary": "Prudential Financial, Inc. is an American financial services company whose subsidiaries provide insurance, retirement planning, investment management, and other products and services to both retail and institutional customers throughout the United States and in over 40 other countries. In 2019, Prudential was the largest insurance provider in the United States with $815.1 billion in total assets. The company is included in the Fortune Global 500 and Fortune 500 rankings.",
+  "desc": "American life insurance company",
+  "url": "https://en.wikipedia.org/wiki/Prudential_Financial"
+ },
+ "PSA": {
+  "summary": "Public Storage, headquartered in Frisco, Texas, is a real estate investment trust that invests in self storage. It is the largest brand of self-storage services in the US and owns approximately 9% of the self storage square footage in the U.S. As of December 31, 2024, the company operated 3,073 self-storage facilities containing an aggregate of 221 million net rentable square feet of space. The company also provides insurance services for tenants and manages 307 self storage facilities for other owners. More than 90 percent of Public Storage's revenues are from its self-storage operations; it also provides insurance, packing products.",
+  "desc": "US international self storage company",
+  "url": "https://en.wikipedia.org/wiki/Public_Storage"
+ },
+ "PSX": {
+  "summary": "The Phillips 66 Company is an American multinational energy company headquartered in Westchase, Houston, Texas. Its name, dating back to 1927 as a trademark of the Phillips Petroleum Company, assisted in establishing the newly reconfigured Phillips 66. The company today was formed ten years after Phillips merged with Conoco to form ConocoPhillips. The merged company spun off its refining, chemical, and retail assets – known in the oil industry as downstream operations – into a new company bearing the Phillips 66 name. It began trading on the New York Stock Exchange on May 1, 2012, under the ticker PSX.",
+  "desc": "American multinational energy company",
+  "url": "https://en.wikipedia.org/wiki/Phillips_66"
+ },
+ "PTC": {
+  "summary": "PTC Inc. is an American computer software and services company founded in 1985 and headquartered in Boston, Massachusetts. The company was a pioneer in parametric, associative feature-based, solid computer-aided design (CAD) modeling software in 1988, including an Internet-based product for Product Lifecycle Management (PLM) in 1998. PTC markets products and services and an Internet of Things (IoT) and augmented reality (AR) platform for partners and developers.",
+  "desc": "American computer software company",
+  "url": "https://en.wikipedia.org/wiki/PTC_Inc."
+ },
+ "PWR": {
+  "summary": "Quanta Services is a U.S. corporation that provides infrastructure services for the electric power, pipeline, industrial and communications industries. The company has grown organically since its founding, but it has also acquired over 200 companies in the electrical contracting and other construction industries. In the 2020s, it has been involved in the construction of data centers as a consequence of the rise of artificial intelligence and its need for electrical power.",
+  "desc": "American infrastructure services corporation",
+  "url": "https://en.wikipedia.org/wiki/Quanta_Services"
+ },
+ "PYPL": {
+  "summary": "PayPal Holdings, Inc. is an American multinational financial technology company operating an online payments system in the majority of countries that support online money transfers; it serves as an electronic alternative to traditional paper methods such as checks and money orders. The company operates as a payment processor for online vendors, auction sites and many other commercial and company users, which involve a fee.",
+  "desc": "American multinational financial technology company",
+  "url": "https://en.wikipedia.org/wiki/PayPal"
+ },
+ "Q": {
+  "summary": "Qnity Electronics, Inc. is a major provider of materials for the semiconductor manufacturing and electronics industries headquartered in Wilmington, Delaware. The company's Semiconductor Technologies segment produces products for chemical-mechanical polishing, photolithography, sealing applications, and OLED displays. Its Interconnect Solutions segment provides products for signal integrity, including semiconductor coatings, thermal and electromagnetic shielding, and laminate materials. Kapton is a brand of the company.",
+  "desc": "American provider of materials for the semiconductor and electronics industries",
+  "url": "https://en.wikipedia.org/wiki/Qnity_Electronics"
+ },
+ "QCOM": {
+  "summary": "Qualcomm Incorporated is an American multinational technology corporation headquartered in San Diego, California. The company develops and designs technologies for global communications and computing, including next-generation mobile networks, smart devices, and semiconductors — such as mobile processors and artificial intelligence chips. The company holds essential patents for global mobile communication standards including 5G, 4G, CDMA2000, TD-SCDMA and WCDMA.",
+  "desc": "American semiconductor company",
+  "url": "https://en.wikipedia.org/wiki/Qualcomm"
+ },
+ "RCL": {
+  "summary": "Royal Caribbean Group, formerly known as Royal Caribbean Cruises Ltd., is a cruise holding company headquartered in Miami, Florida, United States and incorporated in Liberia. It is the world's second-largest cruise line operator, after Carnival Corporation & plc. As of September 2025, Royal Caribbean Group fully owns three cruise lines: Royal Caribbean International, Celebrity Cruises, and Silversea Cruises. It also holds a 50% stake in TUI Cruises, which operates Mein Schiff and Hapag-Lloyd Cruises, with the Group's global fleet consisting of 71 ships.",
+  "desc": "Cruise holding company headquartered in Miami, Florida",
+  "url": "https://en.wikipedia.org/wiki/Royal_Caribbean_Group"
+ },
+ "RDDT": {
+  "summary": "Reddit is an American social news website, news aggregator, forum and social media platform. Registered users submit content to the site such as links, text posts, images, and videos, which are then voted up or down by other members. Posts are organized by subject into user-created boards called \"subreddits\". Submissions with more upvotes appear towards the top of their subreddit and, if they receive enough upvotes, ultimately on the site's front page. Reddit administrators moderate the communities. Moderation is also conducted by subreddit-specific moderators, who are unpaid volunteers. It is operated by Reddit, Inc., based in San Francisco.",
+  "desc": "American social news and discussion site",
+  "url": "https://en.wikipedia.org/wiki/Reddit"
+ },
+ "REG": {
+  "summary": "Regency Centers Corporation is a real estate investment trust based in Jacksonville, Florida, and is one of the largest operators of shopping centers with grocery stores as anchor tenants. As of October 21, 2020, the company owned 415 properties comprising 56-million-square feet of space. Notable properties owned by the company include Serramonte Center and a 30% interest in Village District.",
+  "desc": "U.S. real estate company",
+  "url": "https://en.wikipedia.org/wiki/Regency_Centers"
+ },
+ "REGN": {
+  "summary": "Regeneron Pharmaceuticals, Inc. is an American biotechnology company headquartered in Westchester County, New York. The company was founded in 1988. Originally focused on neurotrophic factors and their regenerative capabilities, giving rise to its present name; the company has since expanded operations into the study of both cytokine and tyrosine kinase receptors, which gave rise to their first product, which is a VEGF-trap.",
+  "desc": "American biotechnology company",
+  "url": "https://en.wikipedia.org/wiki/Regeneron_Pharmaceuticals"
+ },
+ "RF": {
+  "summary": "Regions Financial Corporation is an American bank holding company headquartered in the Regions Center in Birmingham, Alabama. The company provides retail and commercial banking, trust, stock brokerage, and mortgage services. Its banking subsidiary, Regions Bank, operates about 2,000 automated teller machines and 1,300 branches in 15 states in the Southern and Midwestern United States.",
+  "desc": "Financial services company based in Birmingham, Alabama",
+  "url": "https://en.wikipedia.org/wiki/Regions_Financial_Corporation"
+ },
+ "RJF": {
+  "summary": "Raymond James Financial, Inc. is an American multinational independent investment bank and financial services company providing financial services to individuals, corporations, and municipalities through its subsidiary companies that engage primarily in investment and financial planning, in addition to investment banking and asset management. The company is headquartered in St. Petersburg, Florida.",
+  "desc": "American multinational independent investment bank and financial services company",
+  "url": "https://en.wikipedia.org/wiki/Raymond_James_Financial"
+ },
+ "RL": {
+  "summary": "Ralph Lauren Corporation is a publicly traded American fashion and lifestyle brand founded in 1967 by American businessman Ralph Lauren in New York City. The company markets products in apparel, home, accessories, and fragrances, and is most known for its flagship brand, Polo Ralph Lauren. The company's brands include mid-range, sub-premium, and premium labels up to its highest priced luxury Ralph Lauren Purple Label apparel.",
+  "desc": "American fashion company",
+  "url": "https://en.wikipedia.org/wiki/Ralph_Lauren_Corporation"
+ },
+ "RMD": {
+  "summary": "Resmed Inc. is a medical equipment company based in San Diego, California, and founded in Australia. It primarily provides cloud-connectable medical devices for the treatment of sleep apnea, chronic obstructive pulmonary disease (COPD), and other respiratory conditions. Resmed produced hundreds of thousands of ventilators and bilevel devices to help treat the respiratory symptoms of patients with COVID-19. Resmed also provides software to out-of-hospital care agencies to streamline transitions of care into and between these care settings for seniors and their care providers.",
+  "desc": "Medical equipment company",
+  "url": "https://en.wikipedia.org/wiki/ResMed"
+ },
+ "ROK": {
+  "summary": "Rockwell Automation, Inc. is an American provider of industrial automation and digital transformation technologies headquartered in Milwaukee, Wisconsin. Its brands include Allen-Bradley, FactoryTalk software and LifecycleIQ Services. Rockwell Automation employs approximately 27,000 people and has customers in more than 100 countries worldwide.",
+  "desc": "American industrial automation provider",
+  "url": "https://en.wikipedia.org/wiki/Rockwell_Automation"
+ },
+ "ROL": {
+  "summary": "Rollins, Inc. is a North American pest control company serving residential and commercial clients. Operating globally through its wholly owned subsidiaries, the company provides pest control services and protection against termite damage, rodents and insects to over 2.8 million customers in North America, South America, Europe, Asia, Africa, and Australia, with approximately 22,000 employees from more than 850 locations.",
+  "desc": "American pest control conglomerate",
+  "url": "https://en.wikipedia.org/wiki/Rollins%2C_Inc."
+ },
+ "ROP": {
+  "summary": "Roper Technologies, Inc. is a holding company that owns companies in the technology sector.",
+  "desc": "American diversified industrial company",
+  "url": "https://en.wikipedia.org/wiki/Roper_Technologies"
+ },
+ "ROST": {
+  "summary": "Ross Stores, Inc., operating under the brand name Ross Dress for Less, is an American chain of discount department stores headquartered in Dublin, California. It is the 2nd largest off-price retailer in the U.S.; as of July 2024, Ross operates 1,795 stores in 43 U.S. states, Washington, D.C. Puerto Rico and Guam, covering much of the country, but with no presence in Alaska. The company also operates DD's Discounts, a discount department store chain with over 353 locations across the United States, most of which are located in Sun Belt states.",
+  "desc": "American discount department store chain",
+  "url": "https://en.wikipedia.org/wiki/Ross_Stores"
+ },
+ "RSG": {
+  "summary": "Republic Services, Inc. is a American waste disposal company whose services include non-hazardous solid waste collection, waste transfer, waste disposal, recycling, and energy services. It is the second largest provider of waste disposal in the United States after Waste Management. Its operations primarily consist of providing collection, transfer, and disposal of non-hazardous solid waste, recovering and recycling of certain materials, and energy services. The company is 35.1% owned by Bill Gates's Cascade Investment.",
+  "desc": "American waste disposal corporation",
+  "url": "https://en.wikipedia.org/wiki/Republic_Services"
+ },
+ "RTX": {
+  "summary": "RTX Corporation, formerly Raytheon Technologies Corporation, is an American multinational aerospace and defense conglomerate headquartered in Arlington, Virginia. It is one of the largest aerospace and defense manufacturers in the world by revenue and market capitalization, as well as one of the largest providers of intelligence services. In 2023, the company's rank in the Forbes Global 2000 was 79. RTX manufactures aircraft engines, avionics, aerostructures, cybersecurity solutions, guided missiles, air defense systems, satellites, and drones. The company is a large military contractor, getting much of its revenue from the U.S. government.",
+  "desc": "American multinational aerospace and defense conglomerate",
+  "url": "https://en.wikipedia.org/wiki/RTX_Corporation"
+ },
+ "RVTY": {
+  "summary": "Revvity, Inc. is a multinational company headquartered in Waltham, Massachusetts, USA, in the life sciences and diagnostics business that is focused on selling to the pharmaceutical and biotechnology industries, especially in relation to approaches making use of new cell therapy or gene therapy developments. Its origins lie with the long-existing company PerkinElmer, which has been in a variety of business lines.",
+  "desc": "American biotechnology company",
+  "url": "https://en.wikipedia.org/wiki/Revvity"
+ },
+ "SBAC": {
+  "summary": "SBA Communications Corporation is a real estate investment trust which owns and operates wireless infrastructure in the United States, Canada, Central America, South America, and South Africa. It was founded in 1989 as Steven Bernstein and Associates by Steven Bernstein.",
+  "desc": "American communications company",
+  "url": "https://en.wikipedia.org/wiki/SBA_Communications"
+ },
+ "SBUX": {
+  "summary": "Starbucks Corporation is an American multinational chain of coffeehouses and roastery reserves headquartered in Seattle, Washington. It was founded in 1971 by Jerry Baldwin, Zev Siegl, and Gordon Bowker at Seattle's Pike Place Market initially as a coffee bean wholesaler. Starbucks was converted into a coffee shop serving espresso-based drinks under the ownership of Howard Schultz, who was chief executive officer from 1986 to 2000 and led the aggressive expansion of the franchise across the West Coast of the United States.",
+  "desc": "American multinational coffeehouse chain",
+  "url": "https://en.wikipedia.org/wiki/Starbucks"
+ },
+ "SCHW": {
+  "summary": "The Charles Schwab Corporation is an American multinational financial services company. It offers banking, commercial banking, investing, and related services including consulting, and wealth management advisory services to both retail and institutional clients. One of the largest banks in the United States by assets, as of December 31, 2024, it had $10.10 trillion in client assets, 36.5 million active brokerage accounts, 5.4 million workplace retirement plan participant accounts, and 2.0 million banking accounts. It also offers a donor advised fund for clients seeking to donate securities. It was founded in San Francisco, California, and is headquartered in Westlake, Texas. It has over 380 branches, primarily in financial centers in the United States and the United Kingdom.",
+  "desc": "American financial services company",
+  "url": "https://en.wikipedia.org/wiki/Charles_Schwab_Corporation"
+ },
+ "SHW": {
+  "summary": "Sherwin-Williams is an American paints and coatings company based in Cleveland, Ohio. It is primarily engaged in the manufacture, distribution, and sale of paints, coatings, floor coverings, and related products with operations in over 120 countries. It is the largest coatings company in the world by revenue.",
+  "desc": "American paint and coating company",
+  "url": "https://en.wikipedia.org/wiki/Sherwin-Williams"
+ },
+ "SJM": {
+  "summary": "The J.M. Smucker Company, also known as Smucker's, is an American manufacturer of food and beverage products. Headquartered in Orrville, Ohio, the company was founded in 1897 as a maker of apple butter. J.M. Smucker currently has three major business units: consumer foods, pet foods, and coffee. Its flagship brand, Smucker's, produces fruit preserves, peanut butter, syrups, frozen crustless sandwiches, and ice cream toppings.",
+  "desc": "American food and beverage manufacturer",
+  "url": "https://en.wikipedia.org/wiki/The_J.M._Smucker_Company"
+ },
+ "SKYD": {
+  "summary": "Skydance Corporation is an American multinational mass media and entertainment conglomerate headquartered at One Astor Plaza in Times Square, Midtown Manhattan, with primary creative centers at the Paramount lot in Hollywood and the Warner Bros. lot in Burbank. It was formed through the merger of Skydance Media and Paramount Global on August 7, 2025, as Paramount Skydance Corporation. Following its acquisition of Warner Bros. Discovery on October 6, 2026, it adopted its current name.",
+  "desc": "American mass media conglomerate",
+  "url": "https://en.wikipedia.org/wiki/Skydance"
  }
 }

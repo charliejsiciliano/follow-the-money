@@ -35,7 +35,7 @@ DATA = ROOT / "data"
 COS = DATA / "companies"
 RAW = ROOT / "cache" / "raw"
 MIN_FY = 2009
-PARSER_VERSION = 6
+PARSER_VERSION = 7
 # Companies whose current SEC registrant was created by a reorganization. Earlier 10-Ks were filed
 # under the predecessor's CIK. The name check guards against a wrong CIK.
 PREDECESSORS = {
@@ -394,6 +394,8 @@ def pick_reports(fs_bytes):
         out["IS"] = pure_is or comp_is
     out["_stm"] = [r for r in stm if r["fn"] and not re.search(r"parenthetical|\(details|\(tables|\(policies", r["sn"], re.I)]
     withfn = [r for r in reps if r["fn"]]
+    # some filings file a statement under the wrong menu category, so the content check looks at the first reports of any category
+    out["_any"] = [r for r in sorted(withfn, key=lambda r: r["pos"])[:14] if not re.search(r"parenthetical|\(details|\(tables|\(policies", r["sn"], re.I)]
     cover = [r for r in withfn if re.search(r"cover|document and entity", r["sn"], re.I)]
     if cover:
         out["COVER"] = cover[0]
@@ -465,8 +467,12 @@ def fetch_filing(http, cik, f):
         if k in raw["st"] and not (k == "IS" and comp_only(raw["names"]["IS"]) and not has_concepts("IS", raw["st"]["IS"])):
             continue
         tries = 0
-        for r in reps.get("_stm", []):
-            if r["fn"] in used or tries >= 4 or re.search(r"equity|stockholders|shareholders|parenthetical|cover|audit", r["sn"], re.I):
+        seen = set()
+        for r in reps.get("_stm", []) + reps.get("_any", []):
+            if r["fn"] in seen:
+                continue
+            seen.add(r["fn"])
+            if r["fn"] in used or tries >= 5 or re.search(r"equity|stockholders|shareholders|parenthetical|cover|audit", r["sn"], re.I):
                 continue
             tries += 1
             p = get(r)

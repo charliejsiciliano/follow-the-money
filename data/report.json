@@ -57,7 +57,7 @@
   "bs": "unclassified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "MET": {
   "status": "ok",
@@ -77,7 +77,7 @@
   "bs": "unclassified",
   "lines": 46,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "XOM": {
   "status": "ok",
@@ -3836,7 +3836,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  },
  "PEP": {
   "status": "ok",
@@ -3846,7 +3846,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "PFE": {
   "status": "ok",
@@ -3856,7 +3856,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.5
  },
  "PFG": {
   "status": "ok",
@@ -3866,7 +3866,7 @@
   "bs": "unclassified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.6
  },
  "PH": {
   "status": "ok",
@@ -3876,7 +3876,7 @@
   "bs": "classified",
   "lines": 84,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "PHM": {
   "status": "ok",
@@ -3886,7 +3886,7 @@
   "bs": "unclassified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "PKG": {
   "status": "ok",
@@ -3896,7 +3896,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "PLTR": {
   "status": "ok",
@@ -3906,7 +3906,7 @@
   "bs": "classified",
   "lines": 37,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "PM": {
   "status": "ok",
@@ -3916,7 +3916,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "PNC": {
   "status": "ok",
@@ -3926,7 +3926,7 @@
   "bs": "unclassified",
   "lines": 62,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.5
  },
  "PNR": {
   "status": "ok",
@@ -3936,7 +3936,7 @@
   "bs": "classified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "PNW": {
   "status": "ok",
@@ -3946,7 +3946,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "PODD": {
   "status": "ok",
@@ -3956,7 +3956,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "PPG": {
   "status": "ok",
@@ -3966,7 +3966,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.5
  },
  "PPL": {
   "status": "ok",
@@ -3976,7 +3976,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "PRU": {
   "status": "ok",
@@ -3993,7 +3993,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.0
+  "secs": 0.5
  },
  "PSA": {
   "status": "ok",
@@ -4003,7 +4003,7 @@
   "bs": "unclassified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "PSX": {
   "status": "ok",
@@ -4013,7 +4013,7 @@
   "bs": "classified",
   "lines": 56,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "PTC": {
   "status": "ok",
@@ -4023,7 +4023,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "PWR": {
   "status": "ok",
@@ -4040,7 +4040,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.0
+  "secs": 0.5
  },
  "PYPL": {
   "status": "ok",
@@ -4050,7 +4050,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  },
  "Q": {
   "status": "ok",
@@ -4060,7 +4060,7 @@
   "bs": "classified",
   "lines": 10,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  },
  "QCOM": {
   "status": "ok",
@@ -4070,7 +4070,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.6
  },
  "RCL": {
   "status": "ok",
@@ -4080,7 +4080,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "RDDT": {
   "status": "ok",
@@ -4090,7 +4090,7 @@
   "bs": "classified",
   "lines": 18,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  },
  "REG": {
   "status": "ok",
@@ -4100,7 +4100,7 @@
   "bs": "unclassified",
   "lines": 44,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "REGN": {
   "status": "ok",
@@ -4110,7 +4110,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.5
  },
  "RF": {
   "status": "ok",
@@ -4120,7 +4120,7 @@
   "bs": "unclassified",
   "lines": 64,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "RJF": {
   "status": "ok",
@@ -4130,7 +4130,7 @@
   "bs": "unclassified",
   "lines": 53,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  },
  "RL": {
   "status": "ok",
@@ -4140,7 +4140,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "RMD": {
   "status": "ok",
@@ -4150,7 +4150,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "ROK": {
   "status": "ok",
@@ -4160,7 +4160,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "ROL": {
   "status": "ok",
@@ -4170,7 +4170,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "ROP": {
   "status": "ok",
@@ -4180,7 +4180,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "ROST": {
   "status": "ok",
@@ -4197,7 +4197,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.0
+  "secs": 0.2
  },
  "RSG": {
   "status": "ok",
@@ -4207,7 +4207,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "RTX": {
   "status": "ok",
@@ -4224,7 +4224,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.0
+  "secs": 0.4
  },
  "RVTY": {
   "status": "ok",
@@ -4238,7 +4238,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.0
+  "secs": 0.4
  },
  "SBAC": {
   "status": "ok",

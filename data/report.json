@@ -160,10 +160,10 @@
   "secs": 0.4
  },
  "_last_run": {
-  "when": "2026-11-29 03:22 UTC",
+  "when": "2026-12-02 08:07 UTC",
   "companies": 500,
-  "requests": 0,
-  "minutes": 0.2,
+  "requests": 1259,
+  "minutes": 3.9,
   "blocked": false,
   "incomplete": false
  },
@@ -5105,7 +5105,7 @@
   "bs": "classified",
   "lines": 70,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  },
  "WDC": {
   "status": "ok",
@@ -5115,7 +5115,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "WEC": {
   "status": "ok",
@@ -5125,7 +5125,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "WELL": {
   "status": "ok",
@@ -5142,7 +5142,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 0.0
+  "secs": 0.3
  },
  "WFC": {
   "status": "ok",
@@ -5152,7 +5152,7 @@
   "bs": "unclassified",
   "lines": 59,
   "flagged": {},
-  "secs": 0.0
+  "secs": 1.3
  },
  "WM": {
   "status": "ok",
@@ -5162,7 +5162,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "WMB": {
   "status": "ok",
@@ -5172,7 +5172,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "WRB": {
   "status": "ok",
@@ -5182,7 +5182,7 @@
   "bs": "unclassified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  },
  "WSM": {
   "status": "ok",
@@ -5192,7 +5192,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "WST": {
   "status": "ok",
@@ -5202,7 +5202,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "WTW": {
   "status": "ok",
@@ -5212,7 +5212,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  },
  "WY": {
   "status": "ok",
@@ -5222,7 +5222,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.5
  },
  "WYNN": {
   "status": "ok",
@@ -5232,7 +5232,7 @@
   "bs": "classified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  },
  "XEL": {
   "status": "ok",
@@ -5242,7 +5242,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "XYL": {
   "status": "ok",
@@ -5252,7 +5252,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "XYZ": {
   "status": "ok",
@@ -5262,7 +5262,7 @@
   "bs": "classified",
   "lines": 52,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "YUM": {
   "status": "ok",
@@ -5272,7 +5272,7 @@
   "bs": "classified",
   "lines": 55,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.6
  },
  "ZBH": {
   "status": "ok",
@@ -5282,7 +5282,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "ZBRA": {
   "status": "ok",
@@ -5292,7 +5292,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "ZTS": {
   "status": "ok",
@@ -5302,6 +5302,6 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  }
 }

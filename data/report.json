@@ -97,7 +97,7 @@
   "bs": "classified",
   "lines": 70,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.3
  },
  "V": {
   "status": "ok",
@@ -1746,7 +1746,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  },
  "DVN": {
   "status": "ok",
@@ -1766,7 +1766,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.0
+  "secs": 0.4
  },
  "DXCM": {
   "status": "ok",
@@ -1776,7 +1776,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "EBAY": {
   "status": "ok",
@@ -1786,7 +1786,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "ECHO": {
   "status": "ok",
@@ -1796,7 +1796,7 @@
   "bs": "classified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "ECL": {
   "status": "ok",
@@ -1810,7 +1810,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 0.0
+  "secs": 0.3
  },
  "ED": {
   "status": "ok",
@@ -1820,7 +1820,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "EFX": {
   "status": "ok",
@@ -1830,7 +1830,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "EG": {
   "status": "ok",
@@ -1840,7 +1840,7 @@
   "bs": "unclassified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "EIX": {
   "status": "ok",
@@ -1850,7 +1850,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "EL": {
   "status": "ok",
@@ -1860,7 +1860,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "ELV": {
   "status": "ok",
@@ -1870,7 +1870,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "EME": {
   "status": "ok",
@@ -1880,7 +1880,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "EMR": {
   "status": "ok",
@@ -1890,7 +1890,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "EOG": {
   "status": "ok",
@@ -1900,7 +1900,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "EQIX": {
   "status": "ok",
@@ -1910,7 +1910,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "EQT": {
   "status": "ok",
@@ -1920,7 +1920,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  },
  "ERIE": {
   "status": "ok",
@@ -1930,7 +1930,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.6
  },
  "ES": {
   "status": "ok",
@@ -1940,7 +1940,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "ESS": {
   "status": "ok",
@@ -1950,7 +1950,7 @@
   "bs": "unclassified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "ETN": {
   "status": "ok",
@@ -1960,7 +1960,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.5
  },
  "ETR": {
   "status": "ok",
@@ -1970,7 +1970,7 @@
   "bs": "classified",
   "lines": 52,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.4
  },
  "EVRG": {
   "status": "ok",
@@ -1980,7 +1980,7 @@
   "bs": "classified",
   "lines": 42,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "EW": {
   "status": "ok",
@@ -1990,7 +1990,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "EXC": {
   "status": "ok",
@@ -2000,7 +2000,7 @@
   "bs": "classified",
   "lines": 53,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.4
  },
  "EXE": {
   "status": "ok",
@@ -2014,7 +2014,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.0
+  "secs": 0.3
  },
  "EXPD": {
   "status": "ok",
@@ -2024,7 +2024,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "EXPE": {
   "status": "ok",
@@ -2034,7 +2034,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "EXR": {
   "status": "ok",
@@ -2044,7 +2044,7 @@
   "bs": "unclassified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "F": {
   "status": "ok",
@@ -2054,7 +2054,7 @@
   "bs": "classified",
   "lines": 43,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "FANG": {
   "status": "ok",
@@ -2064,7 +2064,7 @@
   "bs": "classified",
   "lines": 70,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "FAST": {
   "status": "ok",
@@ -2074,7 +2074,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "FCX": {
   "status": "ok",
@@ -2088,7 +2088,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.0
+  "secs": 0.4
  },
  "FDS": {
   "status": "ok",
@@ -2098,7 +2098,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.3
  },
  "FDX": {
   "status": "ok",
@@ -2108,7 +2108,7 @@
   "bs": "classified",
   "lines": 86,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "FDXF": {
   "status": "ok",
@@ -2128,7 +2128,7 @@
   "bs": "classified",
   "lines": 72,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "FERG": {
   "status": "ok",
@@ -2138,7 +2138,7 @@
   "bs": "classified",
   "lines": 18,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "FFIV": {
   "status": "ok",
@@ -2148,7 +2148,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.4
  },
  "FICO": {
   "status": "ok",

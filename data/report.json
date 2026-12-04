@@ -67,7 +67,7 @@
   "bs": "unclassified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "PLD": {
   "status": "ok",
@@ -3015,7 +3015,7 @@
   "bs": "classified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "KR": {
   "status": "ok",
@@ -3025,7 +3025,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "L": {
   "status": "ok",
@@ -3049,7 +3049,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.2
+  "secs": 0.4
  },
  "LEN": {
   "status": "ok",
@@ -3059,7 +3059,7 @@
   "bs": "unclassified",
   "lines": 12,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "LH": {
   "status": "ok",
@@ -3069,7 +3069,7 @@
   "bs": "classified",
   "lines": 59,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "LHX": {
   "status": "ok",
@@ -3099,7 +3099,7 @@
   "bs": "classified",
   "lines": 38,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.1
  },
  "LITE": {
   "status": "ok",
@@ -3129,7 +3129,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "LNT": {
   "status": "ok",
@@ -3139,7 +3139,7 @@
   "bs": "classified",
   "lines": 71,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.7
  },
  "LOW": {
   "status": "ok",
@@ -3149,7 +3149,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "LRCX": {
   "status": "ok",
@@ -3159,7 +3159,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "LULU": {
   "status": "ok",
@@ -3179,7 +3179,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "LVS": {
   "status": "ok",
@@ -3189,7 +3189,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "LYB": {
   "status": "ok",
@@ -3213,7 +3213,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "MA": {
   "status": "ok",
@@ -3223,7 +3223,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "MAA": {
   "status": "ok",
@@ -3247,7 +3247,7 @@
   "bs": "classified",
   "lines": 67,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "MAS": {
   "status": "ok",
@@ -3257,7 +3257,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "MCHP": {
   "status": "ok",
@@ -3277,7 +3277,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "MCO": {
   "status": "ok",
@@ -3287,7 +3287,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "MDLZ": {
   "status": "ok",
@@ -3317,7 +3317,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "MKC": {
   "status": "ok",
@@ -3347,7 +3347,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.7
  },
  "MNST": {
   "status": "ok",
@@ -3357,7 +3357,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "MO": {
   "status": "ok",
@@ -3377,7 +3377,7 @@
   "bs": "classified",
   "lines": 72,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "MPC": {
   "status": "ok",
@@ -3387,7 +3387,7 @@
   "bs": "classified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "MPWR": {
   "status": "ok",
@@ -3407,7 +3407,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "MRNA": {
   "status": "ok",

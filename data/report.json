@@ -160,10 +160,10 @@
   "secs": 0.5
  },
  "_last_run": {
-  "when": "2026-12-02 08:07 UTC",
+  "when": "2026-12-04 19:16 UTC",
   "companies": 500,
-  "requests": 1259,
-  "minutes": 3.9,
+  "requests": 1264,
+  "minutes": 4.2,
   "blocked": false,
   "incomplete": false
  },
@@ -5115,7 +5115,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 1.0
  },
  "WEC": {
   "status": "ok",
@@ -5125,7 +5125,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "WELL": {
   "status": "ok",
@@ -5172,7 +5172,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "WRB": {
   "status": "ok",
@@ -5182,7 +5182,7 @@
   "bs": "unclassified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "WSM": {
   "status": "ok",
@@ -5192,7 +5192,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "WST": {
   "status": "ok",
@@ -5212,7 +5212,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "WY": {
   "status": "ok",
@@ -5222,7 +5222,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "WYNN": {
   "status": "ok",
@@ -5232,7 +5232,7 @@
   "bs": "classified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.8
  },
  "XEL": {
   "status": "ok",
@@ -5242,7 +5242,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "XYL": {
   "status": "ok",
@@ -5262,7 +5262,7 @@
   "bs": "classified",
   "lines": 52,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "YUM": {
   "status": "ok",
@@ -5272,7 +5272,7 @@
   "bs": "classified",
   "lines": 55,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.3
  },
  "ZBH": {
   "status": "ok",
@@ -5292,7 +5292,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "ZTS": {
   "status": "ok",
@@ -5302,6 +5302,6 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  }
 }

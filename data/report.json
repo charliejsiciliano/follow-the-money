@@ -3417,7 +3417,7 @@
   "bs": "classified",
   "lines": 48,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "MRSH": {
   "status": "ok",
@@ -3437,7 +3437,7 @@
   "bs": "classified",
   "lines": 84,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "MS": {
   "status": "ok",
@@ -3447,7 +3447,7 @@
   "bs": "unclassified",
   "lines": 65,
   "flagged": {},
-  "secs": 7.9
+  "secs": 8.8
  },
  "MSCI": {
   "status": "ok",
@@ -3457,7 +3457,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "MSI": {
   "status": "ok",
@@ -3477,7 +3477,7 @@
   "bs": "unclassified",
   "lines": 62,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "MTD": {
   "status": "ok",
@@ -3487,7 +3487,7 @@
   "bs": "classified",
   "lines": 70,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "MU": {
   "status": "ok",
@@ -3497,7 +3497,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "NCLH": {
   "status": "ok",
@@ -3507,7 +3507,7 @@
   "bs": "classified",
   "lines": 70,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "NDAQ": {
   "status": "ok",
@@ -3517,7 +3517,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "NDSN": {
   "status": "ok",
@@ -3527,7 +3527,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "NEE": {
   "status": "ok",
@@ -3537,7 +3537,7 @@
   "bs": "classified",
   "lines": 55,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "NEM": {
   "status": "ok",
@@ -3557,7 +3557,7 @@
   "bs": "classified",
   "lines": 36,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "NOC": {
   "status": "ok",
@@ -3608,7 +3608,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "NTAP": {
   "status": "ok",
@@ -3628,7 +3628,7 @@
   "bs": "unclassified",
   "lines": 54,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "NUE": {
   "status": "ok",
@@ -3652,7 +3652,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.5
+  "secs": 0.2
  },
  "NWSA": {
   "status": "ok",
@@ -3676,7 +3676,7 @@
   "bs": "classified",
   "lines": 40,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "O": {
   "status": "ok",
@@ -3686,7 +3686,7 @@
   "bs": "unclassified",
   "lines": 63,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "ODFL": {
   "status": "ok",
@@ -3726,7 +3726,7 @@
   "bs": "classified",
   "lines": 67,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "ON": {
   "status": "ok",
@@ -3736,7 +3736,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "ORCL": {
   "status": "ok",
@@ -3786,7 +3786,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "PANW": {
   "status": "ok",
@@ -3816,7 +3816,7 @@
   "bs": "unclassified",
   "lines": 32,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "PCG": {
   "status": "ok",

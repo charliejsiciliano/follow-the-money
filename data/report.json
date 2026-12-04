@@ -17,7 +17,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "WMT": {
   "status": "ok",
@@ -27,7 +27,7 @@
   "bs": "classified",
   "lines": 84,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.6
  },
  "JPM": {
   "status": "ok",
@@ -37,7 +37,7 @@
   "bs": "unclassified",
   "lines": 64,
   "flagged": {},
-  "secs": 11.6
+  "secs": 11.5
  },
  "BAC": {
   "status": "ok",
@@ -87,7 +87,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.5
  },
  "DUK": {
   "status": "ok",
@@ -117,7 +117,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.9
  },
  "MSFT": {
   "status": "ok",
@@ -137,7 +137,7 @@
   "bs": "unclassified",
   "lines": 16,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "KO": {
   "status": "ok",
@@ -195,7 +195,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "JNJ": {
   "status": "ok",
@@ -205,7 +205,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "COST": {
   "status": "ok",
@@ -219,7 +219,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.3
+  "secs": 0.4
  },
  "NFLX": {
   "status": "ok",
@@ -229,7 +229,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.6
  },
  "DIS": {
   "status": "ok",
@@ -273,7 +273,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "A": {
   "status": "ok",
@@ -283,7 +283,7 @@
   "bs": "classified",
   "lines": 69,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "ABBV": {
   "status": "ok",
@@ -313,7 +313,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "ACGL": {
   "status": "ok",
@@ -333,7 +333,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "ADBE": {
   "status": "ok",
@@ -353,7 +353,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "ADM": {
   "status": "ok",
@@ -363,7 +363,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "ADP": {
   "status": "ok",
@@ -373,7 +373,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "ADSK": {
   "status": "ok",
@@ -383,7 +383,7 @@
   "bs": "classified",
   "lines": 84,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "AEE": {
   "status": "ok",
@@ -423,7 +423,7 @@
   "bs": "unclassified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "AIG": {
   "status": "ok",
@@ -433,7 +433,7 @@
   "bs": "unclassified",
   "lines": 67,
   "flagged": {},
-  "secs": 0.9
+  "secs": 0.7
  },
  "AIZ": {
   "status": "ok",
@@ -443,7 +443,7 @@
   "bs": "unclassified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "AJG": {
   "status": "ok",
@@ -463,7 +463,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "ALB": {
   "status": "ok",

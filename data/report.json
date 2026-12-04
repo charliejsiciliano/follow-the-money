@@ -157,7 +157,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "_last_run": {
   "when": "2026-12-02 08:07 UTC",
@@ -4670,7 +4670,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "TRGP": {
   "status": "ok",
@@ -4690,7 +4690,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "TROW": {
   "status": "ok",
@@ -4710,7 +4710,7 @@
   "bs": "unclassified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "TSCO": {
   "status": "ok",
@@ -4730,7 +4730,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "TT": {
   "status": "ok",
@@ -4740,7 +4740,7 @@
   "bs": "classified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.6
  },
  "TTWO": {
   "status": "ok",
@@ -4760,7 +4760,7 @@
   "bs": "classified",
   "lines": 58,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "TXN": {
   "status": "ok",
@@ -4770,7 +4770,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "TXT": {
   "status": "ok",
@@ -4780,7 +4780,7 @@
   "bs": "unclassified",
   "lines": 41,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "TYL": {
   "status": "ok",
@@ -4800,7 +4800,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "UBER": {
   "status": "ok",
@@ -4820,7 +4820,7 @@
   "bs": "unclassified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "UHS": {
   "status": "ok",
@@ -4830,7 +4830,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "ULTA": {
   "status": "ok",
@@ -4840,7 +4840,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.1
  },
  "UNP": {
   "status": "ok",
@@ -4850,7 +4850,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "UPS": {
   "status": "ok",
@@ -4880,7 +4880,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.3
+  "secs": 0.2
  },
  "USB": {
   "status": "ok",
@@ -4890,7 +4890,7 @@
   "bs": "unclassified",
   "lines": 58,
   "flagged": {},
-  "secs": 0.5
+  "secs": 1.6
  },
  "VEEV": {
   "status": "ok",
@@ -4900,7 +4900,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "VICI": {
   "status": "ok",
@@ -4947,7 +4947,7 @@
   "bs": "classified",
   "lines": 69,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "VMRK": {
   "status": "ok",
@@ -5007,7 +5007,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.2
+  "secs": 0.0
  },
  "VRTX": {
   "status": "ok",
@@ -5017,7 +5017,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.6
  },
  "VST": {
   "status": "ok",
@@ -5045,7 +5045,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 0.3
+  "secs": 1.7
  },
  "VTRS": {
   "status": "ok",
@@ -5055,7 +5055,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "VYLR": {
   "status": "ok",
@@ -5075,7 +5075,7 @@
   "bs": "classified",
   "lines": 69,
   "flagged": {},
-  "secs": 0.7
+  "secs": 1.0
  },
  "WAB": {
   "status": "ok",
@@ -5085,7 +5085,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "WAT": {
   "status": "ok",

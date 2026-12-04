@@ -1341,7 +1341,7 @@
   "bs": "classified",
   "lines": 33,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "COO": {
   "status": "ok",
@@ -1351,7 +1351,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "COP": {
   "status": "ok",
@@ -1361,7 +1361,7 @@
   "bs": "classified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "COR": {
   "status": "ok",
@@ -1371,7 +1371,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "CPAY": {
   "status": "ok",
@@ -1391,7 +1391,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.0
  },
  "CPT": {
   "status": "ok",
@@ -1401,7 +1401,7 @@
   "bs": "unclassified",
   "lines": 62,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.5
  },
  "CRH": {
   "status": "ok",
@@ -1431,7 +1431,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.6
  },
  "CRWD": {
   "status": "ok",
@@ -1441,7 +1441,7 @@
   "bs": "classified",
   "lines": 43,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "CSCO": {
   "status": "ok",
@@ -1451,7 +1451,7 @@
   "bs": "classified",
   "lines": 86,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "CSGP": {
   "status": "ok",
@@ -1461,7 +1461,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.6
  },
  "CSX": {
   "status": "ok",
@@ -1471,7 +1471,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "CTAS": {
   "status": "ok",
@@ -1491,7 +1491,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.5
  },
  "CVNA": {
   "status": "ok",
@@ -1578,7 +1578,7 @@
   "bs": "classified",
   "lines": 43,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "DE": {
   "status": "ok",
@@ -1598,7 +1598,7 @@
   "bs": "classified",
   "lines": 84,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "DELL": {
   "status": "ok",
@@ -1608,7 +1608,7 @@
   "bs": "classified",
   "lines": 52,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "DG": {
   "status": "ok",
@@ -1618,7 +1618,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "DGX": {
   "status": "ok",
@@ -1628,7 +1628,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "DHI": {
   "status": "ok",
@@ -1648,7 +1648,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "DLR": {
   "status": "ok",
@@ -1658,7 +1658,7 @@
   "bs": "unclassified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "DLTR": {
   "status": "ok",
@@ -1668,7 +1668,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "DOC": {
   "status": "ok",
@@ -1712,7 +1712,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "DRI": {
   "status": "ok",
@@ -1736,7 +1736,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "DVA": {
   "status": "ok",

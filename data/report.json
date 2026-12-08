@@ -2571,12 +2571,12 @@
  "HRL": {
   "status": "ok",
   "years": 18,
-  "fetched": 1,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 86,
   "flagged": {},
-  "secs": 1.1
+  "secs": 0.3
  },
  "HSIC": {
   "status": "ok",
@@ -2586,7 +2586,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "HST": {
   "status": "ok",
@@ -2596,7 +2596,7 @@
   "bs": "unclassified",
   "lines": 70,
   "flagged": {},
-  "secs": 0.9
+  "secs": 0.4
  },
  "HSY": {
   "status": "ok",
@@ -2606,7 +2606,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "HUBB": {
   "status": "ok",
@@ -2616,7 +2616,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "HUM": {
   "status": "ok",
@@ -2636,7 +2636,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "IBKR": {
   "status": "ok",
@@ -2646,7 +2646,7 @@
   "bs": "unclassified",
   "lines": 64,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.2
  },
  "IBM": {
   "status": "ok",
@@ -2656,7 +2656,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "ICE": {
   "status": "ok",
@@ -2676,7 +2676,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "IEX": {
   "status": "ok",
@@ -2686,7 +2686,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "IFF": {
   "status": "ok",
@@ -2706,7 +2706,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "INCY": {
   "status": "ok",
@@ -2716,7 +2716,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "INTC": {
   "status": "ok",
@@ -2726,7 +2726,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.2
  },
  "INTU": {
   "status": "ok",
@@ -2746,7 +2746,7 @@
   "bs": "unclassified",
   "lines": 45,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  },
  "IP": {
   "status": "ok",
@@ -2766,7 +2766,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "IR": {
   "status": "ok",
@@ -2780,7 +2780,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.0
+  "secs": 0.1
  },
  "IRM": {
   "status": "ok",
@@ -2804,7 +2804,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "IT": {
   "status": "ok",
@@ -2814,7 +2814,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.9
+  "secs": 0.7
  },
  "ITW": {
   "status": "ok",
@@ -2834,7 +2834,7 @@
   "bs": "unclassified",
   "lines": 81,
   "flagged": {},
-  "secs": 1.2
+  "secs": 0.6
  },
  "J": {
   "status": "ok",
@@ -2854,7 +2854,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "JBL": {
   "status": "ok",
@@ -2864,7 +2864,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.6
  },
  "JCI": {
   "status": "ok",
@@ -2887,7 +2887,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.2
+  "secs": 0.4
  },
  "JKHY": {
   "status": "ok",
@@ -2917,7 +2917,7 @@
   "bs": "unclassified",
   "lines": 59,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "KEYS": {
   "status": "ok",
@@ -2927,7 +2927,7 @@
   "bs": "classified",
   "lines": 55,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "KHC": {
   "status": "ok",
@@ -2937,7 +2937,7 @@
   "bs": "classified",
   "lines": 54,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "KIM": {
   "status": "ok",
@@ -2947,7 +2947,7 @@
   "bs": "unclassified",
   "lines": 59,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "KKR": {
   "status": "ok",
@@ -2985,7 +2985,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.5
+  "secs": 0.3
  },
  "KLAC": {
   "status": "ok",
@@ -2995,7 +2995,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "KMB": {
   "status": "ok",
@@ -3005,7 +3005,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "KMI": {
   "status": "ok",

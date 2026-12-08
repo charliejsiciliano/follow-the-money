@@ -160,10 +160,10 @@
   "secs": 0.9
  },
  "_last_run": {
-  "when": "2026-12-04 19:16 UTC",
+  "when": "2026-12-08 22:02 UTC",
   "companies": 500,
-  "requests": 1264,
-  "minutes": 4.2,
+  "requests": 1298,
+  "minutes": 4.4,
   "blocked": false,
   "incomplete": false
  },
@@ -5105,7 +5105,7 @@
   "bs": "classified",
   "lines": 70,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "WDC": {
   "status": "ok",
@@ -5115,7 +5115,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 1.0
+  "secs": 0.7
  },
  "WEC": {
   "status": "ok",
@@ -5125,7 +5125,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "WELL": {
   "status": "ok",
@@ -5142,7 +5142,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 0.3
+  "secs": 0.4
  },
  "WFC": {
   "status": "ok",
@@ -5152,7 +5152,7 @@
   "bs": "unclassified",
   "lines": 59,
   "flagged": {},
-  "secs": 1.3
+  "secs": 1.5
  },
  "WM": {
   "status": "ok",
@@ -5162,7 +5162,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "WMB": {
   "status": "ok",
@@ -5192,7 +5192,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "WST": {
   "status": "ok",
@@ -5232,7 +5232,7 @@
   "bs": "classified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.8
+  "secs": 0.4
  },
  "XEL": {
   "status": "ok",
@@ -5242,7 +5242,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "XYL": {
   "status": "ok",
@@ -5262,7 +5262,7 @@
   "bs": "classified",
   "lines": 52,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "YUM": {
   "status": "ok",
@@ -5272,7 +5272,7 @@
   "bs": "classified",
   "lines": 55,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "ZBH": {
   "status": "ok",
@@ -5292,7 +5292,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "ZTS": {
   "status": "ok",
@@ -5302,7 +5302,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "RKT": {
   "status": "ok",

@@ -4248,7 +4248,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "SBUX": {
   "status": "ok",
@@ -4268,7 +4268,7 @@
   "bs": "unclassified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "SHW": {
   "status": "ok",
@@ -4278,7 +4278,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "SJM": {
   "status": "ok",
@@ -4288,7 +4288,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "SKYD": {
   "status": "ok",
@@ -4302,7 +4302,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.1
+  "secs": 0.2
  },
  "SLB": {
   "status": "ok",
@@ -4332,7 +4332,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "SNDK": {
   "status": "ok",
@@ -4352,7 +4352,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.5
  },
  "SO": {
   "status": "ok",
@@ -4372,7 +4372,7 @@
   "bs": "classified",
   "lines": 18,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.0
  },
  "SPG": {
   "status": "ok",
@@ -4382,7 +4382,7 @@
   "bs": "unclassified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "SPGI": {
   "status": "ok",
@@ -4402,7 +4402,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.2
+  "secs": 0.4
  },
  "SRE": {
   "status": "ok",
@@ -4412,7 +4412,7 @@
   "bs": "classified",
   "lines": 57,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "STE": {
   "status": "ok",
@@ -4432,7 +4432,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "STT": {
   "status": "ok",
@@ -4486,7 +4486,7 @@
   "bs": "classified",
   "lines": 56,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.7
  },
  "SWKS": {
   "status": "ok",
@@ -4526,7 +4526,7 @@
   "bs": "classified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "T": {
   "status": "ok",
@@ -4540,7 +4540,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.6
+  "secs": 0.9
  },
  "TDG": {
   "status": "ok",
@@ -4550,7 +4550,7 @@
   "bs": "classified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.2
  },
  "TDY": {
   "status": "ok",
@@ -4560,7 +4560,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "TECH": {
   "status": "ok",
@@ -4580,7 +4580,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "TER": {
   "status": "ok",
@@ -4590,7 +4590,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.6
  },
  "TFC": {
   "status": "ok",
@@ -4600,7 +4600,7 @@
   "bs": "unclassified",
   "lines": 62,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "TGT": {
   "status": "ok",
@@ -4630,7 +4630,7 @@
   "bs": "classified",
   "lines": 23,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.0
  },
  "TMO": {
   "status": "ok",
@@ -4660,7 +4660,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.7
  },
  "TPR": {
   "status": "ok",
@@ -5313,5 +5313,15 @@
   "lines": 30,
   "flagged": {},
   "secs": 6.0
+ },
+ "SN": {
+  "status": "ok",
+  "years": 3,
+  "fetched": 1,
+  "tpl": "std",
+  "bs": "classified",
+  "lines": 13,
+  "flagged": {},
+  "secs": 1.6
  }
 }

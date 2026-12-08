@@ -157,7 +157,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.9
  },
  "_last_run": {
   "when": "2026-12-04 19:16 UTC",
@@ -4670,7 +4670,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "TRGP": {
   "status": "ok",
@@ -4680,7 +4680,7 @@
   "bs": "classified",
   "lines": 59,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.6
  },
  "TRMB": {
   "status": "ok",
@@ -4690,7 +4690,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.2
  },
  "TROW": {
   "status": "ok",
@@ -4700,7 +4700,7 @@
   "bs": "unclassified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "TRV": {
   "status": "ok",
@@ -4720,7 +4720,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "TSN": {
   "status": "ok",
@@ -4730,7 +4730,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "TT": {
   "status": "ok",
@@ -4740,7 +4740,7 @@
   "bs": "classified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.3
  },
  "TTWO": {
   "status": "ok",
@@ -4750,7 +4750,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "TWLO": {
   "status": "ok",
@@ -4760,7 +4760,7 @@
   "bs": "classified",
   "lines": 58,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "TXN": {
   "status": "ok",
@@ -4770,7 +4770,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "TXT": {
   "status": "ok",
@@ -4780,7 +4780,7 @@
   "bs": "unclassified",
   "lines": 41,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "TYL": {
   "status": "ok",
@@ -4800,7 +4800,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.6
  },
  "UBER": {
   "status": "ok",
@@ -4850,7 +4850,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "UPS": {
   "status": "ok",
@@ -4860,7 +4860,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.6
  },
  "URI": {
   "status": "ok",
@@ -4880,7 +4880,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.2
+  "secs": 0.3
  },
  "USB": {
   "status": "ok",
@@ -4890,7 +4890,7 @@
   "bs": "unclassified",
   "lines": 58,
   "flagged": {},
-  "secs": 1.6
+  "secs": 1.0
  },
  "VEEV": {
   "status": "ok",
@@ -4900,7 +4900,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "VICI": {
   "status": "ok",
@@ -4917,7 +4917,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.2
+  "secs": 0.1
  },
  "VLO": {
   "status": "ok",
@@ -4927,7 +4927,7 @@
   "bs": "classified",
   "lines": 61,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "VLTO": {
   "status": "ok",
@@ -4937,7 +4937,7 @@
   "bs": "classified",
   "lines": 23,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.0
  },
  "VMC": {
   "status": "ok",
@@ -4983,7 +4983,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "VRSN": {
   "status": "ok",
@@ -4993,7 +4993,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "VRT": {
   "status": "ok",
@@ -5017,7 +5017,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "VST": {
   "status": "ok",
@@ -5045,7 +5045,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 1.7
+  "secs": 0.9
  },
  "VTRS": {
   "status": "ok",
@@ -5055,7 +5055,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.4
+  "secs": 1.0
  },
  "VYLR": {
   "status": "ok",
@@ -5075,7 +5075,7 @@
   "bs": "classified",
   "lines": 69,
   "flagged": {},
-  "secs": 1.0
+  "secs": 0.8
  },
  "WAB": {
   "status": "ok",
@@ -5085,7 +5085,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "WAT": {
   "status": "ok",
@@ -5095,7 +5095,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "WDAY": {
   "status": "ok",

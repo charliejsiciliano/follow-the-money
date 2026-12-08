@@ -493,7 +493,7 @@
   "bs": "unclassified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "ALLE": {
   "status": "ok",
@@ -503,7 +503,7 @@
   "bs": "classified",
   "lines": 59,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "AMAT": {
   "status": "ok",
@@ -513,7 +513,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "AMCR": {
   "status": "ok",
@@ -523,7 +523,7 @@
   "bs": "classified",
   "lines": 45,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.2
  },
  "AMD": {
   "status": "ok",
@@ -540,7 +540,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.4
+  "secs": 0.3
  },
  "AME": {
   "status": "ok",
@@ -550,7 +550,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.9
+  "secs": 0.5
  },
  "AMGN": {
   "status": "ok",
@@ -560,7 +560,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "AMP": {
   "status": "ok",
@@ -570,7 +570,7 @@
   "bs": "unclassified",
   "lines": 48,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.6
  },
  "AMT": {
   "status": "ok",
@@ -580,7 +580,7 @@
   "bs": "classified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "ANET": {
   "status": "ok",
@@ -590,7 +590,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "AON": {
   "status": "ok",
@@ -600,7 +600,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "AOS": {
   "status": "ok",
@@ -637,7 +637,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.3
+  "secs": 0.2
  },
  "APH": {
   "status": "ok",
@@ -647,7 +647,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "APO": {
   "status": "ok",
@@ -657,7 +657,7 @@
   "bs": "unclassified",
   "lines": 29,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.8
  },
  "APP": {
   "status": "ok",
@@ -696,7 +696,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.6
+  "secs": 0.4
  },
  "ARE": {
   "status": "ok",
@@ -706,7 +706,7 @@
   "bs": "unclassified",
   "lines": 62,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.6
  },
  "ARES": {
   "status": "ok",
@@ -746,7 +746,7 @@
   "bs": "classified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "AVY": {
   "status": "ok",
@@ -756,7 +756,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "AWK": {
   "status": "ok",
@@ -776,7 +776,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "AXP": {
   "status": "ok",
@@ -786,7 +786,7 @@
   "bs": "unclassified",
   "lines": 59,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "AZO": {
   "status": "ok",
@@ -796,7 +796,7 @@
   "bs": "classified",
   "lines": 86,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "BA": {
   "status": "ok",
@@ -806,7 +806,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.3
+  "secs": 1.0
  },
  "BALL": {
   "status": "ok",
@@ -826,7 +826,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "BBY": {
   "status": "ok",
@@ -840,7 +840,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.4
+  "secs": 0.3
  },
  "BDX": {
   "status": "ok",
@@ -850,7 +850,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "BE": {
   "status": "ok",
@@ -860,7 +860,7 @@
   "bs": "classified",
   "lines": 48,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "BEN": {
   "status": "ok",
@@ -890,7 +890,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.8
+  "secs": 0.5
  },
  "BIIB": {
   "status": "ok",
@@ -910,7 +910,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "BKR": {
   "status": "ok",
@@ -920,7 +920,7 @@
   "bs": "classified",
   "lines": 42,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "BLK": {
   "status": "ok",

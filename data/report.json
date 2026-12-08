@@ -930,7 +930,7 @@
   "bs": "unclassified",
   "lines": 66,
   "flagged": {},
-  "secs": 5.8
+  "secs": 4.5
  },
  "BMY": {
   "status": "ok",
@@ -940,7 +940,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "BNY": {
   "status": "ok",
@@ -950,7 +950,7 @@
   "bs": "unclassified",
   "lines": 44,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.6
  },
  "BR": {
   "status": "ok",
@@ -977,7 +977,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "BSX": {
   "status": "ok",
@@ -987,7 +987,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.6
  },
  "BX": {
   "status": "ok",
@@ -997,7 +997,7 @@
   "bs": "unclassified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "BXP": {
   "status": "ok",
@@ -1007,7 +1007,7 @@
   "bs": "unclassified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "C": {
   "status": "ok",
@@ -1017,7 +1017,7 @@
   "bs": "unclassified",
   "lines": 65,
   "flagged": {},
-  "secs": 7.9
+  "secs": 6.5
  },
  "CAH": {
   "status": "ok",
@@ -1037,7 +1037,7 @@
   "bs": "classified",
   "lines": 31,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "CASY": {
   "status": "ok",
@@ -1057,7 +1057,7 @@
   "bs": "classified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "CB": {
   "status": "ok",
@@ -1067,7 +1067,7 @@
   "bs": "unclassified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "CBOE": {
   "status": "ok",
@@ -1077,7 +1077,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "CBRE": {
   "status": "ok",
@@ -1111,7 +1111,7 @@
   "bs": "classified",
   "lines": 72,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "CDNS": {
   "status": "ok",
@@ -1121,7 +1121,7 @@
   "bs": "classified",
   "lines": 69,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "CDW": {
   "status": "ok",
@@ -1131,7 +1131,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "CEG": {
   "status": "ok",
@@ -1141,7 +1141,7 @@
   "bs": "classified",
   "lines": 28,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "CF": {
   "status": "ok",
@@ -1151,7 +1151,7 @@
   "bs": "classified",
   "lines": 72,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "CFG": {
   "status": "ok",
@@ -1161,7 +1161,7 @@
   "bs": "unclassified",
   "lines": 47,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.2
  },
  "CHD": {
   "status": "ok",
@@ -1171,7 +1171,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "CHRW": {
   "status": "ok",
@@ -1181,7 +1181,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.3
  },
  "CHTR": {
   "status": "ok",
@@ -1201,7 +1201,7 @@
   "bs": "classified",
   "lines": 84,
   "flagged": {},
-  "secs": 1.0
+  "secs": 0.8
  },
  "CIEN": {
   "status": "ok",
@@ -1211,7 +1211,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "CINF": {
   "status": "ok",
@@ -1221,7 +1221,7 @@
   "bs": "unclassified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "CL": {
   "status": "ok",
@@ -1231,7 +1231,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "CLX": {
   "status": "ok",
@@ -1241,7 +1241,7 @@
   "bs": "classified",
   "lines": 86,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "CMCSA": {
   "status": "ok",
@@ -1251,7 +1251,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "CME": {
   "status": "ok",
@@ -1261,7 +1261,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "CMG": {
   "status": "ok",
@@ -1291,7 +1291,7 @@
   "bs": "classified",
   "lines": 60,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "CNC": {
   "status": "ok",
@@ -1301,7 +1301,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "CNP": {
   "status": "ok",
@@ -1311,7 +1311,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "COF": {
   "status": "ok",
@@ -1321,7 +1321,7 @@
   "bs": "unclassified",
   "lines": 53,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "COHR": {
   "status": "ok",

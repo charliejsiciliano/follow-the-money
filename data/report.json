@@ -2168,7 +2168,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.2
  },
  "FISV": {
   "status": "ok",
@@ -2178,7 +2178,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.5
  },
  "FITB": {
   "status": "ok",
@@ -2198,7 +2198,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "FLEX": {
   "status": "ok",
@@ -2208,7 +2208,7 @@
   "bs": "classified",
   "lines": 84,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "FOXA": {
   "status": "ok",
@@ -2238,7 +2238,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "FTNT": {
   "status": "ok",
@@ -2268,7 +2268,7 @@
   "bs": "classified",
   "lines": 61,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "GDDY": {
   "status": "ok",
@@ -2278,7 +2278,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "GE": {
   "status": "ok",
@@ -2288,7 +2288,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "GEHC": {
   "status": "ok",
@@ -2318,7 +2318,7 @@
   "bs": "classified",
   "lines": 14,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.0
  },
  "GILD": {
   "status": "ok",
@@ -2328,7 +2328,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.8
  },
  "GIS": {
   "status": "ok",
@@ -2338,7 +2338,7 @@
   "bs": "classified",
   "lines": 86,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "GL": {
   "status": "ok",
@@ -2358,7 +2358,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "GM": {
   "status": "ok",
@@ -2368,7 +2368,7 @@
   "bs": "classified",
   "lines": 36,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "GNRC": {
   "status": "ok",
@@ -2378,7 +2378,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "GPC": {
   "status": "ok",
@@ -2418,7 +2418,7 @@
   "bs": "unclassified",
   "lines": 68,
   "flagged": {},
-  "secs": 6.7
+  "secs": 8.9
  },
  "GWW": {
   "status": "ok",
@@ -2428,7 +2428,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "HAL": {
   "status": "ok",
@@ -2438,7 +2438,7 @@
   "bs": "classified",
   "lines": 53,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "HAS": {
   "status": "ok",
@@ -2448,7 +2448,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "HBAN": {
   "status": "ok",
@@ -2458,7 +2458,7 @@
   "bs": "unclassified",
   "lines": 61,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.6
  },
  "HCA": {
   "status": "ok",
@@ -2478,7 +2478,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "HIG": {
   "status": "ok",
@@ -2536,7 +2536,7 @@
   "bs": null,
   "lines": 0,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "HOOD": {
   "status": "ok",
@@ -2546,7 +2546,7 @@
   "bs": "classified",
   "lines": 32,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "HPE": {
   "status": "ok",
@@ -2556,17 +2556,17 @@
   "bs": "classified",
   "lines": 54,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "HPQ": {
   "status": "ok",
-  "years": 17,
-  "fetched": 0,
+  "years": 18,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
-  "lines": 82,
+  "lines": 87,
   "flagged": {},
-  "secs": 0.3
+  "secs": 1.2
  },
  "HRL": {
   "status": "ok",

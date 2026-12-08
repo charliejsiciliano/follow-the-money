@@ -7,7 +7,7 @@
   "bs": "classified",
   "lines": 86,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.5
  },
  "NVDA": {
   "status": "ok",
@@ -17,7 +17,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "WMT": {
   "status": "ok",
@@ -27,7 +27,7 @@
   "bs": "classified",
   "lines": 84,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "JPM": {
   "status": "ok",
@@ -87,7 +87,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "DUK": {
   "status": "ok",
@@ -107,7 +107,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "GOOGL": {
   "status": "ok",
@@ -117,7 +117,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.9
+  "secs": 1.1
  },
  "MSFT": {
   "status": "ok",
@@ -137,7 +137,7 @@
   "bs": "unclassified",
   "lines": 16,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "KO": {
   "status": "ok",
@@ -147,7 +147,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "UNH": {
   "status": "ok",
@@ -205,7 +205,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "COST": {
   "status": "ok",
@@ -229,7 +229,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "DIS": {
   "status": "ok",
@@ -243,7 +243,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.7
+  "secs": 0.8
  },
  "MCD": {
   "status": "ok",
@@ -253,7 +253,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "NKE": {
   "status": "ok",
@@ -273,7 +273,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.6
  },
  "A": {
   "status": "ok",
@@ -283,7 +283,7 @@
   "bs": "classified",
   "lines": 69,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "ABBV": {
   "status": "ok",
@@ -293,7 +293,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "ABNB": {
   "status": "ok",
@@ -313,7 +313,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "ACGL": {
   "status": "ok",
@@ -323,7 +323,7 @@
   "bs": "unclassified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "ACN": {
   "status": "ok",
@@ -333,7 +333,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "ADBE": {
   "status": "ok",
@@ -353,7 +353,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "ADM": {
   "status": "ok",
@@ -393,7 +393,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "AEP": {
   "status": "ok",
@@ -403,7 +403,7 @@
   "bs": "classified",
   "lines": 61,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.3
  },
  "AES": {
   "status": "ok",
@@ -423,7 +423,7 @@
   "bs": "unclassified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "AIG": {
   "status": "ok",
@@ -433,7 +433,7 @@
   "bs": "unclassified",
   "lines": 67,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.9
  },
  "AIZ": {
   "status": "ok",

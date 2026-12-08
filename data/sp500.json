@@ -77,17 +77,6 @@
   "wiki": "AMD"
  },
  {
-  "t": "AES",
-  "name": "AES Corporation",
-  "sector": "Utilities",
-  "sub": "Independent Power Producers & Energy Traders",
-  "hq": "Arlington, Virginia",
-  "added": "1998-10-02",
-  "cik": 874761,
-  "founded": "1981",
-  "wiki": "AES_Corporation"
- },
- {
   "t": "AFL",
   "name": "Aflac",
   "sector": "Financials",
@@ -680,17 +669,6 @@
   "cik": 764478,
   "founded": "1966",
   "wiki": "Best_Buy"
- },
- {
-  "t": "TECH",
-  "name": "Bio-Techne",
-  "sector": "Health Care",
-  "sub": "Life Sciences Tools & Services",
-  "hq": "Minneapolis, Minnesota",
-  "added": "2021-08-30",
-  "cik": 842023,
-  "founded": "1976",
-  "wiki": "Bio-Techne"
  },
  {
   "t": "BIIB",
@@ -4334,6 +4312,17 @@
   "wiki": "Robinhood_(company)"
  },
  {
+  "t": "RKT",
+  "name": "Rocket Companies",
+  "sector": "Financials",
+  "sub": "Commercial & Residential Mortgage Finance",
+  "hq": "Detroit, Michigan",
+  "added": "2026-12-04",
+  "cik": 1805284,
+  "founded": "1985",
+  "wiki": "Rocket_Companies"
+ },
+ {
   "t": "ROK",
   "name": "Rockwell Automation",
   "sector": "Industrials",
@@ -4486,6 +4475,17 @@
   "cik": 1373715,
   "founded": "2003",
   "wiki": "ServiceNow"
+ },
+ {
+  "t": "SN",
+  "name": "SharkNinja",
+  "sector": "Consumer Discretionary",
+  "sub": "Household Appliances",
+  "hq": "Needham, Massachusetts",
+  "added": "2026-12-02",
+  "cik": 1957132,
+  "founded": "1994",
+  "wiki": "SharkNinja"
  },
  {
   "t": "SHW",

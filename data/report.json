@@ -1776,7 +1776,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "EBAY": {
   "status": "ok",
@@ -1786,7 +1786,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.8
+  "secs": 0.3
  },
  "ECHO": {
   "status": "ok",
@@ -1796,7 +1796,7 @@
   "bs": "classified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "ECL": {
   "status": "ok",
@@ -1820,7 +1820,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "EFX": {
   "status": "ok",
@@ -1830,7 +1830,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "EG": {
   "status": "ok",
@@ -1840,7 +1840,7 @@
   "bs": "unclassified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "EIX": {
   "status": "ok",
@@ -1860,7 +1860,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "ELV": {
   "status": "ok",
@@ -1870,7 +1870,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "EME": {
   "status": "ok",
@@ -1880,7 +1880,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "EMR": {
   "status": "ok",
@@ -1890,7 +1890,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.8
+  "secs": 0.9
  },
  "EOG": {
   "status": "ok",
@@ -1900,7 +1900,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.8
+  "secs": 0.5
  },
  "EQIX": {
   "status": "ok",
@@ -1910,7 +1910,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "EQT": {
   "status": "ok",
@@ -1930,7 +1930,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.8
+  "secs": 0.5
  },
  "ES": {
   "status": "ok",
@@ -1950,7 +1950,7 @@
   "bs": "unclassified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.7
  },
  "ETN": {
   "status": "ok",
@@ -1980,7 +1980,7 @@
   "bs": "classified",
   "lines": 42,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "EW": {
   "status": "ok",
@@ -1990,7 +1990,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "EXC": {
   "status": "ok",
@@ -2000,7 +2000,7 @@
   "bs": "classified",
   "lines": 53,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "EXE": {
   "status": "ok",
@@ -2014,7 +2014,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.2
+  "secs": 0.3
  },
  "EXPD": {
   "status": "ok",
@@ -2024,7 +2024,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.6
  },
  "EXPE": {
   "status": "ok",
@@ -2034,7 +2034,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "EXR": {
   "status": "ok",
@@ -2044,7 +2044,7 @@
   "bs": "unclassified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "F": {
   "status": "ok",
@@ -2054,7 +2054,7 @@
   "bs": "classified",
   "lines": 43,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "FANG": {
   "status": "ok",
@@ -2064,7 +2064,7 @@
   "bs": "classified",
   "lines": 70,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "FAST": {
   "status": "ok",
@@ -2088,7 +2088,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.4
+  "secs": 0.3
  },
  "FDS": {
   "status": "ok",
@@ -2098,7 +2098,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "FDX": {
   "status": "ok",
@@ -2108,7 +2108,7 @@
   "bs": "classified",
   "lines": 86,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "FDXF": {
   "status": "ok",
@@ -2128,7 +2128,7 @@
   "bs": "classified",
   "lines": 72,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.6
  },
  "FERG": {
   "status": "ok",
@@ -2158,7 +2158,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "FIS": {
   "status": "ok",

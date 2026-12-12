@@ -97,7 +97,7 @@
   "bs": "classified",
   "lines": 70,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.3
  },
  "V": {
   "status": "ok",
@@ -1341,17 +1341,17 @@
   "bs": "classified",
   "lines": 33,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "COO": {
   "status": "ok",
-  "years": 17,
-  "fetched": 0,
+  "years": 18,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
-  "lines": 81,
+  "lines": 86,
   "flagged": {},
-  "secs": 0.5
+  "secs": 1.3
  },
  "COP": {
   "status": "ok",
@@ -1371,7 +1371,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "CPAY": {
   "status": "ok",
@@ -1391,7 +1391,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.2
  },
  "CPT": {
   "status": "ok",
@@ -1411,7 +1411,7 @@
   "bs": "classified",
   "lines": 23,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "CRL": {
   "status": "ok",
@@ -1421,7 +1421,7 @@
   "bs": "classified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "CRM": {
   "status": "ok",
@@ -1431,7 +1431,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.6
  },
  "CRWD": {
   "status": "ok",
@@ -1451,7 +1451,7 @@
   "bs": "classified",
   "lines": 86,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "CSGP": {
   "status": "ok",
@@ -1481,7 +1481,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.2
  },
  "CTSH": {
   "status": "ok",
@@ -1501,7 +1501,7 @@
   "bs": "classified",
   "lines": 42,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.3
  },
  "CVS": {
   "status": "ok",
@@ -1521,7 +1521,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "D": {
   "status": "ok",
@@ -1531,7 +1531,7 @@
   "bs": "classified",
   "lines": 72,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "DAL": {
   "status": "ok",
@@ -1541,7 +1541,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "DASH": {
   "status": "ok",
@@ -1551,7 +1551,7 @@
   "bs": "classified",
   "lines": 38,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "DD": {
   "status": "ok",
@@ -1578,7 +1578,7 @@
   "bs": "classified",
   "lines": 43,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "DE": {
   "status": "ok",
@@ -1588,7 +1588,7 @@
   "bs": "unclassified",
   "lines": 71,
   "flagged": {},
-  "secs": 0.8
+  "secs": 0.3
  },
  "DECK": {
   "status": "ok",
@@ -1598,7 +1598,7 @@
   "bs": "classified",
   "lines": 84,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.8
  },
  "DELL": {
   "status": "ok",
@@ -1618,7 +1618,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.8
  },
  "DGX": {
   "status": "ok",
@@ -1628,7 +1628,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "DHI": {
   "status": "ok",
@@ -1638,7 +1638,7 @@
   "bs": "unclassified",
   "lines": 59,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "DHR": {
   "status": "ok",
@@ -1658,7 +1658,7 @@
   "bs": "unclassified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "DLTR": {
   "status": "ok",
@@ -1668,7 +1668,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "DOC": {
   "status": "ok",
@@ -1678,7 +1678,7 @@
   "bs": "unclassified",
   "lines": 70,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "DOV": {
   "status": "ok",
@@ -1702,7 +1702,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.6
  },
  "DPZ": {
   "status": "ok",
@@ -1712,7 +1712,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.8
+  "secs": 0.3
  },
  "DRI": {
   "status": "ok",

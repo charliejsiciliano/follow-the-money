@@ -4248,7 +4248,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "SBUX": {
   "status": "ok",
@@ -4258,7 +4258,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "SCHW": {
   "status": "ok",
@@ -4268,7 +4268,7 @@
   "bs": "unclassified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.3
+  "secs": 1.1
  },
  "SHW": {
   "status": "ok",
@@ -4278,7 +4278,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "SJM": {
   "status": "ok",
@@ -4288,7 +4288,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "SKYD": {
   "status": "ok",
@@ -4302,7 +4302,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.2
+  "secs": 0.1
  },
  "SLB": {
   "status": "ok",
@@ -4312,7 +4312,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "SMCI": {
   "status": "ok",
@@ -4322,7 +4322,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "SNA": {
   "status": "ok",
@@ -4332,7 +4332,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.6
  },
  "SNDK": {
   "status": "ok",
@@ -4342,7 +4342,7 @@
   "bs": "classified",
   "lines": 14,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.0
  },
  "SNPS": {
   "status": "ok",
@@ -4352,7 +4352,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "SO": {
   "status": "ok",
@@ -4362,7 +4362,7 @@
   "bs": "classified",
   "lines": 69,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.6
  },
  "SOLV": {
   "status": "ok",
@@ -4372,7 +4372,7 @@
   "bs": "classified",
   "lines": 18,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "SPG": {
   "status": "ok",
@@ -4402,7 +4402,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.4
+  "secs": 0.3
  },
  "SRE": {
   "status": "ok",
@@ -4412,7 +4412,7 @@
   "bs": "classified",
   "lines": 57,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.7
  },
  "STE": {
   "status": "ok",
@@ -4432,7 +4432,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "STT": {
   "status": "ok",
@@ -4456,7 +4456,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "STZ": {
   "status": "ok",
@@ -4466,7 +4466,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "SW": {
   "status": "ok",
@@ -4486,7 +4486,7 @@
   "bs": "classified",
   "lines": 56,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.6
  },
  "SWKS": {
   "status": "ok",
@@ -4506,7 +4506,7 @@
   "bs": "unclassified",
   "lines": 29,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "SYK": {
   "status": "ok",
@@ -4526,7 +4526,7 @@
   "bs": "classified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "T": {
   "status": "ok",
@@ -4540,7 +4540,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.9
+  "secs": 0.7
  },
  "TDG": {
   "status": "ok",
@@ -4550,7 +4550,7 @@
   "bs": "classified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "TDY": {
   "status": "ok",
@@ -4560,7 +4560,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "TECH": {
   "status": "ok",
@@ -4590,7 +4590,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.3
  },
  "TFC": {
   "status": "ok",
@@ -4620,7 +4620,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "TKO": {
   "status": "ok",
@@ -4630,7 +4630,7 @@
   "bs": "classified",
   "lines": 23,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "TMO": {
   "status": "ok",
@@ -4660,7 +4660,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.6
  },
  "TPR": {
   "status": "ok",
@@ -5317,11 +5317,11 @@
  "SN": {
   "status": "ok",
   "years": 3,
-  "fetched": 1,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 13,
   "flagged": {},
-  "secs": 1.6
+  "secs": 0.0
  }
 }

@@ -930,7 +930,7 @@
   "bs": "unclassified",
   "lines": 66,
   "flagged": {},
-  "secs": 4.5
+  "secs": 5.2
  },
  "BMY": {
   "status": "ok",
@@ -967,7 +967,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.3
+  "secs": 0.4
  },
  "BRO": {
   "status": "ok",
@@ -977,7 +977,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "BSX": {
   "status": "ok",
@@ -997,7 +997,7 @@
   "bs": "unclassified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "BXP": {
   "status": "ok",
@@ -1007,7 +1007,7 @@
   "bs": "unclassified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "C": {
   "status": "ok",
@@ -1017,7 +1017,7 @@
   "bs": "unclassified",
   "lines": 65,
   "flagged": {},
-  "secs": 6.5
+  "secs": 7.2
  },
  "CAH": {
   "status": "ok",
@@ -1027,7 +1027,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "CARR": {
   "status": "ok",
@@ -1057,7 +1057,7 @@
   "bs": "classified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "CB": {
   "status": "ok",
@@ -1101,7 +1101,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 0.3
+  "secs": 0.4
  },
  "CCL": {
   "status": "ok",
@@ -1121,7 +1121,7 @@
   "bs": "classified",
   "lines": 69,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "CDW": {
   "status": "ok",
@@ -1161,7 +1161,7 @@
   "bs": "unclassified",
   "lines": 47,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "CHD": {
   "status": "ok",
@@ -1171,7 +1171,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.6
  },
  "CHRW": {
   "status": "ok",
@@ -1181,7 +1181,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "CHTR": {
   "status": "ok",
@@ -1191,7 +1191,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.3
+  "secs": 1.0
  },
  "CI": {
   "status": "ok",
@@ -1201,17 +1201,17 @@
   "bs": "classified",
   "lines": 84,
   "flagged": {},
-  "secs": 0.8
+  "secs": 0.7
  },
  "CIEN": {
   "status": "ok",
-  "years": 17,
-  "fetched": 0,
+  "years": 18,
+  "fetched": 1,
   "tpl": "std",
   "bs": "classified",
-  "lines": 80,
+  "lines": 85,
   "flagged": {},
-  "secs": 0.2
+  "secs": 1.1
  },
  "CINF": {
   "status": "ok",
@@ -1231,7 +1231,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "CLX": {
   "status": "ok",
@@ -1251,7 +1251,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "CME": {
   "status": "ok",
@@ -1311,7 +1311,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "COF": {
   "status": "ok",
@@ -1321,7 +1321,7 @@
   "bs": "unclassified",
   "lines": 53,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "COHR": {
   "status": "ok",
@@ -1331,7 +1331,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "COIN": {
   "status": "ok",

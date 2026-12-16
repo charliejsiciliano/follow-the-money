@@ -160,10 +160,10 @@
   "secs": 0.6
  },
  "_last_run": {
-  "when": "2026-12-12 03:31 UTC",
+  "when": "2026-12-16 04:50 UTC",
   "companies": 500,
-  "requests": 1273,
-  "minutes": 4.5,
+  "requests": 1264,
+  "minutes": 4.0,
   "blocked": false,
   "incomplete": false
  },
@@ -5115,7 +5115,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.6
  },
  "WEC": {
   "status": "ok",
@@ -5125,7 +5125,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "WELL": {
   "status": "ok",
@@ -5142,7 +5142,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 0.3
+  "secs": 0.4
  },
  "WFC": {
   "status": "ok",
@@ -5152,7 +5152,7 @@
   "bs": "unclassified",
   "lines": 59,
   "flagged": {},
-  "secs": 1.5
+  "secs": 1.2
  },
  "WM": {
   "status": "ok",
@@ -5162,7 +5162,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "WMB": {
   "status": "ok",
@@ -5182,7 +5182,7 @@
   "bs": "unclassified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "WSM": {
   "status": "ok",
@@ -5202,7 +5202,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "WTW": {
   "status": "ok",
@@ -5212,7 +5212,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "WY": {
   "status": "ok",
@@ -5222,7 +5222,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "WYNN": {
   "status": "ok",
@@ -5232,7 +5232,7 @@
   "bs": "classified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "XEL": {
   "status": "ok",
@@ -5242,7 +5242,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "XYL": {
   "status": "ok",

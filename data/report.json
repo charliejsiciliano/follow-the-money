@@ -930,7 +930,7 @@
   "bs": "unclassified",
   "lines": 66,
   "flagged": {},
-  "secs": 5.2
+  "secs": 4.5
  },
  "BMY": {
   "status": "ok",
@@ -940,7 +940,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "BNY": {
   "status": "ok",
@@ -967,7 +967,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.4
+  "secs": 0.3
  },
  "BRO": {
   "status": "ok",
@@ -977,7 +977,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "BSX": {
   "status": "ok",
@@ -987,7 +987,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.5
  },
  "BX": {
   "status": "ok",
@@ -997,7 +997,7 @@
   "bs": "unclassified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "BXP": {
   "status": "ok",
@@ -1007,7 +1007,7 @@
   "bs": "unclassified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "C": {
   "status": "ok",
@@ -1017,7 +1017,7 @@
   "bs": "unclassified",
   "lines": 65,
   "flagged": {},
-  "secs": 7.2
+  "secs": 6.6
  },
  "CAH": {
   "status": "ok",
@@ -1027,7 +1027,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "CARR": {
   "status": "ok",
@@ -1067,7 +1067,7 @@
   "bs": "unclassified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "CBOE": {
   "status": "ok",
@@ -1087,7 +1087,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "CCI": {
   "status": "ok",
@@ -1101,7 +1101,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 0.4
+  "secs": 0.3
  },
  "CCL": {
   "status": "ok",
@@ -1111,7 +1111,7 @@
   "bs": "classified",
   "lines": 72,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "CDNS": {
   "status": "ok",
@@ -1121,7 +1121,7 @@
   "bs": "classified",
   "lines": 69,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "CDW": {
   "status": "ok",
@@ -1151,7 +1151,7 @@
   "bs": "classified",
   "lines": 72,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "CFG": {
   "status": "ok",
@@ -1161,7 +1161,7 @@
   "bs": "unclassified",
   "lines": 47,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "CHD": {
   "status": "ok",
@@ -1171,7 +1171,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.5
  },
  "CHRW": {
   "status": "ok",
@@ -1191,7 +1191,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 1.0
+  "secs": 0.3
  },
  "CI": {
   "status": "ok",
@@ -1206,12 +1206,12 @@
  "CIEN": {
   "status": "ok",
   "years": 18,
-  "fetched": 1,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 1.1
+  "secs": 0.4
  },
  "CINF": {
   "status": "ok",
@@ -1221,7 +1221,7 @@
   "bs": "unclassified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.7
  },
  "CL": {
   "status": "ok",
@@ -1251,7 +1251,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "CME": {
   "status": "ok",
@@ -1261,7 +1261,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "CMG": {
   "status": "ok",
@@ -1281,7 +1281,7 @@
   "bs": "classified",
   "lines": 64,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "CMS": {
   "status": "ok",
@@ -1291,7 +1291,7 @@
   "bs": "classified",
   "lines": 60,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "CNC": {
   "status": "ok",
@@ -1301,7 +1301,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "CNP": {
   "status": "ok",
@@ -1311,7 +1311,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "COF": {
   "status": "ok",
@@ -1321,7 +1321,7 @@
   "bs": "unclassified",
   "lines": 53,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "COHR": {
   "status": "ok",

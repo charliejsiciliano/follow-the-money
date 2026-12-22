@@ -67,7 +67,7 @@
   "bs": "unclassified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "PLD": {
   "status": "ok",
@@ -3069,7 +3069,7 @@
   "bs": "classified",
   "lines": 59,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.6
  },
  "LHX": {
   "status": "ok",
@@ -3079,7 +3079,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "LII": {
   "status": "ok",
@@ -3099,7 +3099,7 @@
   "bs": "classified",
   "lines": 38,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.0
  },
  "LITE": {
   "status": "ok",
@@ -3109,7 +3109,7 @@
   "bs": "classified",
   "lines": 67,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "LLY": {
   "status": "ok",
@@ -3119,7 +3119,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "LMT": {
   "status": "ok",
@@ -3129,7 +3129,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "LNT": {
   "status": "ok",
@@ -3139,7 +3139,7 @@
   "bs": "classified",
   "lines": 71,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "LOW": {
   "status": "ok",
@@ -3159,7 +3159,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "LULU": {
   "status": "ok",
@@ -3189,7 +3189,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "LYB": {
   "status": "ok",
@@ -3277,7 +3277,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "MCO": {
   "status": "ok",
@@ -3297,7 +3297,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "MDT": {
   "status": "ok",
@@ -3327,7 +3327,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "MLM": {
   "status": "ok",
@@ -3337,7 +3337,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "MMM": {
   "status": "ok",
@@ -3347,7 +3347,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "MNST": {
   "status": "ok",
@@ -3357,7 +3357,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "MO": {
   "status": "ok",
@@ -3397,7 +3397,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "MRK": {
   "status": "ok",

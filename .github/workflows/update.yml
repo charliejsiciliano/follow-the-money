@@ -83,6 +83,7 @@ jobs:
           mkdir -p _site
           cp index.html _site/ 2>/dev/null || echo "<p>Site coming soon</p>" > _site/index.html
           cp -r data _site/data
+          [ -d fonts ] && cp -r fonts _site/fonts
           rm -f _site/data/build-log.txt
           touch _site/.nojekyll
 

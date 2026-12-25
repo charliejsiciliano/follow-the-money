@@ -143,17 +143,6 @@
   "wiki": "Albemarle_Corporation"
  },
  {
-  "t": "ARE",
-  "name": "Alexandria Real Estate Equities",
-  "sector": "Real Estate",
-  "sub": "Office REITs",
-  "hq": "Pasadena, California",
-  "added": "2017-03-20",
-  "cik": 1035443,
-  "founded": "1994",
-  "wiki": "Alexandria_Real_Estate_Equities"
- },
- {
   "t": "ALGN",
   "name": "Align Technology",
   "sector": "Health Care",
@@ -1065,6 +1054,17 @@
   "cik": 1091667,
   "founded": "1993",
   "wiki": "Charter_Communications"
+ },
+ {
+  "t": "LNG",
+  "name": "Cheniere Energy",
+  "sector": "Energy",
+  "sub": "Oil & Gas Storage & Transportation",
+  "hq": "Houston, Texas",
+  "added": "2026-12-21",
+  "cik": 3570,
+  "founded": "1996",
+  "wiki": "Cheniere_Energy"
  },
  {
   "t": "CVX",
@@ -3520,17 +3520,6 @@
   "wiki": "Morgan_Stanley"
  },
  {
-  "t": "MOS",
-  "name": "Mosaic Company (The)",
-  "sector": "Materials",
-  "sub": "Fertilizers & Agricultural Chemicals",
-  "hq": "Tampa, Florida",
-  "added": "2011-09-26",
-  "cik": 1285785,
-  "founded": "2004 (1865 / 1909)",
-  "wiki": "The_Mosaic_Company"
- },
- {
   "t": "MSI",
   "name": "Motorola Solutions",
   "sector": "Information Technology",
@@ -4332,6 +4321,17 @@
   "cik": 1024478,
   "founded": "1903",
   "wiki": "Rockwell_Automation"
+ },
+ {
+  "t": "ROIV",
+  "name": "Roivant Sciences",
+  "sector": "Health Care",
+  "sub": "Biotechnology",
+  "hq": "New York City, New York",
+  "added": "2026-12-21",
+  "cik": 1635088,
+  "founded": "2014",
+  "wiki": "Roivant_Sciences"
  },
  {
   "t": "ROL",

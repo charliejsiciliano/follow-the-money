@@ -2178,7 +2178,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "FITB": {
   "status": "ok",
@@ -2188,7 +2188,7 @@
   "bs": "unclassified",
   "lines": 55,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.6
  },
  "FIX": {
   "status": "ok",
@@ -2198,7 +2198,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "FLEX": {
   "status": "ok",
@@ -2208,7 +2208,7 @@
   "bs": "classified",
   "lines": 84,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "FOXA": {
   "status": "ok",
@@ -2228,7 +2228,7 @@
   "bs": "unclassified",
   "lines": 72,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.2
  },
  "FSLR": {
   "status": "ok",
@@ -2238,7 +2238,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "FTNT": {
   "status": "ok",
@@ -2258,7 +2258,7 @@
   "bs": "classified",
   "lines": 53,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "GD": {
   "status": "ok",
@@ -2268,7 +2268,7 @@
   "bs": "classified",
   "lines": 61,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "GDDY": {
   "status": "ok",
@@ -2278,7 +2278,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "GE": {
   "status": "ok",
@@ -2288,7 +2288,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "GEHC": {
   "status": "ok",
@@ -2308,7 +2308,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "GEV": {
   "status": "ok",
@@ -2318,7 +2318,7 @@
   "bs": "classified",
   "lines": 14,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "GILD": {
   "status": "ok",
@@ -2328,7 +2328,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "GIS": {
   "status": "ok",
@@ -2338,7 +2338,7 @@
   "bs": "classified",
   "lines": 86,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "GL": {
   "status": "ok",
@@ -2348,7 +2348,7 @@
   "bs": "unclassified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "GLW": {
   "status": "ok",
@@ -2378,7 +2378,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "GPC": {
   "status": "ok",
@@ -2388,7 +2388,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "GPN": {
   "status": "ok",
@@ -2398,7 +2398,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "GRMN": {
   "status": "ok",
@@ -2408,7 +2408,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "GS": {
   "status": "ok",
@@ -2418,7 +2418,7 @@
   "bs": "unclassified",
   "lines": 68,
   "flagged": {},
-  "secs": 7.1
+  "secs": 6.7
  },
  "GWW": {
   "status": "ok",
@@ -2438,7 +2438,7 @@
   "bs": "classified",
   "lines": 53,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.5
  },
  "HAS": {
   "status": "ok",
@@ -2448,7 +2448,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.2
  },
  "HBAN": {
   "status": "ok",
@@ -2478,7 +2478,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "HIG": {
   "status": "ok",
@@ -2502,7 +2502,7 @@
   "bs": "classified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "HLT": {
   "status": "ok",
@@ -2526,7 +2526,7 @@
   "bs": "classified",
   "lines": 64,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.5
  },
  "HONA": {
   "status": "ok",
@@ -2546,7 +2546,7 @@
   "bs": "classified",
   "lines": 32,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "HPE": {
   "status": "ok",
@@ -2556,7 +2556,7 @@
   "bs": "classified",
   "lines": 58,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "HPQ": {
   "status": "ok",
@@ -2566,7 +2566,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "HRL": {
   "status": "ok",
@@ -2576,7 +2576,7 @@
   "bs": "classified",
   "lines": 86,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "HSIC": {
   "status": "ok",

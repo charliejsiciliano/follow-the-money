@@ -160,10 +160,10 @@
   "secs": 0.6
  },
  "_last_run": {
-  "when": "2026-12-22 17:40 UTC",
+  "when": "2026-12-25 17:19 UTC",
   "companies": 500,
-  "requests": 1266,
-  "minutes": 4.5,
+  "requests": 1358,
+  "minutes": 4.4,
   "blocked": false,
   "incomplete": false
  },
@@ -5105,7 +5105,7 @@
   "bs": "classified",
   "lines": 70,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.2
  },
  "WDC": {
   "status": "ok",
@@ -5115,7 +5115,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "WEC": {
   "status": "ok",
@@ -5125,7 +5125,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "WELL": {
   "status": "ok",
@@ -5142,7 +5142,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 0.3
+  "secs": 0.4
  },
  "WFC": {
   "status": "ok",
@@ -5152,7 +5152,7 @@
   "bs": "unclassified",
   "lines": 59,
   "flagged": {},
-  "secs": 1.7
+  "secs": 1.3
  },
  "WM": {
   "status": "ok",
@@ -5172,7 +5172,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.4
  },
  "WRB": {
   "status": "ok",
@@ -5182,7 +5182,7 @@
   "bs": "unclassified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "WSM": {
   "status": "ok",
@@ -5222,7 +5222,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "WYNN": {
   "status": "ok",
@@ -5232,7 +5232,7 @@
   "bs": "classified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.8
+  "secs": 0.3
  },
  "XEL": {
   "status": "ok",
@@ -5242,7 +5242,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 1.0
+  "secs": 0.5
  },
  "XYL": {
   "status": "ok",
@@ -5252,7 +5252,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 1.1
+  "secs": 0.2
  },
  "XYZ": {
   "status": "ok",
@@ -5262,7 +5262,7 @@
   "bs": "classified",
   "lines": 52,
   "flagged": {},
-  "secs": 1.3
+  "secs": 0.3
  },
  "YUM": {
   "status": "ok",
@@ -5272,7 +5272,7 @@
   "bs": "classified",
   "lines": 55,
   "flagged": {},
-  "secs": 1.3
+  "secs": 0.4
  },
  "ZBH": {
   "status": "ok",
@@ -5282,7 +5282,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 2.3
+  "secs": 0.3
  },
  "ZBRA": {
   "status": "ok",
@@ -5292,7 +5292,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 1.0
+  "secs": 0.4
  },
  "ZTS": {
   "status": "ok",
@@ -5302,7 +5302,7 @@
   "bs": "classified",
   "lines": 65,
   "flagged": {},
-  "secs": 1.5
+  "secs": 0.2
  },
  "RKT": {
   "status": "ok",

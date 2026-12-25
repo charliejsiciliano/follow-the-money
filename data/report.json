@@ -2586,7 +2586,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "HST": {
   "status": "ok",
@@ -2616,7 +2616,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "HUM": {
   "status": "ok",
@@ -2636,7 +2636,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "IBKR": {
   "status": "ok",
@@ -2646,7 +2646,7 @@
   "bs": "unclassified",
   "lines": 64,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "IBM": {
   "status": "ok",
@@ -2656,7 +2656,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "ICE": {
   "status": "ok",
@@ -2666,7 +2666,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "IDXX": {
   "status": "ok",
@@ -2676,7 +2676,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "IEX": {
   "status": "ok",
@@ -2686,7 +2686,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "IFF": {
   "status": "ok",
@@ -2696,7 +2696,7 @@
   "bs": "classified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.8
+  "secs": 0.5
  },
  "ILMN": {
   "status": "ok",
@@ -2706,7 +2706,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "INCY": {
   "status": "ok",
@@ -2716,7 +2716,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "INTC": {
   "status": "ok",
@@ -2736,7 +2736,7 @@
   "bs": "classified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "INVH": {
   "status": "ok",
@@ -2766,7 +2766,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "IR": {
   "status": "ok",
@@ -2794,7 +2794,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.5
+  "secs": 0.4
  },
  "ISRG": {
   "status": "ok",
@@ -2804,7 +2804,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "IT": {
   "status": "ok",
@@ -2814,7 +2814,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.5
  },
  "ITW": {
   "status": "ok",
@@ -2824,7 +2824,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.5
  },
  "IVZ": {
   "status": "ok",
@@ -2834,7 +2834,7 @@
   "bs": "unclassified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.4
  },
  "J": {
   "status": "ok",
@@ -2844,7 +2844,7 @@
   "bs": "classified",
   "lines": 89,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "JBHT": {
   "status": "ok",
@@ -2854,7 +2854,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "JBL": {
   "status": "ok",
@@ -2887,7 +2887,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.4
+  "secs": 0.3
  },
  "JKHY": {
   "status": "ok",
@@ -2897,7 +2897,7 @@
   "bs": "classified",
   "lines": 76,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.2
  },
  "KDP": {
   "status": "ok",
@@ -2907,7 +2907,7 @@
   "bs": "classified",
   "lines": 72,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "KEY": {
   "status": "ok",
@@ -2927,7 +2927,7 @@
   "bs": "classified",
   "lines": 60,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "KHC": {
   "status": "ok",
@@ -2937,7 +2937,7 @@
   "bs": "classified",
   "lines": 54,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.2
  },
  "KIM": {
   "status": "ok",
@@ -2947,7 +2947,7 @@
   "bs": "unclassified",
   "lines": 59,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "KKR": {
   "status": "ok",
@@ -2995,7 +2995,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "KMB": {
   "status": "ok",
@@ -3015,7 +3015,7 @@
   "bs": "classified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "KR": {
   "status": "ok",

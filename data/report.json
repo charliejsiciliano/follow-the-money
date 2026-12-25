@@ -157,7 +157,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.6
  },
  "_last_run": {
   "when": "2026-12-22 17:40 UTC",
@@ -4670,7 +4670,7 @@
   "bs": "classified",
   "lines": 85,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.2
  },
  "TRGP": {
   "status": "ok",
@@ -4680,7 +4680,7 @@
   "bs": "classified",
   "lines": 59,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.3
  },
  "TRMB": {
   "status": "ok",
@@ -4690,7 +4690,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.3
  },
  "TROW": {
   "status": "ok",
@@ -4700,7 +4700,7 @@
   "bs": "unclassified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "TRV": {
   "status": "ok",
@@ -4720,7 +4720,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "TSN": {
   "status": "ok",
@@ -4730,7 +4730,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "TT": {
   "status": "ok",
@@ -4740,7 +4740,7 @@
   "bs": "classified",
   "lines": 68,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "TTWO": {
   "status": "ok",
@@ -4750,7 +4750,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.3
  },
  "TWLO": {
   "status": "ok",
@@ -4760,7 +4760,7 @@
   "bs": "classified",
   "lines": 58,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "TXN": {
   "status": "ok",
@@ -4770,7 +4770,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.2
  },
  "TXT": {
   "status": "ok",
@@ -4780,7 +4780,7 @@
   "bs": "unclassified",
   "lines": 41,
   "flagged": {},
-  "secs": 0.8
+  "secs": 0.4
  },
  "TYL": {
   "status": "ok",
@@ -4790,7 +4790,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.2
  },
  "UAL": {
   "status": "ok",
@@ -4800,7 +4800,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.4
  },
  "UBER": {
   "status": "ok",
@@ -4810,7 +4810,7 @@
   "bs": "classified",
   "lines": 43,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "UDR": {
   "status": "ok",
@@ -4820,7 +4820,7 @@
   "bs": "unclassified",
   "lines": 65,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "UHS": {
   "status": "ok",
@@ -4840,7 +4840,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "UNP": {
   "status": "ok",
@@ -4850,7 +4850,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "UPS": {
   "status": "ok",
@@ -4890,7 +4890,7 @@
   "bs": "unclassified",
   "lines": 58,
   "flagged": {},
-  "secs": 0.8
+  "secs": 0.5
  },
  "VEEV": {
   "status": "ok",
@@ -4917,7 +4917,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.0
+  "secs": 0.1
  },
  "VLO": {
   "status": "ok",
@@ -4927,7 +4927,7 @@
   "bs": "classified",
   "lines": 61,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "VLTO": {
   "status": "ok",
@@ -4937,7 +4937,7 @@
   "bs": "classified",
   "lines": 23,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "VMC": {
   "status": "ok",
@@ -4947,7 +4947,7 @@
   "bs": "classified",
   "lines": 69,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "VMRK": {
   "status": "ok",
@@ -4973,7 +4973,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.3
+  "secs": 0.4
  },
  "VRSK": {
   "status": "ok",
@@ -4983,7 +4983,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "VRSN": {
   "status": "ok",
@@ -5031,7 +5031,7 @@
     "Revenue not found"
    ]
   },
-  "secs": 0.5
+  "secs": 0.3
  },
  "VTR": {
   "status": "ok",
@@ -5045,7 +5045,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 0.3
+  "secs": 0.4
  },
  "VTRS": {
   "status": "ok",
@@ -5055,7 +5055,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.6
+  "secs": 0.4
  },
  "VYLR": {
   "status": "ok",
@@ -5065,7 +5065,7 @@
   "bs": null,
   "lines": 0,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "VZ": {
   "status": "ok",

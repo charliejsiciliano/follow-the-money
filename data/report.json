@@ -4248,7 +4248,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "SBUX": {
   "status": "ok",
@@ -4268,7 +4268,7 @@
   "bs": "unclassified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "SHW": {
   "status": "ok",
@@ -4322,7 +4322,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "SNA": {
   "status": "ok",
@@ -4352,7 +4352,7 @@
   "bs": "classified",
   "lines": 86,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.8
  },
  "SO": {
   "status": "ok",
@@ -4362,7 +4362,7 @@
   "bs": "classified",
   "lines": 69,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.8
  },
  "SOLV": {
   "status": "ok",
@@ -4412,7 +4412,7 @@
   "bs": "classified",
   "lines": 57,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.7
  },
  "STE": {
   "status": "ok",
@@ -4422,7 +4422,7 @@
   "bs": "classified",
   "lines": 45,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.0
  },
  "STLD": {
   "status": "ok",
@@ -4446,7 +4446,7 @@
     "Pretax income minus taxes does not fully reconcile to net income (other items below the line)"
    ]
   },
-  "secs": 0.8
+  "secs": 1.5
  },
  "STX": {
   "status": "ok",
@@ -4466,7 +4466,7 @@
   "bs": "classified",
   "lines": 81,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "SW": {
   "status": "ok",
@@ -4476,7 +4476,7 @@
   "bs": "classified",
   "lines": 18,
   "flagged": {},
-  "secs": 0.0
+  "secs": 0.1
  },
  "SWK": {
   "status": "ok",
@@ -4486,7 +4486,7 @@
   "bs": "classified",
   "lines": 56,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.6
  },
  "SWKS": {
   "status": "ok",
@@ -4496,7 +4496,7 @@
   "bs": "classified",
   "lines": 83,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "SYF": {
   "status": "ok",
@@ -4540,7 +4540,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.6
+  "secs": 0.7
  },
  "TDG": {
   "status": "ok",
@@ -4550,7 +4550,7 @@
   "bs": "classified",
   "lines": 74,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.2
  },
  "TDY": {
   "status": "ok",
@@ -4560,7 +4560,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.7
  },
  "TECH": {
   "status": "ok",
@@ -4580,7 +4580,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.2
  },
  "TER": {
   "status": "ok",
@@ -4590,7 +4590,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.4
  },
  "TFC": {
   "status": "ok",
@@ -4600,7 +4600,7 @@
   "bs": "unclassified",
   "lines": 62,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "TGT": {
   "status": "ok",
@@ -4640,7 +4640,7 @@
   "bs": "classified",
   "lines": 75,
   "flagged": {},
-  "secs": 0.5
+  "secs": 0.4
  },
  "TMUS": {
   "status": "ok",
@@ -4660,7 +4660,7 @@
   "bs": "classified",
   "lines": 78,
   "flagged": {},
-  "secs": 0.7
+  "secs": 0.5
  },
  "TPR": {
   "status": "ok",

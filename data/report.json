@@ -77,7 +77,7 @@
   "bs": "unclassified",
   "lines": 46,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.6
  },
  "XOM": {
   "status": "ok",
@@ -3886,7 +3886,7 @@
   "bs": "unclassified",
   "lines": 66,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "PKG": {
   "status": "ok",
@@ -3896,7 +3896,7 @@
   "bs": "classified",
   "lines": 80,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "PLTR": {
   "status": "ok",
@@ -3906,7 +3906,7 @@
   "bs": "classified",
   "lines": 37,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "PM": {
   "status": "ok",
@@ -3946,7 +3946,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.3
  },
  "PODD": {
   "status": "ok",
@@ -3956,7 +3956,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.6
  },
  "PPG": {
   "status": "ok",
@@ -3966,7 +3966,7 @@
   "bs": "classified",
   "lines": 79,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.6
  },
  "PPL": {
   "status": "ok",
@@ -3976,7 +3976,7 @@
   "bs": "classified",
   "lines": 73,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.7
  },
  "PRU": {
   "status": "ok",
@@ -4013,7 +4013,7 @@
   "bs": "classified",
   "lines": 56,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.2
  },
  "PTC": {
   "status": "ok",
@@ -4040,7 +4040,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.4
+  "secs": 0.3
  },
  "PYPL": {
   "status": "ok",
@@ -4050,7 +4050,7 @@
   "bs": "classified",
   "lines": 63,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "Q": {
   "status": "ok",
@@ -4060,7 +4060,7 @@
   "bs": "classified",
   "lines": 10,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.1
  },
  "QCOM": {
   "status": "ok",
@@ -4080,7 +4080,7 @@
   "bs": "classified",
   "lines": 77,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "RDDT": {
   "status": "ok",
@@ -4090,7 +4090,7 @@
   "bs": "classified",
   "lines": 18,
   "flagged": {},
-  "secs": 0.1
+  "secs": 0.0
  },
  "REG": {
   "status": "ok",
@@ -4100,7 +4100,7 @@
   "bs": "unclassified",
   "lines": 44,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "REGN": {
   "status": "ok",
@@ -4130,7 +4130,7 @@
   "bs": "unclassified",
   "lines": 53,
   "flagged": {},
-  "secs": 0.3
+  "secs": 0.4
  },
  "RL": {
   "status": "ok",
@@ -4140,7 +4140,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "RMD": {
   "status": "ok",
@@ -4150,7 +4150,7 @@
   "bs": "classified",
   "lines": 88,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.6
  },
  "ROK": {
   "status": "ok",
@@ -4160,7 +4160,7 @@
   "bs": "classified",
   "lines": 87,
   "flagged": {},
-  "secs": 0.2
+  "secs": 0.3
  },
  "ROL": {
   "status": "ok",
@@ -4207,7 +4207,7 @@
   "bs": "classified",
   "lines": 82,
   "flagged": {},
-  "secs": 0.4
+  "secs": 0.5
  },
  "RTX": {
   "status": "ok",
@@ -4224,7 +4224,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.4
+  "secs": 0.2
  },
  "RVTY": {
   "status": "ok",
@@ -4238,7 +4238,7 @@
     "Cash flow sections do not add up to the change in cash (often cash from discontinued operations, shown as Other adjustments)"
    ]
   },
-  "secs": 0.2
+  "secs": 0.4
  },
  "SBAC": {
   "status": "ok",
@@ -5337,11 +5337,11 @@
  "ROIV": {
   "status": "ok",
   "years": 5,
-  "fetched": 5,
+  "fetched": 0,
   "tpl": "std",
   "bs": "classified",
   "lines": 24,
   "flagged": {},
-  "secs": 4.9
+  "secs": 0.3
  }
 }
